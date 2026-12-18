@@ -1,0 +1,25 @@
+{
+  "allowUnsafeCode": false,
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "excludePlatforms": [],
+  "includePlatforms": [],
+  "name": "FpsTraining.Runtime",
+  "noEngineReferences": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "references": [
+    "Unity.InputSystem",
+    "UnityEngine.UI",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.Animation.Rigging",
+    "FpsTraining.Maps",
+    "FpsTraining.Loadout",
+    "FpsTraining.Economy",
+    "FpsTraining.Match",
+    "FpsTraining.MatchUI"
+  ],
+  "rootNamespace": "FpsTraining",
+  "versionDefines": []
+}
