@@ -1,0 +1,127 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e2517918bf14390ac9771b63d1c68a6, type: 3}
+  m_Name: BuyCatalog
+  m_EditorClassIdentifier: 
+  Entries:
+  - ItemId: StartingPistol
+    DisplayName: Starting Pistol
+    Category: 4
+    Slot: 2
+    Price: 0
+    InShop: 0
+    MagazineSize: 12
+    ReserveAmmo: 36
+    Armor: 0
+    ArmorValue: 0
+    Shortcut: 
+    SortOrder: 0
+  - ItemId: Ghost
+    DisplayName: Ghost
+    Category: 0
+    Slot: 2
+    Price: 500
+    InShop: 1
+    MagazineSize: 13
+    ReserveAmmo: 39
+    Armor: 0
+    ArmorValue: 0
+    Shortcut: 1
+    SortOrder: 10
+  - ItemId: Sheriff
+    DisplayName: Sheriff
+    Category: 0
+    Slot: 2
+    Price: 800
+    InShop: 1
+    MagazineSize: 6
+    ReserveAmmo: 24
+    Armor: 0
+    ArmorValue: 0
+    Shortcut: 2
+    SortOrder: 11
+  - ItemId: Vandal
+    DisplayName: Vandal
+    Category: 1
+    Slot: 1
+    Price: 2900
+    InShop: 1
+    MagazineSize: 25
+    ReserveAmmo: 50
+    Armor: 0
+    ArmorValue: 0
+    Shortcut: 3
+    SortOrder: 20
+  - ItemId: Phantom
+    DisplayName: Phantom
+    Category: 1
+    Slot: 1
+    Price: 2900
+    InShop: 1
+    MagazineSize: 30
+    ReserveAmmo: 60
+    Armor: 0
+    ArmorValue: 0
+    Shortcut: 4
+    SortOrder: 21
+  - ItemId: Operator
+    DisplayName: Operator
+    Category: 2
+    Slot: 1
+    Price: 4700
+    InShop: 1
+    MagazineSize: 5
+    ReserveAmmo: 10
+    Armor: 0
+    ArmorValue: 0
+    Shortcut: 5
+    SortOrder: 30
+  - ItemId: Knife
+    DisplayName: Knife
+    Category: 4
+    Slot: 3
+    Price: 0
+    InShop: 0
+    MagazineSize: 0
+    ReserveAmmo: 0
+    Armor: 0
+    ArmorValue: 0
+    Shortcut: 
+    SortOrder: 40
+  - ItemId: LightArmor
+    DisplayName: Light Armor
+    Category: 3
+    Slot: 5
+    Price: 400
+    InShop: 1
+    MagazineSize: 0
+    ReserveAmmo: 0
+    Armor: 1
+    ArmorValue: 25
+    Shortcut: 6
+    SortOrder: 50
+  - ItemId: HeavyArmor
+    DisplayName: Heavy Armor
+    Category: 3
+    Slot: 5
+    Price: 1000
+    InShop: 1
+    MagazineSize: 0
+    ReserveAmmo: 0
+    Armor: 2
+    ArmorValue: 50
+    Shortcut: 7
+    SortOrder: 51
+  ArmorAbsorptionPercent: 66
+  LightToHeavyPaysDifferenceOnly: 0
+  AllowDamagedArmorRepurchase: 1
+  HeavyBlocksLight: 1

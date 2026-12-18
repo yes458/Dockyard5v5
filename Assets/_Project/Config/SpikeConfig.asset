@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f838a321c69a881448ad53c39aa2b5bf, type: 3}
+  m_Name: SpikeConfig
+  m_EditorClassIdentifier: 
+  PlantSeconds: 4
+  DetonationSeconds: 45
+  DefuseSeconds: 7
+  DefuseCheckpointSeconds: 3.5
+  MinRoundSecondsToPlant: 4
+  DefuseWinsSameTick: 1
+  BeepTierEndSeconds:
+  - 25
+  - 35
+  - 40
+  BeepRatesPerSecond:
+  - 1
+  - 2
+  - 4
+  - 8
+  CoreRadiusMetres: 25
+  OuterRadiusMetres: 35
+  CoreDamage: 300
+  ExplosionBlockedByWalls: 0
+  PickupRadiusMetres: 1.5
+  DefuseRadiusMetres: 2
+  ChannelSoundRadiusMetres: 30
+  BeepSoundRadiusMetres: 30
+  AutoPickup: 1
+  AllowVoluntaryDrop: 1
+  FallReturnLocalY: -4
+  BotPickupSeekRadiusMetres: 45
+  ShowNumericCountdown: 0
+  EventPrompts: 1
+  DeviceVolume: 0.9
+  EffectQuality: 2
+  SoundOcclusion: 0
+  EquipSeconds: 0.45

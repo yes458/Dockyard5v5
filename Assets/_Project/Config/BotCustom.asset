@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51b5a60b603a450da8f1f8ec58415e36, type: 3}
+  m_Name: BotCustom
+  m_EditorClassIdentifier: 
+  DisplayName: Custom
+  ReactionMinSeconds: 0.35
+  ReactionMaxSeconds: 0.5
+  RetaliationDelaySeconds: 0.35
+  TurnSpeedDegrees: 280
+  AimNoiseDegrees: 1.1
+  HeadTendency: 0.14
+  FirstShotErrorDegrees: 1.8
+  TrackingErrorDegrees: 1.1
+  TrackingFactor: 4
+  LeadFactor: 0.45
+  LeadErrorFraction: 0.45
+  MicroCorrectionFactor: 0.4
+  PlacementSettleSeconds: 2
+  ReloadMagazineFraction: 0.2
+  Confidence: 2
+  TrackingDelaySeconds: 0.16
+  OvershootFraction: 0.25
+  OvershootMaxDegrees: 3
+  FireThresholdDegrees: 0.8
+  CounterStrafeProbability: 0.35
+  RecoilControlFactor: 0.4
+  RecoilControlLagSeconds: 0.25
+  BurstDiscipline: 0.5
+  CrouchProbability: 0.15
+  AdsProbability: 0.4

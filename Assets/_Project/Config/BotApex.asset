@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51b5a60b603a450da8f1f8ec58415e36, type: 3}
+  m_Name: BotApex
+  m_EditorClassIdentifier: 
+  DisplayName: Apex
+  ReactionMinSeconds: 0.16
+  ReactionMaxSeconds: 0.2
+  RetaliationDelaySeconds: 0.18
+  TurnSpeedDegrees: 950
+  AimNoiseDegrees: 0.22
+  HeadTendency: 0.36
+  FirstShotErrorDegrees: 0.35
+  TrackingErrorDegrees: 0.22
+  TrackingFactor: 0.7
+  LeadFactor: 0.88
+  LeadErrorFraction: 0.12
+  MicroCorrectionFactor: 0.8
+  PlacementSettleSeconds: 0.8
+  ReloadMagazineFraction: 0.45
+  Confidence: 1
+  TrackingDelaySeconds: 0.028
+  OvershootFraction: 0.03
+  OvershootMaxDegrees: 0.5
+  FireThresholdDegrees: 0.16
+  CounterStrafeProbability: 0.98
+  RecoilControlFactor: 0.9
+  RecoilControlLagSeconds: 0.045
+  BurstDiscipline: 1
+  CrouchProbability: 0.35
+  AdsProbability: 0.8

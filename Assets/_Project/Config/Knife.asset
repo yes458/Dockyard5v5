@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 387912b6dbfb2074d92af724f7706555, type: 3}
+  m_Name: Knife
+  m_EditorClassIdentifier: 
+  DisplayName: Knife
+  WeaponId: Knife
+  InRangeRotation: 1
+  Category: 2
+  FireMode: 3
+  AimMode: 0
+  Sound: 5
+  DamageRanges:
+  - MaxDistance: 999
+    Head: 50
+    Body: 50
+    Legs: 50
+  Range: 1.6
+  FireRate: 2.5
+  MagazineSize: 0
+  ReserveAmmo: 0
+  ReloadTime: 0
+  EquipTime: 1
+  recoveryTime: 0.2
+  BoltTime: 0
+  HeavyDamage: 75
+  HeavyRange: 1.4
+  HeavyAttackInterval: 1
+  BackstabDamageMultiplier: 2
+  BackstabMinAngleDegrees: 120
+  RunSpeed: 6.75
+  WalkSpeed: 4.05
+  CrouchSpeed: 3.375
+  HipBaseSpread: 0
+  AdsBaseSpread: 0
+  WalkMovementSpread: 0
+  RunMovementSpread: 0
+  CrouchMovementSpread: 0
+  AirborneSpread: 0
+  MovementRecoveryTime: 0.1
+  StationarySpreadRadialExponent: 1
+  SprayErrorByShot: []
+  maxSprayError: 0
+  StandingSpreadMultiplier: 1
+  CrouchSpreadMultiplier: 0.85
+  AdsZoom: 1
+  AdsTime: 0.2
+  AdsSpreadMultiplier: 1
+  AdsFireRateMultiplier: 1
+  AdsFireRateEnabled: 0
+  AdsMoveSpeedMultiplier: 1
+  AdsMoveSlowEnabled: 0
+  AdsSensitivityMultiplier: 1
+  AdsRecoilMultiplier: 1
+  ShotVolume: 0.6
+  ShotPitch: 1
+  ViewmodelKick: 0
+  RecoilTuningVersion: 4
+  RecoilSteps: []
+  FlipRecoilYaw: 0
+  RecoilKickRate: 20
+  recoilRecoverySpeed: 12
+  recoverToOrigin: 1
+  RunningVerticalRecoilMultiplier: 1
+  DeterministicRecoilShots: 0
+  RecoilRandomPitchDegrees: 0
+  RecoilRandomYawDegrees: 0
+  PenetrationTier: 0
+  PenetrationTierConfidence: 1
+  PenetrationDamageMultiplier: 1
+  PenetrationDamageConfidence: 2

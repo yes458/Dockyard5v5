@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51b5a60b603a450da8f1f8ec58415e36, type: 3}
+  m_Name: BotHard
+  m_EditorClassIdentifier: 
+  DisplayName: Hard
+  ReactionMinSeconds: 0.2
+  ReactionMaxSeconds: 0.28
+  RetaliationDelaySeconds: 0.24
+  TurnSpeedDegrees: 460
+  AimNoiseDegrees: 0.75
+  HeadTendency: 0.25
+  FirstShotErrorDegrees: 1.2
+  TrackingErrorDegrees: 0.75
+  TrackingFactor: 2
+  LeadFactor: 0.65
+  LeadErrorFraction: 0.3
+  MicroCorrectionFactor: 0.55
+  PlacementSettleSeconds: 1.6
+  ReloadMagazineFraction: 0.3
+  Confidence: 1
+  TrackingDelaySeconds: 0.08
+  OvershootFraction: 0.15
+  OvershootMaxDegrees: 2
+  FireThresholdDegrees: 0.45
+  CounterStrafeProbability: 0.7
+  RecoilControlFactor: 0.5
+  RecoilControlLagSeconds: 0.15
+  BurstDiscipline: 0.8
+  CrouchProbability: 0.25
+  AdsProbability: 0.6

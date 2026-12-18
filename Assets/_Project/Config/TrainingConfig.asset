@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 856af0ea95ac8c341b689aa750a7e1aa, type: 3}
+  m_Name: TrainingConfig
+  m_EditorClassIdentifier: 
+  Difficulties:
+  - DisplayName: "\u7B80\u5355"
+    BotReactionTime: 0.85
+    BotReactionVariance: 0.2
+    BotFireInterval: 0.55
+    BotDamage: 8
+    BotHitChance: 0.35
+    BotMoveSpeed: 3.2
+    MovingTargetSpeedScale: 0.75
+    ClickTargetDiameter: 0.46
+    TrackingTargetDiameter: 0.9
+    TrackingSpeed: 3
+  - DisplayName: "\u666E\u901A"
+    BotReactionTime: 0.6
+    BotReactionVariance: 0.15
+    BotFireInterval: 0.38
+    BotDamage: 12
+    BotHitChance: 0.5
+    BotMoveSpeed: 4.2
+    MovingTargetSpeedScale: 1
+    ClickTargetDiameter: 0.38
+    TrackingTargetDiameter: 0.75
+    TrackingSpeed: 4.2
+  - DisplayName: "\u56F0\u96BE"
+    BotReactionTime: 0.38
+    BotReactionVariance: 0.1
+    BotFireInterval: 0.26
+    BotDamage: 16
+    BotHitChance: 0.68
+    BotMoveSpeed: 5.2
+    MovingTargetSpeedScale: 1.3
+    ClickTargetDiameter: 0.32
+    TrackingTargetDiameter: 0.62
+    TrackingSpeed: 5.4
+  CountdownSeconds: 0.8
+  ClickingSeconds: 30
+  ClickingTargetsAtOnce: 3
+  TrackingSeconds: 45
+  PeekAttempts: 20
+  PeekExposeTimeout: 3
+  DuelRoundsToWin: 3
+  DuelRoundSeconds: 45
+  PlayerMaxHealth: 100
+  BotMaxHealth: 100
+  DummyMaxHealth: 100
+  DummyRespawnSeconds: 2
+  BotRespawnSeconds: 3
+  RangeBotDamageScale: 0.55
+  PeekBotDamageScale: 1
+  DuelBotDamageScale: 1
+  RangeRegenDelay: 5
+  RangeRegenPerSecond: 20
+  FreeMaxTargets: 12

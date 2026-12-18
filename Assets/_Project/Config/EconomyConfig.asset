@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5bc5198e1ddd4c5bbb4f705c2d914554, type: 3}
+  m_Name: EconomyConfig
+  m_EditorClassIdentifier: 
+  StartingCredits: 800
+  MaxCredits: 9000
+  WinReward: 3000
+  LossStreakRewards: 6c07000060090000540b0000
+  LossAliveReward: 1000
+  KillReward: 200
+  PlantTeamReward: 300
+  DefuseReward: 0
+  OvertimeCredits: 5000
+  TimeoutAttackersAliveFullLoss: 0
+  ClearLossStreakAtHalf: 1
+  BotBuy:
+    PistolGhostWeight: 50
+    PistolArmorWeight: 30
+    PistolSheriffWeight: 20
+    FullBuyPlayerFraction: 0.8
+    HalfBuySpendCap: 1500
+    HalfBuyNextRoundThreshold: 3900
+    ForceBuyLossStreak: 2
+    EcoLightArmorCredits: 2000
+    VandalPreferencePercent: 55
+    OperatorMinCredits: 5700
+    OperatorChancePercent: 35
+    MaxOperatorsPerTeam: 1
+    HalfBuyRifleChancePercent: 40
+    ArmorRepairThreshold: 25
+    GiftReserveCredits: 1000
+    GiftMinDelaySeconds: 1
+    GiftMaxDelaySeconds: 8
+    RequestResponseMinSeconds: 1
+    RequestResponseMaxSeconds: 5
+    MinBuyDelaySeconds: 1
+    MaxBuyDelaySeconds: 8

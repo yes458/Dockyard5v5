@@ -1,0 +1,125 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 387912b6dbfb2074d92af724f7706555, type: 3}
+  m_Name: Ghost
+  m_EditorClassIdentifier: 
+  DisplayName: Ghost
+  WeaponId: Ghost
+  InRangeRotation: 1
+  Category: 1
+  FireMode: 1
+  AimMode: 0
+  Sound: 3
+  DamageRanges:
+  - MaxDistance: 30
+    Head: 105
+    Body: 30
+    Legs: 26
+  - MaxDistance: 999
+    Head: 88
+    Body: 25
+    Legs: 21
+  Range: 150
+  FireRate: 6.75
+  MagazineSize: 13
+  ReserveAmmo: 39
+  ReloadTime: 1.5
+  EquipTime: 0.75
+  recoveryTime: 0.3
+  BoltTime: 0
+  HeavyDamage: 0
+  HeavyRange: 1.4
+  HeavyAttackInterval: 1
+  RunSpeed: 5.73
+  WalkSpeed: 3.438
+  CrouchSpeed: 2.865
+  HipBaseSpread: 0.2
+  AdsBaseSpread: 0.15
+  WalkMovementSpread: 0.8
+  RunMovementSpread: 2.5
+  CrouchMovementSpread: 0.7
+  AirborneSpread: 4.5
+  MovementRecoveryTime: 0.1
+  StationarySpreadRadialExponent: 1
+  SprayErrorByShot:
+  - 0
+  - 0.12
+  - 0.24
+  - 0.36
+  - 0.48
+  - 0.6
+  - 0.7
+  - 0.7
+  - 0.7
+  - 0.7
+  - 0.7
+  - 0.7
+  - 0.7
+  maxSprayError: 0.7
+  StandingSpreadMultiplier: 1
+  CrouchSpreadMultiplier: 0.85
+  AdsZoom: 1.15
+  AdsTime: 0.15
+  AdsSpreadMultiplier: 0.75
+  AdsFireRateMultiplier: 1
+  AdsFireRateEnabled: 0
+  AdsMoveSpeedMultiplier: 0.85
+  AdsMoveSlowEnabled: 1
+  AdsSensitivityMultiplier: 0.87
+  AdsRecoilMultiplier: 0.9
+  ShotVolume: 0.5
+  ShotPitch: 1.1
+  ViewmodelKick: 0.7
+  RecoilTuningVersion: 4
+  RecoilSteps:
+  - pitchKick: 0.55
+    yawKick: 0
+  - pitchKick: 0.5
+    yawKick: 0.06
+  - pitchKick: 0.45
+    yawKick: -0.11
+  - pitchKick: 0.4
+    yawKick: 0.17
+  - pitchKick: 0.35
+    yawKick: 0.16
+  - pitchKick: 0.3
+    yawKick: 0.07
+  - pitchKick: 0.25
+    yawKick: -0.1
+  - pitchKick: 0.2
+    yawKick: -0.25
+  - pitchKick: 0.16
+    yawKick: -0.25
+  - pitchKick: 0.14
+    yawKick: -0.13
+  - pitchKick: 0.08
+    yawKick: -0.06
+  - pitchKick: 0.07
+    yawKick: 0.02
+  - pitchKick: 0.06
+    yawKick: 0.1
+  - pitchKick: 0.05
+    yawKick: 0.16
+  - pitchKick: 0.04
+    yawKick: 0.18
+  FlipRecoilYaw: 0
+  RecoilKickRate: 20
+  recoilRecoverySpeed: 8
+  recoverToOrigin: 1
+  RunningVerticalRecoilMultiplier: 1
+  DeterministicRecoilShots: 4
+  RecoilRandomPitchDegrees: 0.015
+  RecoilRandomYawDegrees: 0.04
+  PenetrationTier: 2
+  PenetrationTierConfidence: 1
+  PenetrationDamageMultiplier: 1
+  PenetrationDamageConfidence: 2

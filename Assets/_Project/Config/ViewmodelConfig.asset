@@ -1,0 +1,487 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01b7ad8fe9669994ba069332a0be6294, type: 3}
+  m_Name: ViewmodelConfig
+  m_EditorClassIdentifier: 
+  Weapons:
+  - Id: Vandal
+    HipPosition: {x: 0.172, y: -0.11, z: 0.66}
+    HipEuler: {x: -2, y: -9, z: 2}
+    AdsPosition: {x: 0, y: -0.178, z: 0.8}
+    Primary: {r: 0.023153365, g: 0.025186857, b: 0.033104762, a: 1}
+    Secondary: {r: 0.5840785, g: 0.30946895, b: 0.028426038, a: 1}
+    Accent: {r: 0.19461781, g: 0.012983031, b: 0.015996292, a: 1}
+    Dark: {r: 0.0074990317, g: 0.008023192, b: 0.010329823, a: 1}
+    Light: {r: 0.80695236, g: 0.5775805, b: 0.18447499, a: 1}
+    Emission: {r: 1, g: 0.45641106, b: 0.045186203, a: 1}
+    EmissionIntensity: 1.4
+    RightPose:
+      WristEuler: {x: 0, y: 0, z: 0}
+      JointEulers:
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      Curl: 1
+    LeftPose:
+      WristEuler: {x: 0, y: 0, z: 0}
+      JointEulers:
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      Curl: 1
+    RightWristOffset: {x: 0.06, y: -0.06, z: -0.08}
+    LeftWristOffset: {x: -0.03, y: -0.055, z: -0.09}
+    Sockets:
+    - Name: Muzzle
+      Position: {x: 0, y: 0.02, z: 0.68}
+      Euler: {x: 0, y: 0, z: 0}
+    - Name: EjectionPort
+      Position: {x: 0.035, y: 0.03, z: 0}
+      Euler: {x: 0, y: 0, z: 0}
+    - Name: MagazineSocket
+      Position: {x: 0, y: -0.045, z: 0.03}
+      Euler: {x: 8, y: 0, z: 0}
+    - Name: Grip
+      Position: {x: 0, y: -0.055, z: -0.155}
+      Euler: {x: 15, y: 0, z: 0}
+    - Name: Foregrip
+      Position: {x: 0, y: -0.005, z: 0.27}
+      Euler: {x: 0, y: 0, z: 0}
+    - Name: ADSPoint
+      Position: {x: 0, y: 0.088, z: -0.16}
+      Euler: {x: 0, y: 0, z: 0}
+  - Id: Phantom
+    HipPosition: {x: 0.172, y: -0.11, z: 0.66}
+    HipEuler: {x: -2, y: -9, z: 2}
+    AdsPosition: {x: 0, y: -0.172, z: 0.82}
+    Primary: {r: 0.8148467, g: 0.79910284, b: 0.8879232, a: 1}
+    Secondary: {r: 0.8879232, g: 0.38642952, b: 0.5775805, a: 1}
+    Accent: {r: 0.48514998, g: 0.38642952, b: 0.80695236, a: 1}
+    Dark: {r: 0.06847818, g: 0.06124607, b: 0.13286833, a: 1}
+    Light: {r: 1, g: 1, b: 1, a: 1}
+    Emission: {r: 0.21223073, g: 0.7681513, b: 0.74540436, a: 1}
+    EmissionIntensity: 1.4
+    RightPose:
+      WristEuler: {x: 0, y: 0, z: 0}
+      JointEulers:
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      Curl: 1
+    LeftPose:
+      WristEuler: {x: 0, y: 0, z: 0}
+      JointEulers:
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      Curl: 0.95
+    RightWristOffset: {x: 0.06, y: -0.06, z: -0.08}
+    LeftWristOffset: {x: -0.03, y: -0.055, z: -0.09}
+    Sockets:
+    - Name: Muzzle
+      Position: {x: 0, y: 0.02, z: 0.69}
+      Euler: {x: 0, y: 0, z: 0}
+    - Name: EjectionPort
+      Position: {x: 0.035, y: 0.03, z: 0.01}
+      Euler: {x: 0, y: 0, z: 0}
+    - Name: MagazineSocket
+      Position: {x: 0, y: -0.04, z: 0.03}
+      Euler: {x: 6, y: 0, z: 0}
+    - Name: Grip
+      Position: {x: 0, y: -0.052, z: -0.152}
+      Euler: {x: 17, y: 0, z: 0}
+    - Name: Foregrip
+      Position: {x: 0, y: 0, z: 0.26}
+      Euler: {x: 0, y: 0, z: 0}
+    - Name: ADSPoint
+      Position: {x: 0, y: 0.1, z: 0.005}
+      Euler: {x: 0, y: 0, z: 0}
+  - Id: Operator
+    HipPosition: {x: 0.179, y: -0.114, z: 0.7}
+    HipEuler: {x: -2, y: -8, z: 2}
+    AdsPosition: {x: 0, y: -0.122, z: 0.82}
+    Primary: {r: 0.033104762, g: 0.0409152, b: 0.056128494, a: 1}
+    Secondary: {r: 0.012983031, g: 0.017641952, b: 0.027320892, a: 1}
+    Accent: {r: 0.017641952, g: 0.08021983, b: 0.15592647, a: 1}
+    Dark: {r: 0.00699541, g: 0.009134057, b: 0.013702081, a: 1}
+    Light: {r: 0.27467737, g: 0.3662527, b: 0.46207705, a: 1}
+    Emission: {r: 0.028426038, g: 0.68668544, b: 1, a: 1}
+    EmissionIntensity: 1.4
+    RightPose:
+      WristEuler: {x: 0, y: 0, z: 0}
+      JointEulers:
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      Curl: 1
+    LeftPose:
+      WristEuler: {x: 0, y: 0, z: 0}
+      JointEulers:
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      Curl: 0.9
+    RightWristOffset: {x: 0.06, y: -0.06, z: -0.08}
+    LeftWristOffset: {x: -0.03, y: -0.055, z: -0.09}
+    Sockets:
+    - Name: Muzzle
+      Position: {x: 0, y: 0.025, z: 0.84}
+      Euler: {x: 0, y: 0, z: 0}
+    - Name: EjectionPort
+      Position: {x: 0.04, y: 0.03, z: 0.02}
+      Euler: {x: 0, y: 0, z: 0}
+    - Name: MagazineSocket
+      Position: {x: 0, y: -0.058, z: 0.05}
+      Euler: {x: 4, y: 0, z: 0}
+    - Name: Grip
+      Position: {x: 0, y: -0.058, z: -0.175}
+      Euler: {x: 18, y: 0, z: 0}
+    - Name: Foregrip
+      Position: {x: 0, y: 0.002, z: 0.3}
+      Euler: {x: 0, y: 0, z: 0}
+    - Name: ADSPoint
+      Position: {x: 0, y: 0.122, z: 0.007}
+      Euler: {x: 0, y: 0, z: 0}
+  - Id: Ghost
+    HipPosition: {x: 0.126, y: -0.094, z: 0.55}
+    HipEuler: {x: -2, y: -7, z: 2}
+    AdsPosition: {x: 0, y: -0.085, z: 0.7}
+    Primary: {r: 0.77582234, g: 0.73791057, b: 0.8713672, a: 1}
+    Secondary: {r: 0.2581829, g: 0.15896086, b: 0.68668544, a: 1}
+    Accent: {r: 0.68668544, g: 0.5149178, b: 0.25415218, a: 1}
+    Dark: {r: 0.043735027, g: 0.033104762, b: 0.09758736, a: 1}
+    Light: {r: 1, g: 1, b: 1, a: 1}
+    Emission: {r: 0.47353154, g: 0.26225072, b: 1, a: 1}
+    EmissionIntensity: 1.4
+    RightPose:
+      WristEuler: {x: 0, y: 0, z: 0}
+      JointEulers:
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      Curl: 1
+    LeftPose:
+      WristEuler: {x: 0, y: 0, z: 0}
+      JointEulers:
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      Curl: 0.72
+    RightWristOffset: {x: 0.06, y: -0.06, z: -0.08}
+    LeftWristOffset: {x: -0.03, y: -0.055, z: -0.09}
+    Sockets:
+    - Name: Muzzle
+      Position: {x: 0, y: 0.035, z: 0.39}
+      Euler: {x: 0, y: 0, z: 0}
+    - Name: EjectionPort
+      Position: {x: 0.02, y: 0.04, z: -0.02}
+      Euler: {x: 0, y: 0, z: 0}
+    - Name: MagazineSocket
+      Position: {x: 0, y: -0.15, z: -0.1}
+      Euler: {x: 14, y: 0, z: 0}
+    - Name: Grip
+      Position: {x: 0, y: -0.015, z: -0.085}
+      Euler: {x: 14, y: 0, z: 0}
+    - Name: Foregrip
+      Position: {x: 0, y: -0.04, z: -0.06}
+      Euler: {x: 0, y: 0, z: 0}
+    - Name: ADSPoint
+      Position: {x: 0, y: 0.085, z: -0.112}
+      Euler: {x: 0, y: 0, z: 0}
+  - Id: Sheriff
+    HipPosition: {x: 0.126, y: -0.096, z: 0.56}
+    HipEuler: {x: -2, y: -7, z: 2}
+    AdsPosition: {x: 0, y: -0.095, z: 0.7}
+    Primary: {r: 0.011612245, g: 0.012286487, b: 0.015996292, a: 1}
+    Secondary: {r: 0.033104762, g: 0.035601314, b: 0.046665084, a: 1}
+    Accent: {r: 0.15592647, g: 0.10224175, b: 0.012983031, a: 1}
+    Dark: {r: 0.004391442, g: 0.0047769533, b: 0.0060488326, a: 1}
+    Light: {r: 0.32314324, g: 0.3515327, b: 0.4125427, a: 1}
+    Emission: {r: 1, g: 0.64447975, b: 0.045186203, a: 1}
+    EmissionIntensity: 1.4
+    RightPose:
+      WristEuler: {x: 0, y: 0, z: 0}
+      JointEulers:
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      Curl: 1.05
+    LeftPose:
+      WristEuler: {x: 0, y: 0, z: 0}
+      JointEulers:
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      Curl: 0.72
+    RightWristOffset: {x: 0.06, y: -0.06, z: -0.08}
+    LeftWristOffset: {x: -0.03, y: -0.055, z: -0.09}
+    Sockets:
+    - Name: Muzzle
+      Position: {x: 0, y: 0.045, z: 0.38}
+      Euler: {x: 0, y: 0, z: 0}
+    - Name: EjectionPort
+      Position: {x: 0.03, y: 0.016, z: 0}
+      Euler: {x: 0, y: 0, z: 0}
+    - Name: MagazineSocket
+      Position: {x: 0, y: 0.016, z: 0}
+      Euler: {x: 0, y: 0, z: 0}
+    - Name: Grip
+      Position: {x: 0, y: -0.045, z: -0.095}
+      Euler: {x: 16, y: 0, z: 0}
+    - Name: Foregrip
+      Position: {x: 0, y: -0.06, z: -0.07}
+      Euler: {x: 0, y: 0, z: 0}
+    - Name: ADSPoint
+      Position: {x: 0, y: 0.095, z: -0.09}
+      Euler: {x: 0, y: 0, z: 0}
+  - Id: Knife
+    HipPosition: {x: 0.098, y: -0.108, z: 0.39}
+    HipEuler: {x: -28, y: 58, z: 8}
+    AdsPosition: {x: 0.098, y: -0.108, z: 0.39}
+    Primary: {r: 0.04231141, g: 0.016807375, b: 0.09758736, a: 1}
+    Secondary: {r: 0.5840785, g: 0.30946895, b: 0.028426038, a: 1}
+    Accent: {r: 0.14702728, g: 0.049706563, b: 0.39157256, a: 1}
+    Dark: {r: 0.012286487, g: 0.0060488326, b: 0.027320892, a: 1}
+    Light: {r: 0.80695236, g: 0.5775805, b: 0.18447499, a: 1}
+    Emission: {r: 0.3515327, g: 0.14702728, b: 1, a: 1}
+    EmissionIntensity: 1.4
+    RightPose:
+      WristEuler: {x: -90, y: 0, z: 0}
+      JointEulers:
+      - {x: -25, y: 0, z: 0}
+      - {x: -35, y: 0, z: 0}
+      - {x: -25, y: 0, z: 0}
+      - {x: -55, y: 0, z: 0}
+      - {x: -75, y: 0, z: 0}
+      - {x: -50, y: 0, z: 0}
+      - {x: -22, y: 0, z: 0}
+      - {x: -34, y: 0, z: 0}
+      - {x: -24, y: 0, z: 0}
+      - {x: -22, y: 0, z: 0}
+      - {x: -34, y: 0, z: 0}
+      - {x: -24, y: 0, z: 0}
+      - {x: -18, y: 0, z: 0}
+      - {x: -28, y: 0, z: 0}
+      - {x: -20, y: 0, z: 0}
+      Curl: 1.1
+    LeftPose:
+      WristEuler: {x: 0, y: 0, z: 0}
+      JointEulers:
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      - {x: 0, y: 0, z: 0}
+      Curl: 0.72
+    RightWristOffset: {x: 0.05, y: -0.088, z: 0.058}
+    LeftWristOffset: {x: -0.03, y: -0.055, z: -0.09}
+    Sockets:
+    - Name: Muzzle
+      Position: {x: 0, y: 0.058, z: 0.22}
+      Euler: {x: 0, y: 0, z: 0}
+    - Name: EjectionPort
+      Position: {x: 0, y: 0, z: 0}
+      Euler: {x: 0, y: 0, z: 0}
+    - Name: MagazineSocket
+      Position: {x: 0, y: 0, z: 0}
+      Euler: {x: 0, y: 0, z: 0}
+    - Name: Grip
+      Position: {x: 0, y: 0, z: 0}
+      Euler: {x: 0, y: 0, z: 0}
+    - Name: Foregrip
+      Position: {x: 0, y: -0.006, z: 0.06}
+      Euler: {x: 0, y: 0, z: 0}
+    - Name: ADSPoint
+      Position: {x: 0, y: 0.02, z: 0.12}
+      Euler: {x: 0, y: 0, z: 0}
+    - Name: Blade_Tip
+      Position: {x: 0, y: 0.058, z: 0.22}
+      Euler: {x: 0, y: 0, z: 0}
+    - Name: Ring
+      Position: {x: 0, y: 0, z: 0}
+      Euler: {x: 0, y: 0, z: 0}
+    - Name: Handle
+      Position: {x: 0, y: -0.006, z: 0.06}
+      Euler: {x: 0, y: 0, z: 0}
+  GloveColor: {r: 0.027320892, g: 0.034339808, b: 0.051269468, a: 1}
+  CuffColor: {r: 0.082282715, g: 0.11697067, b: 0.15592647, a: 1}
+  RightElbowHint: {x: 0.45, y: -0.6, z: -0.15}
+  LeftElbowHint: {x: -0.45, y: -0.6, z: 0.1}
+  Motion:
+    BreathingMetres: 0.0016
+    BreathingHz: 0.22
+    SwayPerMouseCount: 0.00035
+    SwayMaxMetres: 0.03
+    SwayStiffness: 90
+    SwayDamping: 14
+    SwayRollDegrees: 60
+    BobRunMetres: 0.0075
+    BobWalkMetres: 0.004
+    BobCrouchMetres: 0.0025
+    BobQuietFraction: 0.05
+    BobStridesPerMetre: 0.55
+    RecoilBackMetres: 0.045
+    RecoilPitchDegrees: 2.4
+    RecoilStiffness: 220
+    RecoilDamping: 18
+    LandDipMetres: 0.03
+    JumpLiftMetres: 0.014
+    LandStiffness: 120
+    LandDamping: 13
+    AdsSwayFraction: 0.22
+    AdsBobFraction: 0.15
+    AdsBreathingFraction: 0.35
+    RunCantDegrees: 7
+    KnifeRunTiltDegrees: 16
+    InspectSeconds: 2.4
+    KnifeInspectSeconds: 2.2
+    KnifeInspectTurns: 3
+  Effects:
+    MuzzleFlashes: 4
+    Casings: 24
+    DroppedMagazines: 4
+    KnifeTrails: 4
+    ThemeParticles: 32
+    Intensity: 1
+    DurationScale: 1
+    DroppedMagazinesEnabled: 1
+    CasingsEnabled: 1

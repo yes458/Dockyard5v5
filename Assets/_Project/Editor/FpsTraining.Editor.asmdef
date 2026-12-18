@@ -1,0 +1,27 @@
+{
+  "allowUnsafeCode": false,
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "excludePlatforms": [],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "name": "FpsTraining.Editor",
+  "noEngineReferences": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "references": [
+    "FpsTraining.Runtime",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.InputSystem",
+    "UnityEngine.UI",
+    "FpsTraining.Maps",
+    "FpsTraining.Loadout",
+    "FpsTraining.Economy",
+    "FpsTraining.Match",
+    "FpsTraining.MatchUI"
+  ],
+  "rootNamespace": "FpsTraining.EditorTools",
+  "versionDefines": []
+}

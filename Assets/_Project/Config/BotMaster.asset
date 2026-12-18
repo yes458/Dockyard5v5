@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51b5a60b603a450da8f1f8ec58415e36, type: 3}
+  m_Name: BotMaster
+  m_EditorClassIdentifier: 
+  DisplayName: Master
+  ReactionMinSeconds: 0.175
+  ReactionMaxSeconds: 0.225
+  RetaliationDelaySeconds: 0.2
+  TurnSpeedDegrees: 820
+  AimNoiseDegrees: 0.35
+  HeadTendency: 0.33
+  FirstShotErrorDegrees: 0.55
+  TrackingErrorDegrees: 0.35
+  TrackingFactor: 1
+  LeadFactor: 0.82
+  LeadErrorFraction: 0.16
+  MicroCorrectionFactor: 0.72
+  PlacementSettleSeconds: 1.2
+  ReloadMagazineFraction: 0.4
+  Confidence: 1
+  TrackingDelaySeconds: 0.04
+  OvershootFraction: 0.05
+  OvershootMaxDegrees: 0.7
+  FireThresholdDegrees: 0.22
+  CounterStrafeProbability: 0.93
+  RecoilControlFactor: 0.8
+  RecoilControlLagSeconds: 0.06
+  BurstDiscipline: 1
+  CrouchProbability: 0.32
+  AdsProbability: 0.75

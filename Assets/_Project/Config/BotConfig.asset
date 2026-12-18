@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5f0005ce1e841729176dd8838f22d59, type: 3}
+  m_Name: BotConfig
+  m_EditorClassIdentifier: 
+  HorizontalFovDegrees: 103
+  VerticalFovDegrees: 71
+  SightRangeMetres: 80
+  HearingRangeMetres: 20
+  HearingEnabledByDefault: 1
+  PerceptionIntervalTicks: 2
+  MemorySeconds: 2.5
+  HearingBearingErrorDegrees: 18
+  ReactionFloorSeconds: 0.16
+  EyeHeight: 1.62
+  CrouchEyeHeight: 1.1
+  CrouchHeightScale: 0.7222
+  DefaultHealth: 100
+  DefaultRespawnSeconds: 1
+  PlayerRespawnSeconds: 1.2
+  Acceleration: 90
+  Deceleration: 55
+  CounterStrafeSpeedThreshold: 0.35
+  StrafeAmplitudeMetres: 2.2
+  StrafeStopMinSeconds: 0.25
+  StrafeStopMaxSeconds: 0.8
+  RushStopDistanceMetres: 6
+  DuelLowAmmoFraction: 0.25
+  DuelHoldMinSeconds: 0.8
+  DuelHoldMaxSeconds: 2.2
+  BlockedSeconds: 0.6
+  JumpWhenBlocked: 1
+  NavMeshReplanSeconds: 0.25
+  NavMeshGoalMoveMetres: 1
+  NavMeshSnapMetres: 2
+  WaypointReachMetres: 0.35
+  CloseRangeMetres: 10
+  MidRangeMetres: 25
+  MidBurstMinShots: 3
+  MidBurstMaxShots: 5
+  BurstPauseSeconds: 0.38
+  TapPauseSeconds: 0.50
+  AdsMinDistanceMetres: 22
+  ScopeSettleSeconds: 0.35
+  OvershootDecayPerSecond: 6
+  NoiseResampleSeconds: 0.45
+  Wide:
+    ExposeMetres: 2.2
+    HoldMinSeconds: 0.8
+    HoldMaxSeconds: 1.4
+    HideMinSeconds: 0.7
+    HideMaxSeconds: 1.6
+    PositionJitterMetres: 0.35
+    StaysOut: 0
+  Shoulder:
+    ExposeMetres: 0.55
+    HoldMinSeconds: 0.15
+    HoldMaxSeconds: 0.28
+    HideMinSeconds: 0.45
+    HideMaxSeconds: 1.0
+    PositionJitterMetres: 0.12
+    StaysOut: 0
+  Jiggle:
+    ExposeMetres: 0.95
+    HoldMinSeconds: 0.08
+    HoldMaxSeconds: 0.16
+    HideMinSeconds: 0.12
+    HideMaxSeconds: 0.30
+    PositionJitterMetres: 0.20
+    StaysOut: 0
+  HoldAngle:
+    ExposeMetres: 0.75
+    HoldMinSeconds: 2.5
+    HoldMaxSeconds: 4.5
+    HideMinSeconds: 0.4
+    HideMaxSeconds: 0.9
+    PositionJitterMetres: 0.25
+    StaysOut: 1
+  PoolCapacity: 50
+  ModeWeaponIndex: 0
+  DefaultSeed: 20261215
+  PreAimAngleDegrees: 2.5
+  PerfWarmupSeconds: 2
+  PerfSampleSeconds: 10
