@@ -1,0 +1,2861 @@
+{
+  "language": "zh-CN",
+  "entries": [
+    {
+      "key": "app.title",
+      "value": "码头竞技 5v5"
+    },
+    {
+      "key": "app.subtitle",
+      "value": "五对五战术竞技 · 本地机器人"
+    },
+    {
+      "key": "app.version",
+      "value": "版本 {0}"
+    },
+    {
+      "key": "common.back",
+      "value": "返回"
+    },
+    {
+      "key": "common.apply",
+      "value": "应用"
+    },
+    {
+      "key": "common.cancel",
+      "value": "取消"
+    },
+    {
+      "key": "common.confirm",
+      "value": "确认"
+    },
+    {
+      "key": "common.close",
+      "value": "关闭"
+    },
+    {
+      "key": "common.save",
+      "value": "保存"
+    },
+    {
+      "key": "common.reset",
+      "value": "恢复默认"
+    },
+    {
+      "key": "common.reset_all",
+      "value": "全部恢复默认"
+    },
+    {
+      "key": "common.on",
+      "value": "开"
+    },
+    {
+      "key": "common.off",
+      "value": "关"
+    },
+    {
+      "key": "common.yes",
+      "value": "是"
+    },
+    {
+      "key": "common.no",
+      "value": "否"
+    },
+    {
+      "key": "common.none",
+      "value": "无"
+    },
+    {
+      "key": "common.default",
+      "value": "默认"
+    },
+    {
+      "key": "common.custom",
+      "value": "自定义"
+    },
+    {
+      "key": "common.low",
+      "value": "低"
+    },
+    {
+      "key": "common.medium",
+      "value": "中"
+    },
+    {
+      "key": "common.high",
+      "value": "高"
+    },
+    {
+      "key": "common.seconds",
+      "value": "{0} 秒"
+    },
+    {
+      "key": "common.metres",
+      "value": "{0} 米"
+    },
+    {
+      "key": "common.loading",
+      "value": "加载中…"
+    },
+    {
+      "key": "common.credits",
+      "value": "{0} 点数"
+    },
+    {
+      "key": "common.round",
+      "value": "第 {0} 回合"
+    },
+    {
+      "key": "common.player",
+      "value": "玩家"
+    },
+    {
+      "key": "common.you",
+      "value": "你"
+    },
+    {
+      "key": "common.teammate",
+      "value": "队友"
+    },
+    {
+      "key": "common.enemy",
+      "value": "敌人"
+    },
+    {
+      "key": "common.dead",
+      "value": "已阵亡"
+    },
+    {
+      "key": "common.alive",
+      "value": "存活"
+    },
+    {
+      "key": "common.press_key",
+      "value": "按 {0}"
+    },
+    {
+      "key": "common.hold_key",
+      "value": "按住 {0}"
+    },
+    {
+      "key": "common.export",
+      "value": "导出"
+    },
+    {
+      "key": "common.copy",
+      "value": "复制"
+    },
+    {
+      "key": "common.delete",
+      "value": "删除"
+    },
+    {
+      "key": "common.search",
+      "value": "搜索"
+    },
+    {
+      "key": "common.total",
+      "value": "总计"
+    },
+    {
+      "key": "common.average",
+      "value": "平均"
+    },
+    {
+      "key": "menu.start_match",
+      "value": "开始比赛"
+    },
+    {
+      "key": "menu.training",
+      "value": "练枪"
+    },
+    {
+      "key": "menu.weapon_range",
+      "value": "武器场"
+    },
+    {
+      "key": "menu.statistics",
+      "value": "统计"
+    },
+    {
+      "key": "menu.settings",
+      "value": "设置"
+    },
+    {
+      "key": "menu.about",
+      "value": "关于"
+    },
+    {
+      "key": "menu.quit",
+      "value": "退出游戏"
+    },
+    {
+      "key": "menu.resume",
+      "value": "继续"
+    },
+    {
+      "key": "menu.continue",
+      "value": "继续"
+    },
+    {
+      "key": "menu.return_to_menu",
+      "value": "返回主菜单"
+    },
+    {
+      "key": "menu.quit_confirm",
+      "value": "确定要退出游戏吗？"
+    },
+    {
+      "key": "menu.leave_match",
+      "value": "离开比赛"
+    },
+    {
+      "key": "menu.leave_match_confirm",
+      "value": "离开后本场比赛不会保存。确定离开吗？"
+    },
+    {
+      "key": "menu.paused",
+      "value": "已暂停"
+    },
+    {
+      "key": "menu.restart",
+      "value": "重新开始"
+    },
+    {
+      "key": "menu.benchmark",
+      "value": "性能基准"
+    },
+    {
+      "key": "menu.view_weapons",
+      "value": "武器查看器"
+    },
+    {
+      "key": "menu.bot_range",
+      "value": "机器人靶场"
+    },
+    {
+      "key": "menu.how_to_play",
+      "value": "玩法说明"
+    },
+    {
+      "key": "menu.last_match",
+      "value": "上一场比赛"
+    },
+    {
+      "key": "menu.no_history",
+      "value": "暂无记录"
+    },
+    {
+      "key": "setup.title",
+      "value": "比赛设置"
+    },
+    {
+      "key": "setup.map",
+      "value": "地图"
+    },
+    {
+      "key": "setup.mode",
+      "value": "模式"
+    },
+    {
+      "key": "setup.format",
+      "value": "赛制"
+    },
+    {
+      "key": "setup.format.standard",
+      "value": "标准"
+    },
+    {
+      "key": "setup.format.short",
+      "value": "短局"
+    },
+    {
+      "key": "setup.format.custom",
+      "value": "自定义"
+    },
+    {
+      "key": "setup.side",
+      "value": "起始阵营"
+    },
+    {
+      "key": "setup.team_size",
+      "value": "每队人数"
+    },
+    {
+      "key": "setup.ally_difficulty",
+      "value": "队友难度"
+    },
+    {
+      "key": "setup.enemy_difficulty",
+      "value": "敌方难度"
+    },
+    {
+      "key": "setup.ally_tactics",
+      "value": "队友战术"
+    },
+    {
+      "key": "setup.enemy_tactics",
+      "value": "敌方战术"
+    },
+    {
+      "key": "setup.adaptive_ai",
+      "value": "自适应 AI"
+    },
+    {
+      "key": "setup.tactical_ai",
+      "value": "战术 AI"
+    },
+    {
+      "key": "setup.seed",
+      "value": "随机种子"
+    },
+    {
+      "key": "setup.random_seed",
+      "value": "随机"
+    },
+    {
+      "key": "setup.rounds_to_win",
+      "value": "获胜回合数"
+    },
+    {
+      "key": "setup.rounds_per_half",
+      "value": "每半场回合数"
+    },
+    {
+      "key": "setup.overtime",
+      "value": "加时"
+    },
+    {
+      "key": "setup.starting_credits",
+      "value": "起始点数"
+    },
+    {
+      "key": "setup.buy_time",
+      "value": "购买时间"
+    },
+    {
+      "key": "setup.round_time",
+      "value": "回合时间"
+    },
+    {
+      "key": "setup.friendly_fire",
+      "value": "友军伤害"
+    },
+    {
+      "key": "setup.unlimited_credits",
+      "value": "无限点数"
+    },
+    {
+      "key": "setup.auto_bot_purchases",
+      "value": "机器人自动购买"
+    },
+    {
+      "key": "setup.skip_round_end",
+      "value": "跳过回合结算等待"
+    },
+    {
+      "key": "setup.preset",
+      "value": "预设"
+    },
+    {
+      "key": "setup.start",
+      "value": "开始"
+    },
+    {
+      "key": "setup.difficulty.easy",
+      "value": "简单"
+    },
+    {
+      "key": "setup.difficulty.normal",
+      "value": "普通"
+    },
+    {
+      "key": "setup.difficulty.hard",
+      "value": "困难"
+    },
+    {
+      "key": "setup.difficulty.expert",
+      "value": "专家"
+    },
+    {
+      "key": "setup.difficulty.master",
+      "value": "大师"
+    },
+    {
+      "key": "setup.difficulty.apex",
+      "value": "巅峰"
+    },
+    {
+      "key": "side.attack",
+      "value": "进攻方"
+    },
+    {
+      "key": "side.defense",
+      "value": "防守方"
+    },
+    {
+      "key": "side.alpha",
+      "value": "蓝队"
+    },
+    {
+      "key": "side.bravo",
+      "value": "橙队"
+    },
+    {
+      "key": "phase.setup",
+      "value": "准备"
+    },
+    {
+      "key": "phase.buy",
+      "value": "购买阶段"
+    },
+    {
+      "key": "phase.live",
+      "value": "回合进行中"
+    },
+    {
+      "key": "phase.round_end",
+      "value": "回合结束"
+    },
+    {
+      "key": "phase.halftime",
+      "value": "半场换边"
+    },
+    {
+      "key": "phase.overtime",
+      "value": "加时"
+    },
+    {
+      "key": "phase.match_end",
+      "value": "比赛结束"
+    },
+    {
+      "key": "reason.detonation",
+      "value": "脉冲核心已引爆"
+    },
+    {
+      "key": "reason.defused",
+      "value": "脉冲核心已被拆除"
+    },
+    {
+      "key": "reason.defenders_eliminated",
+      "value": "防守方全灭"
+    },
+    {
+      "key": "reason.attackers_eliminated",
+      "value": "进攻方全灭"
+    },
+    {
+      "key": "reason.time_expired",
+      "value": "时间耗尽"
+    },
+    {
+      "key": "reason.forced",
+      "value": "调试判胜"
+    },
+    {
+      "key": "hud.health",
+      "value": "生命"
+    },
+    {
+      "key": "hud.armor",
+      "value": "护甲"
+    },
+    {
+      "key": "hud.ammo",
+      "value": "弹药"
+    },
+    {
+      "key": "hud.reserve",
+      "value": "备弹"
+    },
+    {
+      "key": "hud.reloading",
+      "value": "换弹中…"
+    },
+    {
+      "key": "hud.no_ammo",
+      "value": "没有备弹"
+    },
+    {
+      "key": "hud.low_ammo",
+      "value": "弹药不足"
+    },
+    {
+      "key": "hud.credits",
+      "value": "点数"
+    },
+    {
+      "key": "hud.alive_count",
+      "value": "存活 {0}"
+    },
+    {
+      "key": "hud.timer",
+      "value": "剩余时间"
+    },
+    {
+      "key": "hud.overtime",
+      "value": "加时"
+    },
+    {
+      "key": "hud.match_point",
+      "value": "赛点"
+    },
+    {
+      "key": "hud.site_a",
+      "value": "A 点"
+    },
+    {
+      "key": "hud.site_b",
+      "value": "B 点"
+    },
+    {
+      "key": "hud.device",
+      "value": "脉冲核心"
+    },
+    {
+      "key": "hud.device_carried",
+      "value": "你携带着脉冲核心"
+    },
+    {
+      "key": "hud.device_dropped",
+      "value": "脉冲核心已掉落"
+    },
+    {
+      "key": "hud.device_planted",
+      "value": "脉冲核心已安装"
+    },
+    {
+      "key": "hud.planting",
+      "value": "安装中…"
+    },
+    {
+      "key": "hud.defusing",
+      "value": "拆除中…"
+    },
+    {
+      "key": "hud.defuse_checkpoint",
+      "value": "已到拆除检查点"
+    },
+    {
+      "key": "hud.buy_hint",
+      "value": "按 {0} 打开购买"
+    },
+    {
+      "key": "hud.buy_closed",
+      "value": "购买已关闭"
+    },
+    {
+      "key": "hud.outside_buy_zone",
+      "value": "不在购买区"
+    },
+    {
+      "key": "hud.plant_hint",
+      "value": "在安装区内按住 {0} 安装脉冲核心"
+    },
+    {
+      "key": "hud.defuse_hint",
+      "value": "按住 {0} 拆除脉冲核心"
+    },
+    {
+      "key": "hud.pickup_hint",
+      "value": "按 {0} 拾取"
+    },
+    {
+      "key": "hud.drop_hint",
+      "value": "按 {0} 丢弃脉冲核心"
+    },
+    {
+      "key": "hud.map_hint",
+      "value": "按住 {0} 查看大地图"
+    },
+    {
+      "key": "hud.scoreboard_hint",
+      "value": "按住 {0} 查看记分板"
+    },
+    {
+      "key": "hud.walking",
+      "value": "静步"
+    },
+    {
+      "key": "hud.crouched",
+      "value": "蹲伏"
+    },
+    {
+      "key": "hud.headshot",
+      "value": "爆头"
+    },
+    {
+      "key": "hud.assist",
+      "value": "助攻"
+    },
+    {
+      "key": "hud.kill_streak",
+      "value": "{0} 连杀"
+    },
+    {
+      "key": "hud.first_kill",
+      "value": "首杀"
+    },
+    {
+      "key": "hud.damage_dealt",
+      "value": "造成伤害 {0}"
+    },
+    {
+      "key": "hud.damage_taken",
+      "value": "受到伤害 {0}"
+    },
+    {
+      "key": "hud.spectating",
+      "value": "观战中"
+    },
+    {
+      "key": "hud.debug_fps",
+      "value": "帧率 {0}"
+    },
+    {
+      "key": "hud.debug_frame_ms",
+      "value": "帧时间 {0} 毫秒"
+    },
+    {
+      "key": "hud.debug_position",
+      "value": "位置 {0}"
+    },
+    {
+      "key": "hud.debug_speed",
+      "value": "速度 {0} 米/秒"
+    },
+    {
+      "key": "hud.debug_tick",
+      "value": "模拟刻 {0}"
+    },
+    {
+      "key": "hud.debug_seed",
+      "value": "种子 {0}"
+    },
+    {
+      "key": "hud.north",
+      "value": "北"
+    },
+    {
+      "key": "hud.you_marker",
+      "value": "你"
+    },
+    {
+      "key": "banner.round_start",
+      "value": "第 {0} 回合"
+    },
+    {
+      "key": "banner.buy_phase",
+      "value": "购买阶段"
+    },
+    {
+      "key": "banner.round_live",
+      "value": "回合开始"
+    },
+    {
+      "key": "banner.round_won",
+      "value": "赢下回合"
+    },
+    {
+      "key": "banner.round_lost",
+      "value": "输掉回合"
+    },
+    {
+      "key": "banner.halftime",
+      "value": "半场换边"
+    },
+    {
+      "key": "banner.overtime",
+      "value": "加时赛"
+    },
+    {
+      "key": "banner.match_point",
+      "value": "赛点"
+    },
+    {
+      "key": "banner.device_planted_a",
+      "value": "脉冲核心已安装在 A 点"
+    },
+    {
+      "key": "banner.device_planted_b",
+      "value": "脉冲核心已安装在 B 点"
+    },
+    {
+      "key": "banner.device_defused",
+      "value": "脉冲核心已被拆除"
+    },
+    {
+      "key": "banner.device_detonated",
+      "value": "脉冲核心已引爆"
+    },
+    {
+      "key": "banner.last_alive",
+      "value": "只剩你了"
+    },
+    {
+      "key": "banner.clutch",
+      "value": "残局"
+    },
+    {
+      "key": "banner.flawless",
+      "value": "无伤亡回合"
+    },
+    {
+      "key": "banner.thrifty",
+      "value": "省钱局获胜"
+    },
+    {
+      "key": "banner.match_won",
+      "value": "比赛胜利"
+    },
+    {
+      "key": "banner.match_lost",
+      "value": "比赛失利"
+    },
+    {
+      "key": "banner.draw",
+      "value": "平局"
+    },
+    {
+      "key": "banner.switching_sides",
+      "value": "换边后你将成为{0}"
+    },
+    {
+      "key": "objective.attack",
+      "value": "安装脉冲核心，或消灭所有防守者"
+    },
+    {
+      "key": "objective.defend",
+      "value": "阻止安装，或拆除脉冲核心"
+    },
+    {
+      "key": "objective.planted_attack",
+      "value": "守住脉冲核心直到引爆"
+    },
+    {
+      "key": "objective.planted_defend",
+      "value": "赶到 {0} 并拆除脉冲核心"
+    },
+    {
+      "key": "objective.buy",
+      "value": "购买装备，然后前往目标点"
+    },
+    {
+      "key": "objective.retake",
+      "value": "回防 {0}"
+    },
+    {
+      "key": "objective.save_weapon",
+      "value": "时间不足时可以考虑保枪"
+    },
+    {
+      "key": "objective.pick_up_device",
+      "value": "拾取掉落的脉冲核心"
+    },
+    {
+      "key": "objective.training",
+      "value": "消灭目标"
+    },
+    {
+      "key": "killfeed.title",
+      "value": "击杀信息"
+    },
+    {
+      "key": "killfeed.headshot",
+      "value": "爆头"
+    },
+    {
+      "key": "killfeed.wallbang",
+      "value": "穿墙"
+    },
+    {
+      "key": "killfeed.melee",
+      "value": "近战"
+    },
+    {
+      "key": "scoreboard.title",
+      "value": "记分板"
+    },
+    {
+      "key": "scoreboard.player",
+      "value": "玩家"
+    },
+    {
+      "key": "scoreboard.kills",
+      "value": "击杀"
+    },
+    {
+      "key": "scoreboard.deaths",
+      "value": "死亡"
+    },
+    {
+      "key": "scoreboard.assists",
+      "value": "助攻"
+    },
+    {
+      "key": "scoreboard.kda",
+      "value": "K/D/A"
+    },
+    {
+      "key": "scoreboard.adr",
+      "value": "场均伤害"
+    },
+    {
+      "key": "scoreboard.damage",
+      "value": "伤害"
+    },
+    {
+      "key": "scoreboard.credits",
+      "value": "点数"
+    },
+    {
+      "key": "scoreboard.weapon",
+      "value": "武器"
+    },
+    {
+      "key": "scoreboard.armor",
+      "value": "护甲"
+    },
+    {
+      "key": "scoreboard.first_kills",
+      "value": "首杀"
+    },
+    {
+      "key": "scoreboard.plants",
+      "value": "安装"
+    },
+    {
+      "key": "scoreboard.defuses",
+      "value": "拆除"
+    },
+    {
+      "key": "scoreboard.alive",
+      "value": "存活"
+    },
+    {
+      "key": "scoreboard.hidden",
+      "value": "—"
+    },
+    {
+      "key": "scoreboard.team_credits",
+      "value": "队伍点数 {0}"
+    },
+    {
+      "key": "scoreboard.rounds_won",
+      "value": "已赢回合"
+    },
+    {
+      "key": "scoreboard.ping_local",
+      "value": "本地"
+    },
+    {
+      "key": "buy.title",
+      "value": "购买"
+    },
+    {
+      "key": "buy.primary",
+      "value": "主武器"
+    },
+    {
+      "key": "buy.sidearm",
+      "value": "副武器"
+    },
+    {
+      "key": "buy.melee",
+      "value": "近战"
+    },
+    {
+      "key": "buy.armor",
+      "value": "护甲"
+    },
+    {
+      "key": "buy.rifle",
+      "value": "步枪"
+    },
+    {
+      "key": "buy.sniper",
+      "value": "狙击枪"
+    },
+    {
+      "key": "buy.pistol",
+      "value": "手枪"
+    },
+    {
+      "key": "buy.price",
+      "value": "{0} 点数"
+    },
+    {
+      "key": "buy.owned",
+      "value": "已拥有"
+    },
+    {
+      "key": "buy.cannot_afford",
+      "value": "点数不足"
+    },
+    {
+      "key": "buy.sell",
+      "value": "出售"
+    },
+    {
+      "key": "buy.refund",
+      "value": "退款"
+    },
+    {
+      "key": "buy.request",
+      "value": "请求队友购买"
+    },
+    {
+      "key": "buy.requested",
+      "value": "已请求"
+    },
+    {
+      "key": "buy.drop_for_teammate",
+      "value": "为队友购买"
+    },
+    {
+      "key": "buy.time_left",
+      "value": "购买剩余 {0} 秒"
+    },
+    {
+      "key": "buy.next_round_min",
+      "value": "下回合至少 {0} 点数"
+    },
+    {
+      "key": "buy.damage",
+      "value": "伤害"
+    },
+    {
+      "key": "buy.fire_rate",
+      "value": "射速"
+    },
+    {
+      "key": "buy.magazine",
+      "value": "弹匣"
+    },
+    {
+      "key": "buy.range",
+      "value": "射程"
+    },
+    {
+      "key": "buy.head",
+      "value": "头部"
+    },
+    {
+      "key": "buy.body",
+      "value": "身体"
+    },
+    {
+      "key": "buy.legs",
+      "value": "腿部"
+    },
+    {
+      "key": "death.title",
+      "value": "死亡回顾"
+    },
+    {
+      "key": "death.killed_by",
+      "value": "被 {0} 击杀"
+    },
+    {
+      "key": "death.weapon",
+      "value": "使用武器"
+    },
+    {
+      "key": "death.damage_taken",
+      "value": "受到伤害"
+    },
+    {
+      "key": "death.damage_dealt",
+      "value": "造成伤害"
+    },
+    {
+      "key": "death.hits",
+      "value": "命中 {0} 次"
+    },
+    {
+      "key": "death.headshot",
+      "value": "致命一击为爆头"
+    },
+    {
+      "key": "death.distance",
+      "value": "距离 {0} 米"
+    },
+    {
+      "key": "death.no_damage",
+      "value": "本回合未造成伤害"
+    },
+    {
+      "key": "death.incoming",
+      "value": "受到的伤害"
+    },
+    {
+      "key": "death.outgoing",
+      "value": "造成的伤害"
+    },
+    {
+      "key": "death.skip",
+      "value": "按 {0} 跳过"
+    },
+    {
+      "key": "spectate.title",
+      "value": "观战"
+    },
+    {
+      "key": "spectate.watching",
+      "value": "正在观看 {0}"
+    },
+    {
+      "key": "spectate.next",
+      "value": "下一名队友"
+    },
+    {
+      "key": "spectate.previous",
+      "value": "上一名队友"
+    },
+    {
+      "key": "spectate.first_person",
+      "value": "第一人称"
+    },
+    {
+      "key": "spectate.free",
+      "value": "自由视角（仅调试）"
+    },
+    {
+      "key": "spectate.no_teammates",
+      "value": "没有存活的队友可观看"
+    },
+    {
+      "key": "spectate.hint",
+      "value": "按 {0} 切换队友"
+    },
+    {
+      "key": "results.title",
+      "value": "比赛结算"
+    },
+    {
+      "key": "results.round_title",
+      "value": "回合结算"
+    },
+    {
+      "key": "results.victory",
+      "value": "胜利"
+    },
+    {
+      "key": "results.defeat",
+      "value": "失利"
+    },
+    {
+      "key": "results.draw",
+      "value": "平局"
+    },
+    {
+      "key": "results.final_score",
+      "value": "最终比分 {0} : {1}"
+    },
+    {
+      "key": "results.mvp",
+      "value": "本场最佳"
+    },
+    {
+      "key": "results.round_mvp",
+      "value": "回合最佳"
+    },
+    {
+      "key": "results.timeline",
+      "value": "回合时间线"
+    },
+    {
+      "key": "results.economy",
+      "value": "经济曲线"
+    },
+    {
+      "key": "results.kill_distribution",
+      "value": "击杀分布"
+    },
+    {
+      "key": "results.income",
+      "value": "收入"
+    },
+    {
+      "key": "results.income_win",
+      "value": "回合获胜"
+    },
+    {
+      "key": "results.income_loss",
+      "value": "回合失利"
+    },
+    {
+      "key": "results.income_kill",
+      "value": "击杀奖励"
+    },
+    {
+      "key": "results.income_plant",
+      "value": "安装奖励"
+    },
+    {
+      "key": "results.income_loss_bonus",
+      "value": "连败补偿"
+    },
+    {
+      "key": "results.export_json",
+      "value": "导出 JSON"
+    },
+    {
+      "key": "results.export_csv",
+      "value": "导出 CSV"
+    },
+    {
+      "key": "results.exported",
+      "value": "已导出到 {0}"
+    },
+    {
+      "key": "results.export_failed",
+      "value": "导出失败：{0}"
+    },
+    {
+      "key": "results.rematch",
+      "value": "再来一场"
+    },
+    {
+      "key": "results.change_setup",
+      "value": "修改比赛设置"
+    },
+    {
+      "key": "results.headshot_rate",
+      "value": "爆头率"
+    },
+    {
+      "key": "results.accuracy",
+      "value": "命中率"
+    },
+    {
+      "key": "results.first_kills",
+      "value": "首杀"
+    },
+    {
+      "key": "results.clutches",
+      "value": "残局获胜"
+    },
+    {
+      "key": "stats.title",
+      "value": "统计"
+    },
+    {
+      "key": "stats.matches",
+      "value": "比赛场次"
+    },
+    {
+      "key": "stats.wins",
+      "value": "胜场"
+    },
+    {
+      "key": "stats.win_rate",
+      "value": "胜率"
+    },
+    {
+      "key": "stats.training",
+      "value": "练枪记录"
+    },
+    {
+      "key": "stats.best",
+      "value": "最佳"
+    },
+    {
+      "key": "stats.recent",
+      "value": "最近"
+    },
+    {
+      "key": "stats.no_data",
+      "value": "还没有数据，先打一场吧。"
+    },
+    {
+      "key": "settings.title",
+      "value": "设置"
+    },
+    {
+      "key": "settings.general",
+      "value": "常规"
+    },
+    {
+      "key": "settings.controls",
+      "value": "控制"
+    },
+    {
+      "key": "settings.crosshair",
+      "value": "准星"
+    },
+    {
+      "key": "settings.video",
+      "value": "画面"
+    },
+    {
+      "key": "settings.audio",
+      "value": "音频"
+    },
+    {
+      "key": "settings.accessibility",
+      "value": "无障碍"
+    },
+    {
+      "key": "settings.gameplay",
+      "value": "玩法"
+    },
+    {
+      "key": "settings.hud",
+      "value": "界面"
+    },
+    {
+      "key": "settings.language",
+      "value": "语言"
+    },
+    {
+      "key": "settings.language.zh_cn",
+      "value": "简体中文"
+    },
+    {
+      "key": "settings.language.en",
+      "value": "English"
+    },
+    {
+      "key": "settings.saved",
+      "value": "设置已保存"
+    },
+    {
+      "key": "settings.corrupt_recovered",
+      "value": "设置文件已损坏，已备份并恢复默认。原文件保留为 {0}。"
+    },
+    {
+      "key": "settings.newer_version",
+      "value": "设置文件来自更新的版本，已备份并使用默认设置。"
+    },
+    {
+      "key": "settings.hud_scale",
+      "value": "界面缩放"
+    },
+    {
+      "key": "settings.hud_layout",
+      "value": "界面布局预设"
+    },
+    {
+      "key": "settings.hud_layout.standard",
+      "value": "标准"
+    },
+    {
+      "key": "settings.hud_layout.compact",
+      "value": "紧凑"
+    },
+    {
+      "key": "settings.hud_layout.minimal",
+      "value": "极简"
+    },
+    {
+      "key": "settings.hud_layout.competitive",
+      "value": "竞技"
+    },
+    {
+      "key": "settings.show_top_bar",
+      "value": "顶部比分栏"
+    },
+    {
+      "key": "settings.show_team_panel",
+      "value": "队友面板"
+    },
+    {
+      "key": "settings.show_killfeed",
+      "value": "击杀信息"
+    },
+    {
+      "key": "settings.show_health",
+      "value": "生命与护甲"
+    },
+    {
+      "key": "settings.show_ammo",
+      "value": "弹药与武器栏"
+    },
+    {
+      "key": "settings.show_credits",
+      "value": "点数"
+    },
+    {
+      "key": "settings.show_minimap",
+      "value": "小地图"
+    },
+    {
+      "key": "settings.show_objective",
+      "value": "目标提示"
+    },
+    {
+      "key": "settings.show_banners",
+      "value": "横幅"
+    },
+    {
+      "key": "settings.show_damage_direction",
+      "value": "受击方向提示"
+    },
+    {
+      "key": "settings.show_hitmarker",
+      "value": "命中标记"
+    },
+    {
+      "key": "settings.show_crosshair",
+      "value": "准星"
+    },
+    {
+      "key": "settings.show_timer",
+      "value": "计时器"
+    },
+    {
+      "key": "settings.show_alive_blocks",
+      "value": "存活块"
+    },
+    {
+      "key": "settings.minimap_mode",
+      "value": "小地图朝向"
+    },
+    {
+      "key": "settings.minimap_north",
+      "value": "固定北向"
+    },
+    {
+      "key": "settings.minimap_rotate",
+      "value": "跟随视角旋转"
+    },
+    {
+      "key": "settings.minimap_zoom",
+      "value": "小地图缩放"
+    },
+    {
+      "key": "settings.minimap_size",
+      "value": "小地图尺寸"
+    },
+    {
+      "key": "settings.minimap_position",
+      "value": "小地图位置"
+    },
+    {
+      "key": "settings.position_top_left",
+      "value": "左上"
+    },
+    {
+      "key": "settings.position_top_right",
+      "value": "右上"
+    },
+    {
+      "key": "settings.position_bottom_left",
+      "value": "左下"
+    },
+    {
+      "key": "settings.position_bottom_right",
+      "value": "右下"
+    },
+    {
+      "key": "settings.damage_numbers_training",
+      "value": "练枪伤害数字"
+    },
+    {
+      "key": "settings.damage_numbers_match",
+      "value": "比赛伤害数字"
+    },
+    {
+      "key": "settings.death_recap",
+      "value": "死亡回顾"
+    },
+    {
+      "key": "settings.killfeed_count",
+      "value": "击杀信息条数"
+    },
+    {
+      "key": "settings.numeric_countdown",
+      "value": "数字倒计时"
+    },
+    {
+      "key": "settings.debug_overlay",
+      "value": "调试叠加"
+    },
+    {
+      "key": "settings.show_fps",
+      "value": "显示帧率"
+    },
+    {
+      "key": "settings.show_frame_time",
+      "value": "显示帧时间"
+    },
+    {
+      "key": "settings.sensitivity",
+      "value": "鼠标灵敏度"
+    },
+    {
+      "key": "settings.dpi",
+      "value": "鼠标 DPI"
+    },
+    {
+      "key": "settings.cm_per_360",
+      "value": "{0} 厘米/360°"
+    },
+    {
+      "key": "settings.ads_sensitivity",
+      "value": "开镜灵敏度倍率"
+    },
+    {
+      "key": "settings.scope_sensitivity",
+      "value": "狙击镜灵敏度倍率"
+    },
+    {
+      "key": "settings.invert_y",
+      "value": "反转纵轴"
+    },
+    {
+      "key": "settings.raw_input",
+      "value": "原始输入（无加速）"
+    },
+    {
+      "key": "settings.aim_mode",
+      "value": "开镜方式"
+    },
+    {
+      "key": "settings.aim_click",
+      "value": "点击切换"
+    },
+    {
+      "key": "settings.aim_hold",
+      "value": "按住"
+    },
+    {
+      "key": "settings.key_bindings",
+      "value": "键位"
+    },
+    {
+      "key": "settings.mouse_bindings",
+      "value": "鼠标按键"
+    },
+    {
+      "key": "settings.press_new_key",
+      "value": "按下新按键，按 Esc 取消"
+    },
+    {
+      "key": "settings.key_reserved",
+      "value": "该按键为保留键，不能绑定。"
+    },
+    {
+      "key": "settings.key_swapped",
+      "value": "该键已被「{0}」占用，两个动作已交换按键。"
+    },
+    {
+      "key": "settings.reset_keys",
+      "value": "恢复默认键位"
+    },
+    {
+      "key": "settings.crosshair_color",
+      "value": "准星颜色"
+    },
+    {
+      "key": "settings.crosshair_outline",
+      "value": "准星描边"
+    },
+    {
+      "key": "settings.crosshair_dot",
+      "value": "中心点"
+    },
+    {
+      "key": "settings.crosshair_length",
+      "value": "线长"
+    },
+    {
+      "key": "settings.crosshair_thickness",
+      "value": "线宽"
+    },
+    {
+      "key": "settings.crosshair_gap",
+      "value": "间隙"
+    },
+    {
+      "key": "settings.crosshair_opacity",
+      "value": "不透明度"
+    },
+    {
+      "key": "settings.crosshair_movement_error",
+      "value": "移动误差"
+    },
+    {
+      "key": "settings.crosshair_firing_error",
+      "value": "射击误差"
+    },
+    {
+      "key": "settings.crosshair_preset",
+      "value": "准星预设"
+    },
+    {
+      "key": "settings.crosshair_copy_code",
+      "value": "复制准星代码"
+    },
+    {
+      "key": "settings.crosshair_import_code",
+      "value": "导入准星代码"
+    },
+    {
+      "key": "settings.crosshair_ads",
+      "value": "开镜时显示准星"
+    },
+    {
+      "key": "settings.resolution",
+      "value": "分辨率"
+    },
+    {
+      "key": "settings.display_mode",
+      "value": "显示模式"
+    },
+    {
+      "key": "settings.fullscreen",
+      "value": "全屏"
+    },
+    {
+      "key": "settings.windowed",
+      "value": "窗口"
+    },
+    {
+      "key": "settings.borderless",
+      "value": "无边框窗口"
+    },
+    {
+      "key": "settings.refresh_rate",
+      "value": "刷新率"
+    },
+    {
+      "key": "settings.fps_cap",
+      "value": "帧率上限"
+    },
+    {
+      "key": "settings.fps_cap_unlimited",
+      "value": "不限"
+    },
+    {
+      "key": "settings.vsync",
+      "value": "垂直同步"
+    },
+    {
+      "key": "settings.fov",
+      "value": "横向视野"
+    },
+    {
+      "key": "settings.quality",
+      "value": "画质"
+    },
+    {
+      "key": "settings.quality_low",
+      "value": "低"
+    },
+    {
+      "key": "settings.quality_medium",
+      "value": "中"
+    },
+    {
+      "key": "settings.quality_high",
+      "value": "高"
+    },
+    {
+      "key": "settings.quality_custom",
+      "value": "自定义"
+    },
+    {
+      "key": "settings.shadows",
+      "value": "阴影"
+    },
+    {
+      "key": "settings.shadow_distance",
+      "value": "阴影距离"
+    },
+    {
+      "key": "settings.bloom",
+      "value": "泛光"
+    },
+    {
+      "key": "settings.antialiasing",
+      "value": "抗锯齿"
+    },
+    {
+      "key": "settings.particles",
+      "value": "粒子"
+    },
+    {
+      "key": "settings.effects_quality",
+      "value": "特效质量"
+    },
+    {
+      "key": "settings.render_scale",
+      "value": "渲染比例"
+    },
+    {
+      "key": "settings.resolution_confirm",
+      "value": "保留这个分辨率吗？{0} 秒后自动还原。"
+    },
+    {
+      "key": "settings.resolution_reverted",
+      "value": "已还原到之前的分辨率。"
+    },
+    {
+      "key": "settings.enemy_highlight",
+      "value": "敌人轮廓"
+    },
+    {
+      "key": "settings.kill_effects",
+      "value": "击杀特效"
+    },
+    {
+      "key": "settings.kill_badge",
+      "value": "击杀徽章"
+    },
+    {
+      "key": "settings.viewmodel_emission",
+      "value": "武器发光"
+    },
+    {
+      "key": "settings.viewmodel_effects",
+      "value": "武器主题特效"
+    },
+    {
+      "key": "settings.master_volume",
+      "value": "主音量"
+    },
+    {
+      "key": "settings.sfx_volume",
+      "value": "音效"
+    },
+    {
+      "key": "settings.ambience_volume",
+      "value": "环境音"
+    },
+    {
+      "key": "settings.music_volume",
+      "value": "音乐"
+    },
+    {
+      "key": "settings.ui_volume",
+      "value": "界面音效"
+    },
+    {
+      "key": "settings.kill_sound_volume",
+      "value": "击杀音效"
+    },
+    {
+      "key": "settings.footstep_boost",
+      "value": "脚步声增强"
+    },
+    {
+      "key": "settings.occlusion",
+      "value": "声音遮挡"
+    },
+    {
+      "key": "settings.spatial_mode",
+      "value": "空间化模式"
+    },
+    {
+      "key": "settings.spatial_stereo",
+      "value": "立体声"
+    },
+    {
+      "key": "settings.spatial_headphones",
+      "value": "耳机"
+    },
+    {
+      "key": "settings.spatial_speakers",
+      "value": "扬声器"
+    },
+    {
+      "key": "settings.mute_in_background",
+      "value": "后台时静音"
+    },
+    {
+      "key": "settings.output_device",
+      "value": "输出设备"
+    },
+    {
+      "key": "settings.output_device_system",
+      "value": "系统默认"
+    },
+    {
+      "key": "settings.outline_color",
+      "value": "轮廓颜色"
+    },
+    {
+      "key": "color.red",
+      "value": "红"
+    },
+    {
+      "key": "color.yellow",
+      "value": "黄"
+    },
+    {
+      "key": "color.purple",
+      "value": "紫"
+    },
+    {
+      "key": "color.cyan",
+      "value": "青"
+    },
+    {
+      "key": "color.green",
+      "value": "绿"
+    },
+    {
+      "key": "color.white",
+      "value": "白"
+    },
+    {
+      "key": "settings.reduce_shake",
+      "value": "减少画面震动"
+    },
+    {
+      "key": "settings.reduce_flash",
+      "value": "减少闪白"
+    },
+    {
+      "key": "settings.disable_blur_post",
+      "value": "关闭模糊与后期"
+    },
+    {
+      "key": "settings.font_size",
+      "value": "字体大小"
+    },
+    {
+      "key": "settings.font_small",
+      "value": "小"
+    },
+    {
+      "key": "settings.font_normal",
+      "value": "标准"
+    },
+    {
+      "key": "settings.font_large",
+      "value": "大"
+    },
+    {
+      "key": "settings.font_extra_large",
+      "value": "特大"
+    },
+    {
+      "key": "settings.visual_audio_cues",
+      "value": "重要音频视觉标记"
+    },
+    {
+      "key": "settings.visual_audio_cues_note",
+      "value": "只标记你本应听到的关键声音，不显示敌人位置。"
+    },
+    {
+      "key": "settings.high_contrast_hud",
+      "value": "高对比度界面"
+    },
+    {
+      "key": "settings.colorblind_note",
+      "value": "队伍颜色之外，图标形状也会区分敌我。"
+    },
+    {
+      "key": "settings.auto_open_buy",
+      "value": "回合开始自动打开购买"
+    },
+    {
+      "key": "settings.tips",
+      "value": "加载小提示"
+    },
+    {
+      "key": "settings.tutorial",
+      "value": "首次引导"
+    },
+    {
+      "key": "settings.replay_tutorial",
+      "value": "重新查看引导"
+    },
+    {
+      "key": "settings.confirm_leave",
+      "value": "离开比赛前确认"
+    },
+    {
+      "key": "settings.plant_input",
+      "value": "安装脉冲核心"
+    },
+    {
+      "key": "settings.plant_hold_fire",
+      "value": "按住开火键或 4 键"
+    },
+    {
+      "key": "settings.plant_hold_slot",
+      "value": "按住 4 键"
+    },
+    {
+      "key": "settings.defuse_input",
+      "value": "拆除脉冲核心"
+    },
+    {
+      "key": "settings.defuse_hold_f",
+      "value": "按住 F"
+    },
+    {
+      "key": "settings.defuse_hold_slot",
+      "value": "按住 4 键"
+    },
+    {
+      "key": "settings.toggle_spike",
+      "value": "短按 4 切回上一把武器"
+    },
+    {
+      "key": "settings.drop_starting_pistol",
+      "value": "G 可丢弃起始手枪"
+    },
+    {
+      "key": "loading.title",
+      "value": "正在进入 {0}"
+    },
+    {
+      "key": "loading.tip_label",
+      "value": "小提示"
+    },
+    {
+      "key": "loading.progress",
+      "value": "{0}%"
+    },
+    {
+      "key": "loading.ready",
+      "value": "准备完成"
+    },
+    {
+      "key": "tip.walk",
+      "value": "静步移动不会发出脚步声，适合摸近点位。"
+    },
+    {
+      "key": "tip.stop_to_shoot",
+      "value": "停稳再开枪：移动中射击散布会大很多。"
+    },
+    {
+      "key": "tip.crosshair_placement",
+      "value": "把准星放在敌人头部可能出现的位置。"
+    },
+    {
+      "key": "tip.economy",
+      "value": "钱不够全买时，全队一起省一回合通常更好。"
+    },
+    {
+      "key": "tip.armor",
+      "value": "护甲能吸收一部分伤害，残局里经常差这一口气。"
+    },
+    {
+      "key": "tip.minimap",
+      "value": "小地图只显示队友真实看到的敌人。"
+    },
+    {
+      "key": "tip.device",
+      "value": "进攻方掉落的脉冲核心只有进攻方能在地图上看到。"
+    },
+    {
+      "key": "tip.defuse_checkpoint",
+      "value": "拆除到一半有检查点，松手不会从头再来。"
+    },
+    {
+      "key": "tip.knife",
+      "value": "切刀跑得最快，但拐角前记得切回枪。"
+    },
+    {
+      "key": "tip.recoil",
+      "value": "连发时往下压枪，并留意弹道的左右摆动。"
+    },
+    {
+      "key": "tip.sound",
+      "value": "脚步、换弹和安装声都有方向，戴耳机更容易分辨。"
+    },
+    {
+      "key": "tip.save",
+      "value": "残局没时间时，保住步枪比硬冲更划算。"
+    },
+    {
+      "key": "tip.sidearm",
+      "value": "副武器不能开镜，近距离点射最稳。"
+    },
+    {
+      "key": "tip.halftime",
+      "value": "半场换边后点数重置，别把钱留过半场。"
+    },
+    {
+      "key": "firstrun.title",
+      "value": "欢迎来到码头竞技"
+    },
+    {
+      "key": "firstrun.intro",
+      "value": "五对五本地机器人比赛：进攻方安装脉冲核心，防守方阻止或拆除。"
+    },
+    {
+      "key": "firstrun.move",
+      "value": "用 {0} 移动，鼠标瞄准。"
+    },
+    {
+      "key": "firstrun.sensitivity",
+      "value": "先调好灵敏度：大多数人一圈约 25–50 厘米。"
+    },
+    {
+      "key": "firstrun.buy",
+      "value": "购买阶段按 {0} 买枪和护甲。"
+    },
+    {
+      "key": "firstrun.plant",
+      "value": "在 A 或 B 点内按住 {0} 安装脉冲核心。"
+    },
+    {
+      "key": "firstrun.defuse",
+      "value": "防守时按住 {0} 拆除。"
+    },
+    {
+      "key": "firstrun.training",
+      "value": "建议先去练枪熟悉手感。"
+    },
+    {
+      "key": "firstrun.start_training",
+      "value": "先去练枪"
+    },
+    {
+      "key": "firstrun.start_match",
+      "value": "直接开打"
+    },
+    {
+      "key": "firstrun.skip",
+      "value": "跳过引导"
+    },
+    {
+      "key": "firstrun.next",
+      "value": "下一步"
+    },
+    {
+      "key": "firstrun.done",
+      "value": "完成"
+    },
+    {
+      "key": "about.title",
+      "value": "关于"
+    },
+    {
+      "key": "about.game",
+      "value": "码头竞技 5v5"
+    },
+    {
+      "key": "about.description",
+      "value": "本地五对五战术射击练习游戏。地图、模型、界面与音效均为原创或程序生成。"
+    },
+    {
+      "key": "about.credits",
+      "value": "制作"
+    },
+    {
+      "key": "about.licenses",
+      "value": "素材与许可"
+    },
+    {
+      "key": "about.engine",
+      "value": "使用 Unity 构建"
+    },
+    {
+      "key": "about.font",
+      "value": "界面字体使用操作系统自带字体，不随游戏分发字体文件。"
+    },
+    {
+      "key": "about.logs",
+      "value": "日志目录"
+    },
+    {
+      "key": "about.save_folder",
+      "value": "存档目录"
+    },
+    {
+      "key": "about.open_folder",
+      "value": "打开目录"
+    },
+    {
+      "key": "about.build",
+      "value": "构建 {0}"
+    },
+    {
+      "key": "benchmark.title",
+      "value": "性能基准"
+    },
+    {
+      "key": "benchmark.run",
+      "value": "开始基准测试"
+    },
+    {
+      "key": "benchmark.running",
+      "value": "基准测试中…请勿操作"
+    },
+    {
+      "key": "benchmark.average_fps",
+      "value": "平均帧率"
+    },
+    {
+      "key": "benchmark.one_percent_low",
+      "value": "1% 低帧"
+    },
+    {
+      "key": "benchmark.point_one_percent_low",
+      "value": "0.1% 低帧"
+    },
+    {
+      "key": "benchmark.frame_time",
+      "value": "帧时间"
+    },
+    {
+      "key": "benchmark.histogram",
+      "value": "帧时间直方图"
+    },
+    {
+      "key": "benchmark.memory",
+      "value": "内存"
+    },
+    {
+      "key": "benchmark.resolution",
+      "value": "分辨率"
+    },
+    {
+      "key": "benchmark.quality",
+      "value": "画质"
+    },
+    {
+      "key": "benchmark.result_saved",
+      "value": "基准报告已保存到 {0}"
+    },
+    {
+      "key": "benchmark.note",
+      "value": "结果只代表这台机器、这次运行。"
+    },
+    {
+      "key": "error.generic",
+      "value": "出了点问题：{0}"
+    },
+    {
+      "key": "error.save_failed",
+      "value": "保存失败：{0}"
+    },
+    {
+      "key": "error.load_failed",
+      "value": "读取失败：{0}"
+    },
+    {
+      "key": "error.missing_text",
+      "value": "（缺失文本）"
+    },
+    {
+      "key": "error.no_audio_device",
+      "value": "没有可用的音频输出设备。"
+    },
+    {
+      "key": "weapon.vandal",
+      "value": "锚链步枪"
+    },
+    {
+      "key": "weapon.phantom",
+      "value": "雾航步枪"
+    },
+    {
+      "key": "weapon.operator",
+      "value": "灯塔栓动狙击枪"
+    },
+    {
+      "key": "weapon.ghost",
+      "value": "潮汐手枪"
+    },
+    {
+      "key": "weapon.sheriff",
+      "value": "港务左轮"
+    },
+    {
+      "key": "weapon.knife",
+      "value": "钩缆爪刀"
+    },
+    {
+      "key": "weapon.starting_pistol",
+      "value": "值班手枪"
+    },
+    {
+      "key": "weapon.device",
+      "value": "脉冲核心"
+    },
+    {
+      "key": "item.light_armor",
+      "value": "轻型护甲"
+    },
+    {
+      "key": "item.heavy_armor",
+      "value": "重型护甲"
+    },
+    {
+      "key": "weapon.vandal.desc",
+      "value": "重击步枪，远距离伤害不衰减。"
+    },
+    {
+      "key": "weapon.phantom.desc",
+      "value": "射速更快的消音步枪，远距离伤害略降。"
+    },
+    {
+      "key": "weapon.operator.desc",
+      "value": "栓动狙击枪，一发定胜负，拉栓慢。"
+    },
+    {
+      "key": "weapon.ghost.desc",
+      "value": "安静准确的副武器。"
+    },
+    {
+      "key": "weapon.sheriff.desc",
+      "value": "大口径左轮，爆头收益高。"
+    },
+    {
+      "key": "weapon.knife.desc",
+      "value": "移动最快，背刺伤害最高。"
+    },
+    {
+      "key": "weapon.starting_pistol.desc",
+      "value": "每回合免费配发的手枪。"
+    },
+    {
+      "key": "map.dockyard",
+      "value": "码头"
+    },
+    {
+      "key": "map.range",
+      "value": "靶场"
+    },
+    {
+      "key": "map.movement_range",
+      "value": "移动训练场"
+    },
+    {
+      "key": "mode.match",
+      "value": "五对五比赛"
+    },
+    {
+      "key": "mode.range",
+      "value": "靶场"
+    },
+    {
+      "key": "mode.clicking",
+      "value": "点击反应"
+    },
+    {
+      "key": "mode.tracking",
+      "value": "追踪"
+    },
+    {
+      "key": "mode.peek",
+      "value": "峰窥 / 预瞄"
+    },
+    {
+      "key": "mode.duel",
+      "value": "1v1 机器人"
+    },
+    {
+      "key": "mode.free_practice",
+      "value": "自由练习"
+    },
+    {
+      "key": "mode.bot_range",
+      "value": "机器人靶场"
+    },
+    {
+      "key": "mode.weapon_viewer",
+      "value": "武器查看器"
+    },
+    {
+      "key": "mode.benchmark",
+      "value": "性能基准"
+    },
+    {
+      "key": "region.atk_spawn",
+      "value": "进攻出生点"
+    },
+    {
+      "key": "region.atk_yard",
+      "value": "进攻前院"
+    },
+    {
+      "key": "region.a_long",
+      "value": "A 长道"
+    },
+    {
+      "key": "region.a_short",
+      "value": "A 短道"
+    },
+    {
+      "key": "region.site_a",
+      "value": "A 点"
+    },
+    {
+      "key": "region.mid",
+      "value": "中路"
+    },
+    {
+      "key": "region.mid_link",
+      "value": "中路连廊"
+    },
+    {
+      "key": "region.b_short",
+      "value": "B 短道"
+    },
+    {
+      "key": "region.b_tunnel",
+      "value": "B 隧道"
+    },
+    {
+      "key": "region.site_b",
+      "value": "B 点"
+    },
+    {
+      "key": "region.def_yard",
+      "value": "防守后院"
+    },
+    {
+      "key": "region.def_spawn",
+      "value": "防守出生点"
+    },
+    {
+      "key": "region.unknown",
+      "value": "未知区域"
+    },
+    {
+      "key": "action.forward",
+      "value": "前进"
+    },
+    {
+      "key": "action.back",
+      "value": "后退"
+    },
+    {
+      "key": "action.left",
+      "value": "左移"
+    },
+    {
+      "key": "action.right",
+      "value": "右移"
+    },
+    {
+      "key": "action.jump",
+      "value": "跳"
+    },
+    {
+      "key": "action.crouch",
+      "value": "蹲"
+    },
+    {
+      "key": "action.walk",
+      "value": "静步"
+    },
+    {
+      "key": "action.reload",
+      "value": "换弹"
+    },
+    {
+      "key": "action.slot_primary",
+      "value": "切到主武器"
+    },
+    {
+      "key": "action.slot_sidearm",
+      "value": "切到手枪"
+    },
+    {
+      "key": "action.slot_knife",
+      "value": "切到刀"
+    },
+    {
+      "key": "action.cycle_primary",
+      "value": "换下一把主武器"
+    },
+    {
+      "key": "action.cycle_sidearm",
+      "value": "换下一把手枪"
+    },
+    {
+      "key": "action.place_target",
+      "value": "自由练习·放靶"
+    },
+    {
+      "key": "action.remove_last_target",
+      "value": "自由练习·删最后一个靶"
+    },
+    {
+      "key": "action.clear_targets",
+      "value": "自由练习·清空靶"
+    },
+    {
+      "key": "action.distance_down",
+      "value": "自由练习·距离-"
+    },
+    {
+      "key": "action.distance_up",
+      "value": "自由练习·距离+"
+    },
+    {
+      "key": "action.size_down",
+      "value": "自由练习·大小-"
+    },
+    {
+      "key": "action.size_up",
+      "value": "自由练习·大小+"
+    },
+    {
+      "key": "action.speed_down",
+      "value": "自由练习·速度-"
+    },
+    {
+      "key": "action.speed_up",
+      "value": "自由练习·速度+"
+    },
+    {
+      "key": "action.inspect",
+      "value": "检视武器"
+    },
+    {
+      "key": "action.slot_spike",
+      "value": "脉冲核心（4 槽）"
+    },
+    {
+      "key": "action.drop_spike",
+      "value": "丢弃脉冲核心"
+    },
+    {
+      "key": "action.fire",
+      "value": "开火"
+    },
+    {
+      "key": "action.aim",
+      "value": "开镜"
+    },
+    {
+      "key": "action.buy",
+      "value": "购买"
+    },
+    {
+      "key": "action.scoreboard",
+      "value": "记分板"
+    },
+    {
+      "key": "action.map",
+      "value": "大地图"
+    },
+    {
+      "key": "action.use",
+      "value": "使用 / 拆除"
+    },
+    {
+      "key": "action.pause",
+      "value": "暂停"
+    },
+    {
+      "key": "training.title",
+      "value": "练枪"
+    },
+    {
+      "key": "training.start",
+      "value": "开始"
+    },
+    {
+      "key": "training.score",
+      "value": "得分"
+    },
+    {
+      "key": "training.accuracy",
+      "value": "命中率"
+    },
+    {
+      "key": "training.time",
+      "value": "用时"
+    },
+    {
+      "key": "training.targets",
+      "value": "目标 {0}/{1}"
+    },
+    {
+      "key": "training.difficulty",
+      "value": "难度"
+    },
+    {
+      "key": "training.weapon",
+      "value": "武器"
+    },
+    {
+      "key": "training.results",
+      "value": "训练结果"
+    },
+    {
+      "key": "training.again",
+      "value": "再来一次"
+    },
+    {
+      "key": "training.bot_count",
+      "value": "机器人数量"
+    },
+    {
+      "key": "training.distance",
+      "value": "距离"
+    },
+    {
+      "key": "training.behaviour",
+      "value": "行为"
+    },
+    {
+      "key": "training.armor",
+      "value": "护甲"
+    },
+    {
+      "key": "training.preset",
+      "value": "预设"
+    },
+    {
+      "key": "firstrun.quality_recommended",
+      "value": "按这台机器推荐：{0}（可以改）"
+    },
+    {
+      "key": "loading.match_failed",
+      "value": "比赛没能开始"
+    },
+    {
+      "key": "loading.step_audio",
+      "value": "初始化音频"
+    },
+    {
+      "key": "loading.step_cleanup",
+      "value": "清理上一局"
+    },
+    {
+      "key": "loading.step_map",
+      "value": "构建地图与导航"
+    },
+    {
+      "key": "loading.step_match",
+      "value": "创建比赛与机器人"
+    },
+    {
+      "key": "loading.step_range",
+      "value": "布置靶场"
+    },
+    {
+      "key": "loading.step_settings",
+      "value": "读取设置与存档"
+    },
+    {
+      "key": "loading.step_shaders",
+      "value": "预热着色器"
+    },
+    {
+      "key": "loading.step_verify",
+      "value": "检查入场"
+    },
+    {
+      "key": "pause.abandon_match",
+      "value": "放弃比赛"
+    },
+    {
+      "key": "pause.end_session",
+      "value": "结束本局 · 看成绩"
+    },
+    {
+      "key": "pause.esc_hint",
+      "value": "Esc 继续"
+    },
+    {
+      "key": "settings.crosshair_bad_code",
+      "value": "准星代码不对"
+    },
+    {
+      "key": "settings.crosshair_editor",
+      "value": "打开准星编辑器"
+    },
+    {
+      "key": "settings.crosshair_note",
+      "value": "编辑器里可调颜色、点、内线、外线与描边；下面是代码导入导出。"
+    },
+    {
+      "key": "settings.damage_test",
+      "value": "伤害测试页"
+    },
+    {
+      "key": "settings.display_mode_note",
+      "value": "全屏为无边框窗口；本作不提供独占全屏。改分辨率后 15 秒内确认，否则自动还原。"
+    },
+    {
+      "key": "settings.fov_note",
+      "value": "横向视野，默认 103°；超宽屏也锁横向，垂直视野会变小。"
+    },
+    {
+      "key": "settings.hold_only_note",
+      "value": "蹲与静步目前只有长按：输入层还没有切换通道，所以这里不放假开关。"
+    },
+    {
+      "key": "settings.output_device_note",
+      "value": "Unity 2022.3 不提供输出设备枚举，只能用系统默认设备；请在系统声音设置里切换。"
+    },
+    {
+      "key": "setup.disable_kill_reward",
+      "value": "关闭击杀奖励"
+    },
+    {
+      "key": "setup.practice",
+      "value": "练习选项"
+    },
+    {
+      "key": "setup.preset_load",
+      "value": "读取预设"
+    },
+    {
+      "key": "setup.preset_save",
+      "value": "保存预设"
+    },
+    {
+      "key": "setup.side_random",
+      "value": "随机"
+    },
+    {
+      "key": "training.device_drill",
+      "value": "脉冲核心演练"
+    },
+    {
+      "key": "training.walk_map",
+      "value": "逛地图"
+    },
+    {
+      "key": "weapon_range.calibration",
+      "value": "校准靶墙（F5/F6/F7 换 5/10/20 米）"
+    },
+    {
+      "key": "weapon_range.note",
+      "value": "校准靶墙试枪并记录弹道，自由练习可自己放靶调距离大小，查看器看模型与动画。"
+    },
+    {
+      "key": "training.hud_bot",
+      "value": "机器人靶场 · {0} 个    击杀 {1}    死亡 {2}    承伤 {3}"
+    },
+    {
+      "key": "training.hud_range",
+      "value": "靶场 · {0}    击倒 {1}    爆头 {2}"
+    },
+    {
+      "key": "training.hud_clicking",
+      "value": "{0}    命中 {1}    命中率 {2:0}%    得分 {3}"
+    },
+    {
+      "key": "training.hud_tracking",
+      "value": "{0}    贴靶 {1:0.0} 秒    {2:0}%    得分 {3}"
+    },
+    {
+      "key": "training.hud_peek",
+      "value": "峰窥 {0}/{1}    击杀 {2}    失手 {3}{4}"
+    },
+    {
+      "key": "training.hud_peek_avg",
+      "value": "    平均 {0:0.00} 秒"
+    },
+    {
+      "key": "training.hud_duel",
+      "value": "第 {0} 回合    你 {1} : {2} 机器人    {3}"
+    },
+    {
+      "key": "training.hud_free",
+      "value": "距离 {0:0} 米    大小 {1:0.0}×    速度 {2:0.0} 米/秒    靶 {3}/{4}    击倒 {5}"
+    },
+    {
+      "key": "training.hint_clicking",
+      "value": "打掉一个立刻补一个 · 站稳再开枪"
+    },
+    {
+      "key": "training.hint_tracking",
+      "value": "把准星贴在靶上计时（变绿就是贴住了），开不开枪都算"
+    },
+    {
+      "key": "training.hint_peek",
+      "value": "预瞄一个拐角的爆头线 · 机器人探头急停后会开枪，每次血量回满"
+    },
+    {
+      "key": "training.hint_duel",
+      "value": "先赢 3 个回合 · 机器人会走位急停，站着不动会被打"
+    },
+    {
+      "key": "training.hint_free",
+      "value": "{0} 放靶 · {1}/{2} 距离 · {3}/{4} 大小 · {5}/{6} 速度 · {7} 删最后一个 · {8} 清空"
+    },
+    {
+      "key": "training.hint_bot",
+      "value": "机器人与你同枪同散布：跑动不准、急停才准，不透视 · Esc 结束看汇总"
+    },
+    {
+      "key": "training.hint_range",
+      "value": "静止靶和移动靶都不反击 · 东侧有 5–50 米距离靶 · 想对枪去峰窥或 1v1"
+    },
+    {
+      "key": "common.no_data",
+      "value": "无数据"
+    },
+    {
+      "key": "death.damage_to_killer",
+      "value": "你对击杀者的伤害"
+    },
+    {
+      "key": "death.hit_zone",
+      "value": "命中部位"
+    },
+    {
+      "key": "death.killer_remaining",
+      "value": "击杀者剩余生命"
+    },
+    {
+      "key": "death.reaction_window",
+      "value": "还击时间窗"
+    },
+    {
+      "key": "results.kill_board",
+      "value": "击杀榜"
+    },
+    {
+      "key": "results.kills_by_distance",
+      "value": "按距离（米）"
+    },
+    {
+      "key": "results.kills_by_zone",
+      "value": "按部位"
+    },
+    {
+      "key": "results.no_recording",
+      "value": "无逐次记录：这是阶段5之前的比赛，距离、部位与回合内时间没有保存，不作推测。"
+    },
+    {
+      "key": "results.reason_attackers_out",
+      "value": "攻方全灭"
+    },
+    {
+      "key": "results.reason_defenders_out",
+      "value": "守方全灭"
+    },
+    {
+      "key": "results.reason_defused",
+      "value": "拆除成功"
+    },
+    {
+      "key": "results.reason_detonation",
+      "value": "引爆"
+    },
+    {
+      "key": "results.reason_forced",
+      "value": "调试强制"
+    },
+    {
+      "key": "results.reason_time",
+      "value": "时间到"
+    },
+    {
+      "key": "results.round_start_credits",
+      "value": "每回合开始时全队点数"
+    },
+    {
+      "key": "results.top_damage",
+      "value": "伤害最高"
+    },
+    {
+      "key": "results.view_statistics",
+      "value": "查看统计"
+    },
+    {
+      "key": "stats.adr_trend",
+      "value": "每场场均伤害"
+    },
+    {
+      "key": "stats.match_history",
+      "value": "比赛历史"
+    },
+    {
+      "key": "stats.recorded_matches",
+      "value": "有逐次记录的比赛"
+    },
+    {
+      "key": "stats.rounds",
+      "value": "回合"
+    },
+    {
+      "key": "stats.unrecorded_note",
+      "value": "行尾的 · 表示阶段5之前的比赛：只有可推导的统计，没有逐次记录。"
+    },
+    {
+      "key": "settings.team_panel_right",
+      "value": "队友面板放右侧"
+    },
+    {
+      "key": "banner.device_picked_up",
+      "value": "队友已拾起脉冲核心"
+    },
+    {
+      "key": "hud.debug_latency",
+      "value": "本地延迟估算 ~{0} ms"
+    },
+    {
+      "key": "hud.buy_countdown",
+      "value": "购买阶段 {0} 秒"
+    },
+    {
+      "key": "scoreboard.history_legend",
+      "value": "回合历史：颜色=胜方 · 叉=全歼 菱形=引爆 盾=拆除 时钟=超时 圈=强制"
+    },
+    {
+      "key": "action.spectate_switch",
+      "value": "切换观战队友"
+    },
+    {
+      "key": "action.drop_weapon",
+      "value": "丢弃当前武器"
+    },
+    {
+      "key": "action.previous_weapon",
+      "value": "切回上一把武器"
+    },
+    {
+      "key": "hud.drop_weapon_hint",
+      "value": "{0} 丢弃当前武器"
+    },
+    {
+      "key": "hud.weapon_dropped",
+      "value": "已丢弃 {0} · 队友可拾取"
+    },
+    {
+      "key": "hud.weapon_drop_refused",
+      "value": "当前武器不能丢弃"
+    },
+    {
+      "key": "objective.carry_buy",
+      "value": "你携带着脉冲核心 · {0} 商店，回合开始带它去安装区"
+    },
+    {
+      "key": "buy.for_teammate_hint",
+      "value": "左键为自己买 · 右键请求队友帮买 · 点击队友卡为队友帮买/退款"
+    },
+    {
+      "key": "buy.select_teammate",
+      "value": "队友（点击帮买/退款）"
+    },
+    {
+      "key": "buy.teammate_needs_rifle",
+      "value": "缺主武器"
+    },
+    {
+      "key": "buy.teammate_has_rifle",
+      "value": "已有主武器"
+    },
+    {
+      "key": "buy.gift_done",
+      "value": "已为 {0} 购买 {1}"
+    },
+    {
+      "key": "buy.gift_refunded",
+      "value": "已退回为 {0} 购买的 {1}"
+    },
+    {
+      "key": "buy.gift_refused",
+      "value": "帮买失败：队友已有该装备或点数不足"
+    },
+    {
+      "key": "buy.gift_received",
+      "value": "{0} 为你购买了 {1}"
+    },
+    {
+      "key": "weapon.stinger",
+      "value": "棘刺冲锋枪"
+    },
+    {
+      "key": "weapon.stinger.desc",
+      "value": "射速极快的近距离冲锋枪，开镜四连发。"
+    },
+    {
+      "key": "weapon.spectre",
+      "value": "夜巡冲锋枪"
+    },
+    {
+      "key": "weapon.spectre.desc",
+      "value": "消音冲锋枪，半起局的主力。"
+    },
+    {
+      "key": "weapon.ares",
+      "value": "铁砧机枪"
+    },
+    {
+      "key": "weapon.ares.desc",
+      "value": "持续开火射速爬升、散布收紧的机枪。"
+    },
+    {
+      "key": "weapon.odin",
+      "value": "风暴眼机枪"
+    },
+    {
+      "key": "weapon.odin.desc",
+      "value": "百发弹链封锁要道，开镜即满射速。"
+    },
+    {
+      "key": "weapon.marshal",
+      "value": "桅杆狙击枪"
+    },
+    {
+      "key": "weapon.marshal.desc",
+      "value": "便宜的狙击枪，无甲一枪倒，逐发装填。"
+    },
+    {
+      "key": "weapon.outlaw",
+      "value": "双生狙击枪"
+    },
+    {
+      "key": "weapon.outlaw.desc",
+      "value": "双管狙击枪，逐管装填，打一发还能打一发。"
+    },
+    {
+      "key": "buy.smg",
+      "value": "冲锋枪"
+    },
+    {
+      "key": "buy.heavy",
+      "value": "重型武器"
+    },
+    {
+      "key": "buy.request_hint",
+      "value": "右键请求队友帮买"
+    },
+    {
+      "key": "buy.request_reserved",
+      "value": "队友已接单"
+    },
+    {
+      "key": "buy.request_expired",
+      "value": "请求已过期"
+    },
+    {
+      "key": "buy.request_fulfilled",
+      "value": "{0} 已为你买下 {1}"
+    },
+    {
+      "key": "buy.request_marker",
+      "value": "请求 {0} · {1} 点数"
+    },
+    {
+      "key": "buy.gift_planned",
+      "value": "{0} 将为 {1} 购买 {2}"
+    },
+    {
+      "key": "buy.gift_drop_hint",
+      "value": "赠送的武器在附近发光，走过去拾取"
+    }    ,
+    {
+      "key": "buy.request_click_help",
+      "value": "请求 {0} · 点击帮买"
+    }    ,
+    {
+      "key": "buy.gift_teammate",
+      "value": "{0} 为 {1} 购买了 {2}"
+    }    ,
+    {
+      "key": "buy.gift_click_refund",
+      "value": "已帮买 {0} · 点击退款"
+    }    ,
+    {
+      "key": "settings.auto_pickup",
+      "value": "自动拾取"
+    }    ,
+    {
+      "key": "settings.auto_pickup_note",
+      "value": "开：空槽自动捡枪、走过去自动捡脉冲核心；关：枪和核心都按 F 手动拾取"
+    }
+  ]
+}

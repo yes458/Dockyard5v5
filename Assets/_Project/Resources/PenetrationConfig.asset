@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bcd78e0e46d54d5881f9f5442b67983a, type: 3}
+  m_Name: PenetrationConfig
+  m_EditorClassIdentifier: 
+  SoftMaxThickness:
+  - 0.3
+  - 0.6
+  - 1
+  HardMaxThickness:
+  - 0
+  - 0.4
+  - 0.9
+  MetalMaxThickness:
+  - 0
+  - 0
+  - 0.3
+  ThicknessConfidence: 2
+  RetentionNear: 0.9
+  RetentionFar: 0.5
+  RetentionConfidence: 2
+  MaxPenetrations: 3
+  StopsAtPlayer: 1
+  ExitOffset: 0.01
+  CraterThicknessRatio: 1.5
+  FixedExitProbeDistance: 4
+  BulletHoleDecalSize: 0.055
+  CraterDecalSize: 0.13
+  BulletHoleDecalAlpha: 0.95
+  CraterDecalAlpha: 0.85
+  ExitParticleCount: 10
+  ExitParticleSpeed: 2.2
+  ExitParticleLifetime: 0.45
+  ExitParticleSize: 0.035
+  Profiles:
+  - {fileID: 11400000, guid: 52e46792a0e74a04be3405e9773e6678, type: 2}
+  - {fileID: 11400000, guid: cc2e83ec7a6b44c4a794aea4114f8531, type: 2}
+  - {fileID: 11400000, guid: e6661c49929e4b2488f84b2b0c0e7360, type: 2}
+  - {fileID: 11400000, guid: fca612f2b82d48ad9ee7d9b7d94bc063, type: 2}
+  - {fileID: 11400000, guid: 437b72414b0649d6a3b5e6b57f97e229, type: 2}
+  - {fileID: 11400000, guid: 48244611121a419989418838697595a4, type: 2}

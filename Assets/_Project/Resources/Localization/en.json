@@ -1,0 +1,2861 @@
+{
+  "language": "en",
+  "entries": [
+    {
+      "key": "app.title",
+      "value": "DOCKYARD 5v5"
+    },
+    {
+      "key": "app.subtitle",
+      "value": "5v5 tactical match · local bots"
+    },
+    {
+      "key": "app.version",
+      "value": "Version {0}"
+    },
+    {
+      "key": "common.back",
+      "value": "Back"
+    },
+    {
+      "key": "common.apply",
+      "value": "Apply"
+    },
+    {
+      "key": "common.cancel",
+      "value": "Cancel"
+    },
+    {
+      "key": "common.confirm",
+      "value": "Confirm"
+    },
+    {
+      "key": "common.close",
+      "value": "Close"
+    },
+    {
+      "key": "common.save",
+      "value": "Save"
+    },
+    {
+      "key": "common.reset",
+      "value": "Reset to default"
+    },
+    {
+      "key": "common.reset_all",
+      "value": "Reset all"
+    },
+    {
+      "key": "common.on",
+      "value": "On"
+    },
+    {
+      "key": "common.off",
+      "value": "Off"
+    },
+    {
+      "key": "common.yes",
+      "value": "Yes"
+    },
+    {
+      "key": "common.no",
+      "value": "No"
+    },
+    {
+      "key": "common.none",
+      "value": "None"
+    },
+    {
+      "key": "common.default",
+      "value": "Default"
+    },
+    {
+      "key": "common.custom",
+      "value": "Custom"
+    },
+    {
+      "key": "common.low",
+      "value": "Low"
+    },
+    {
+      "key": "common.medium",
+      "value": "Medium"
+    },
+    {
+      "key": "common.high",
+      "value": "High"
+    },
+    {
+      "key": "common.seconds",
+      "value": "{0} s"
+    },
+    {
+      "key": "common.metres",
+      "value": "{0} m"
+    },
+    {
+      "key": "common.loading",
+      "value": "Loading…"
+    },
+    {
+      "key": "common.credits",
+      "value": "{0} credits"
+    },
+    {
+      "key": "common.round",
+      "value": "Round {0}"
+    },
+    {
+      "key": "common.player",
+      "value": "Player"
+    },
+    {
+      "key": "common.you",
+      "value": "You"
+    },
+    {
+      "key": "common.teammate",
+      "value": "Teammate"
+    },
+    {
+      "key": "common.enemy",
+      "value": "Enemy"
+    },
+    {
+      "key": "common.dead",
+      "value": "Eliminated"
+    },
+    {
+      "key": "common.alive",
+      "value": "Alive"
+    },
+    {
+      "key": "common.press_key",
+      "value": "Press {0}"
+    },
+    {
+      "key": "common.hold_key",
+      "value": "Hold {0}"
+    },
+    {
+      "key": "common.export",
+      "value": "Export"
+    },
+    {
+      "key": "common.copy",
+      "value": "Copy"
+    },
+    {
+      "key": "common.delete",
+      "value": "Delete"
+    },
+    {
+      "key": "common.search",
+      "value": "Search"
+    },
+    {
+      "key": "common.total",
+      "value": "Total"
+    },
+    {
+      "key": "common.average",
+      "value": "Average"
+    },
+    {
+      "key": "menu.start_match",
+      "value": "Start Match"
+    },
+    {
+      "key": "menu.training",
+      "value": "Training"
+    },
+    {
+      "key": "menu.weapon_range",
+      "value": "Weapon Range"
+    },
+    {
+      "key": "menu.statistics",
+      "value": "Statistics"
+    },
+    {
+      "key": "menu.settings",
+      "value": "Settings"
+    },
+    {
+      "key": "menu.about",
+      "value": "About"
+    },
+    {
+      "key": "menu.quit",
+      "value": "Quit"
+    },
+    {
+      "key": "menu.resume",
+      "value": "Resume"
+    },
+    {
+      "key": "menu.continue",
+      "value": "Continue"
+    },
+    {
+      "key": "menu.return_to_menu",
+      "value": "Return to Main Menu"
+    },
+    {
+      "key": "menu.quit_confirm",
+      "value": "Quit the game?"
+    },
+    {
+      "key": "menu.leave_match",
+      "value": "Leave Match"
+    },
+    {
+      "key": "menu.leave_match_confirm",
+      "value": "This match will not be saved if you leave. Leave anyway?"
+    },
+    {
+      "key": "menu.paused",
+      "value": "Paused"
+    },
+    {
+      "key": "menu.restart",
+      "value": "Restart"
+    },
+    {
+      "key": "menu.benchmark",
+      "value": "Benchmark"
+    },
+    {
+      "key": "menu.view_weapons",
+      "value": "Weapon Viewer"
+    },
+    {
+      "key": "menu.bot_range",
+      "value": "Bot Range"
+    },
+    {
+      "key": "menu.how_to_play",
+      "value": "How to Play"
+    },
+    {
+      "key": "menu.last_match",
+      "value": "Last Match"
+    },
+    {
+      "key": "menu.no_history",
+      "value": "No records yet"
+    },
+    {
+      "key": "setup.title",
+      "value": "Match Setup"
+    },
+    {
+      "key": "setup.map",
+      "value": "Map"
+    },
+    {
+      "key": "setup.mode",
+      "value": "Mode"
+    },
+    {
+      "key": "setup.format",
+      "value": "Format"
+    },
+    {
+      "key": "setup.format.standard",
+      "value": "Standard"
+    },
+    {
+      "key": "setup.format.short",
+      "value": "Short"
+    },
+    {
+      "key": "setup.format.custom",
+      "value": "Custom"
+    },
+    {
+      "key": "setup.side",
+      "value": "Starting Side"
+    },
+    {
+      "key": "setup.team_size",
+      "value": "Team Size"
+    },
+    {
+      "key": "setup.ally_difficulty",
+      "value": "Teammate Difficulty"
+    },
+    {
+      "key": "setup.enemy_difficulty",
+      "value": "Enemy Difficulty"
+    },
+    {
+      "key": "setup.ally_tactics",
+      "value": "Teammate Tactics"
+    },
+    {
+      "key": "setup.enemy_tactics",
+      "value": "Enemy Tactics"
+    },
+    {
+      "key": "setup.adaptive_ai",
+      "value": "Adaptive AI"
+    },
+    {
+      "key": "setup.tactical_ai",
+      "value": "Tactical AI"
+    },
+    {
+      "key": "setup.seed",
+      "value": "Seed"
+    },
+    {
+      "key": "setup.random_seed",
+      "value": "Randomize"
+    },
+    {
+      "key": "setup.rounds_to_win",
+      "value": "Rounds to Win"
+    },
+    {
+      "key": "setup.rounds_per_half",
+      "value": "Rounds per Half"
+    },
+    {
+      "key": "setup.overtime",
+      "value": "Overtime"
+    },
+    {
+      "key": "setup.starting_credits",
+      "value": "Starting Credits"
+    },
+    {
+      "key": "setup.buy_time",
+      "value": "Buy Time"
+    },
+    {
+      "key": "setup.round_time",
+      "value": "Round Time"
+    },
+    {
+      "key": "setup.friendly_fire",
+      "value": "Friendly Fire"
+    },
+    {
+      "key": "setup.unlimited_credits",
+      "value": "Unlimited Credits"
+    },
+    {
+      "key": "setup.auto_bot_purchases",
+      "value": "Bots Buy Automatically"
+    },
+    {
+      "key": "setup.skip_round_end",
+      "value": "Skip Round-End Delay"
+    },
+    {
+      "key": "setup.preset",
+      "value": "Preset"
+    },
+    {
+      "key": "setup.start",
+      "value": "Start"
+    },
+    {
+      "key": "setup.difficulty.easy",
+      "value": "Easy"
+    },
+    {
+      "key": "setup.difficulty.normal",
+      "value": "Normal"
+    },
+    {
+      "key": "setup.difficulty.hard",
+      "value": "Hard"
+    },
+    {
+      "key": "setup.difficulty.expert",
+      "value": "Expert"
+    },
+    {
+      "key": "setup.difficulty.master",
+      "value": "Master"
+    },
+    {
+      "key": "setup.difficulty.apex",
+      "value": "Apex"
+    },
+    {
+      "key": "side.attack",
+      "value": "Attack"
+    },
+    {
+      "key": "side.defense",
+      "value": "Defense"
+    },
+    {
+      "key": "side.alpha",
+      "value": "Blue Team"
+    },
+    {
+      "key": "side.bravo",
+      "value": "Orange Team"
+    },
+    {
+      "key": "phase.setup",
+      "value": "Setup"
+    },
+    {
+      "key": "phase.buy",
+      "value": "Buy Phase"
+    },
+    {
+      "key": "phase.live",
+      "value": "Round Live"
+    },
+    {
+      "key": "phase.round_end",
+      "value": "Round End"
+    },
+    {
+      "key": "phase.halftime",
+      "value": "Halftime"
+    },
+    {
+      "key": "phase.overtime",
+      "value": "Overtime"
+    },
+    {
+      "key": "phase.match_end",
+      "value": "Match End"
+    },
+    {
+      "key": "reason.detonation",
+      "value": "Pulse core detonated"
+    },
+    {
+      "key": "reason.defused",
+      "value": "Pulse core defused"
+    },
+    {
+      "key": "reason.defenders_eliminated",
+      "value": "Defenders eliminated"
+    },
+    {
+      "key": "reason.attackers_eliminated",
+      "value": "Attackers eliminated"
+    },
+    {
+      "key": "reason.time_expired",
+      "value": "Time expired"
+    },
+    {
+      "key": "reason.forced",
+      "value": "Debug win"
+    },
+    {
+      "key": "hud.health",
+      "value": "Health"
+    },
+    {
+      "key": "hud.armor",
+      "value": "Armor"
+    },
+    {
+      "key": "hud.ammo",
+      "value": "Ammo"
+    },
+    {
+      "key": "hud.reserve",
+      "value": "Reserve"
+    },
+    {
+      "key": "hud.reloading",
+      "value": "Reloading…"
+    },
+    {
+      "key": "hud.no_ammo",
+      "value": "No reserve ammo"
+    },
+    {
+      "key": "hud.low_ammo",
+      "value": "Low ammo"
+    },
+    {
+      "key": "hud.credits",
+      "value": "Credits"
+    },
+    {
+      "key": "hud.alive_count",
+      "value": "{0} alive"
+    },
+    {
+      "key": "hud.timer",
+      "value": "Time"
+    },
+    {
+      "key": "hud.overtime",
+      "value": "Overtime"
+    },
+    {
+      "key": "hud.match_point",
+      "value": "Match Point"
+    },
+    {
+      "key": "hud.site_a",
+      "value": "Site A"
+    },
+    {
+      "key": "hud.site_b",
+      "value": "Site B"
+    },
+    {
+      "key": "hud.device",
+      "value": "Pulse Core"
+    },
+    {
+      "key": "hud.device_carried",
+      "value": "You have the pulse core"
+    },
+    {
+      "key": "hud.device_dropped",
+      "value": "Pulse core dropped"
+    },
+    {
+      "key": "hud.device_planted",
+      "value": "Pulse core planted"
+    },
+    {
+      "key": "hud.planting",
+      "value": "Planting…"
+    },
+    {
+      "key": "hud.defusing",
+      "value": "Defusing…"
+    },
+    {
+      "key": "hud.defuse_checkpoint",
+      "value": "Defuse checkpoint reached"
+    },
+    {
+      "key": "hud.buy_hint",
+      "value": "Press {0} to buy"
+    },
+    {
+      "key": "hud.buy_closed",
+      "value": "Buying closed"
+    },
+    {
+      "key": "hud.outside_buy_zone",
+      "value": "Outside the buy zone"
+    },
+    {
+      "key": "hud.plant_hint",
+      "value": "Hold {0} in a site to plant the pulse core"
+    },
+    {
+      "key": "hud.defuse_hint",
+      "value": "Hold {0} to defuse the pulse core"
+    },
+    {
+      "key": "hud.pickup_hint",
+      "value": "Press {0} to pick up"
+    },
+    {
+      "key": "hud.drop_hint",
+      "value": "Press {0} to drop the pulse core"
+    },
+    {
+      "key": "hud.map_hint",
+      "value": "Hold {0} for the full map"
+    },
+    {
+      "key": "hud.scoreboard_hint",
+      "value": "Hold {0} for the scoreboard"
+    },
+    {
+      "key": "hud.walking",
+      "value": "Walking"
+    },
+    {
+      "key": "hud.crouched",
+      "value": "Crouched"
+    },
+    {
+      "key": "hud.headshot",
+      "value": "Headshot"
+    },
+    {
+      "key": "hud.assist",
+      "value": "Assist"
+    },
+    {
+      "key": "hud.kill_streak",
+      "value": "{0} kills"
+    },
+    {
+      "key": "hud.first_kill",
+      "value": "First kill"
+    },
+    {
+      "key": "hud.damage_dealt",
+      "value": "Damage dealt {0}"
+    },
+    {
+      "key": "hud.damage_taken",
+      "value": "Damage taken {0}"
+    },
+    {
+      "key": "hud.spectating",
+      "value": "Spectating"
+    },
+    {
+      "key": "hud.debug_fps",
+      "value": "FPS {0}"
+    },
+    {
+      "key": "hud.debug_frame_ms",
+      "value": "Frame {0} ms"
+    },
+    {
+      "key": "hud.debug_position",
+      "value": "Position {0}"
+    },
+    {
+      "key": "hud.debug_speed",
+      "value": "Speed {0} m/s"
+    },
+    {
+      "key": "hud.debug_tick",
+      "value": "Tick {0}"
+    },
+    {
+      "key": "hud.debug_seed",
+      "value": "Seed {0}"
+    },
+    {
+      "key": "hud.north",
+      "value": "N"
+    },
+    {
+      "key": "hud.you_marker",
+      "value": "You"
+    },
+    {
+      "key": "banner.round_start",
+      "value": "Round {0}"
+    },
+    {
+      "key": "banner.buy_phase",
+      "value": "Buy Phase"
+    },
+    {
+      "key": "banner.round_live",
+      "value": "Round Start"
+    },
+    {
+      "key": "banner.round_won",
+      "value": "Round Won"
+    },
+    {
+      "key": "banner.round_lost",
+      "value": "Round Lost"
+    },
+    {
+      "key": "banner.halftime",
+      "value": "Halftime"
+    },
+    {
+      "key": "banner.overtime",
+      "value": "Overtime"
+    },
+    {
+      "key": "banner.match_point",
+      "value": "Match Point"
+    },
+    {
+      "key": "banner.device_planted_a",
+      "value": "Pulse core planted at A"
+    },
+    {
+      "key": "banner.device_planted_b",
+      "value": "Pulse core planted at B"
+    },
+    {
+      "key": "banner.device_defused",
+      "value": "Pulse core defused"
+    },
+    {
+      "key": "banner.device_detonated",
+      "value": "Pulse core detonated"
+    },
+    {
+      "key": "banner.last_alive",
+      "value": "You are the last one alive"
+    },
+    {
+      "key": "banner.clutch",
+      "value": "Clutch"
+    },
+    {
+      "key": "banner.flawless",
+      "value": "Flawless round"
+    },
+    {
+      "key": "banner.thrifty",
+      "value": "Thrifty win"
+    },
+    {
+      "key": "banner.match_won",
+      "value": "Victory"
+    },
+    {
+      "key": "banner.match_lost",
+      "value": "Defeat"
+    },
+    {
+      "key": "banner.draw",
+      "value": "Draw"
+    },
+    {
+      "key": "banner.switching_sides",
+      "value": "You will switch to {0}"
+    },
+    {
+      "key": "objective.attack",
+      "value": "Plant the pulse core or eliminate the defenders"
+    },
+    {
+      "key": "objective.defend",
+      "value": "Stop the plant, or defuse the pulse core"
+    },
+    {
+      "key": "objective.planted_attack",
+      "value": "Protect the pulse core until it detonates"
+    },
+    {
+      "key": "objective.planted_defend",
+      "value": "Reach {0} and defuse the pulse core"
+    },
+    {
+      "key": "objective.buy",
+      "value": "Buy equipment, then move to a site"
+    },
+    {
+      "key": "objective.retake",
+      "value": "Retake {0}"
+    },
+    {
+      "key": "objective.save_weapon",
+      "value": "Consider saving your weapon if time is short"
+    },
+    {
+      "key": "objective.pick_up_device",
+      "value": "Pick up the dropped pulse core"
+    },
+    {
+      "key": "objective.training",
+      "value": "Eliminate the targets"
+    },
+    {
+      "key": "killfeed.title",
+      "value": "Kill Feed"
+    },
+    {
+      "key": "killfeed.headshot",
+      "value": "Headshot"
+    },
+    {
+      "key": "killfeed.wallbang",
+      "value": "Through wall"
+    },
+    {
+      "key": "killfeed.melee",
+      "value": "Melee"
+    },
+    {
+      "key": "scoreboard.title",
+      "value": "Scoreboard"
+    },
+    {
+      "key": "scoreboard.player",
+      "value": "Player"
+    },
+    {
+      "key": "scoreboard.kills",
+      "value": "K"
+    },
+    {
+      "key": "scoreboard.deaths",
+      "value": "D"
+    },
+    {
+      "key": "scoreboard.assists",
+      "value": "A"
+    },
+    {
+      "key": "scoreboard.kda",
+      "value": "K/D/A"
+    },
+    {
+      "key": "scoreboard.adr",
+      "value": "ADR"
+    },
+    {
+      "key": "scoreboard.damage",
+      "value": "Damage"
+    },
+    {
+      "key": "scoreboard.credits",
+      "value": "Credits"
+    },
+    {
+      "key": "scoreboard.weapon",
+      "value": "Weapon"
+    },
+    {
+      "key": "scoreboard.armor",
+      "value": "Armor"
+    },
+    {
+      "key": "scoreboard.first_kills",
+      "value": "First Kills"
+    },
+    {
+      "key": "scoreboard.plants",
+      "value": "Plants"
+    },
+    {
+      "key": "scoreboard.defuses",
+      "value": "Defuses"
+    },
+    {
+      "key": "scoreboard.alive",
+      "value": "Alive"
+    },
+    {
+      "key": "scoreboard.hidden",
+      "value": "—"
+    },
+    {
+      "key": "scoreboard.team_credits",
+      "value": "Team credits {0}"
+    },
+    {
+      "key": "scoreboard.rounds_won",
+      "value": "Rounds Won"
+    },
+    {
+      "key": "scoreboard.ping_local",
+      "value": "Local"
+    },
+    {
+      "key": "buy.title",
+      "value": "Buy"
+    },
+    {
+      "key": "buy.primary",
+      "value": "Primary"
+    },
+    {
+      "key": "buy.sidearm",
+      "value": "Sidearm"
+    },
+    {
+      "key": "buy.melee",
+      "value": "Melee"
+    },
+    {
+      "key": "buy.armor",
+      "value": "Armor"
+    },
+    {
+      "key": "buy.rifle",
+      "value": "Rifles"
+    },
+    {
+      "key": "buy.sniper",
+      "value": "Snipers"
+    },
+    {
+      "key": "buy.pistol",
+      "value": "Pistols"
+    },
+    {
+      "key": "buy.price",
+      "value": "{0} credits"
+    },
+    {
+      "key": "buy.owned",
+      "value": "Owned"
+    },
+    {
+      "key": "buy.cannot_afford",
+      "value": "Not enough credits"
+    },
+    {
+      "key": "buy.sell",
+      "value": "Sell"
+    },
+    {
+      "key": "buy.refund",
+      "value": "Refund"
+    },
+    {
+      "key": "buy.request",
+      "value": "Request"
+    },
+    {
+      "key": "buy.requested",
+      "value": "Requested"
+    },
+    {
+      "key": "buy.drop_for_teammate",
+      "value": "Buy for teammate"
+    },
+    {
+      "key": "buy.time_left",
+      "value": "{0} s to buy"
+    },
+    {
+      "key": "buy.next_round_min",
+      "value": "At least {0} next round"
+    },
+    {
+      "key": "buy.damage",
+      "value": "Damage"
+    },
+    {
+      "key": "buy.fire_rate",
+      "value": "Fire Rate"
+    },
+    {
+      "key": "buy.magazine",
+      "value": "Magazine"
+    },
+    {
+      "key": "buy.range",
+      "value": "Range"
+    },
+    {
+      "key": "buy.head",
+      "value": "Head"
+    },
+    {
+      "key": "buy.body",
+      "value": "Body"
+    },
+    {
+      "key": "buy.legs",
+      "value": "Legs"
+    },
+    {
+      "key": "death.title",
+      "value": "Death Recap"
+    },
+    {
+      "key": "death.killed_by",
+      "value": "Killed by {0}"
+    },
+    {
+      "key": "death.weapon",
+      "value": "Weapon"
+    },
+    {
+      "key": "death.damage_taken",
+      "value": "Damage taken"
+    },
+    {
+      "key": "death.damage_dealt",
+      "value": "Damage dealt"
+    },
+    {
+      "key": "death.hits",
+      "value": "{0} hits"
+    },
+    {
+      "key": "death.headshot",
+      "value": "Fatal hit was a headshot"
+    },
+    {
+      "key": "death.distance",
+      "value": "Distance {0} m"
+    },
+    {
+      "key": "death.no_damage",
+      "value": "No damage dealt this round"
+    },
+    {
+      "key": "death.incoming",
+      "value": "Incoming"
+    },
+    {
+      "key": "death.outgoing",
+      "value": "Outgoing"
+    },
+    {
+      "key": "death.skip",
+      "value": "Press {0} to skip"
+    },
+    {
+      "key": "spectate.title",
+      "value": "Spectating"
+    },
+    {
+      "key": "spectate.watching",
+      "value": "Watching {0}"
+    },
+    {
+      "key": "spectate.next",
+      "value": "Next teammate"
+    },
+    {
+      "key": "spectate.previous",
+      "value": "Previous teammate"
+    },
+    {
+      "key": "spectate.first_person",
+      "value": "First person"
+    },
+    {
+      "key": "spectate.free",
+      "value": "Free camera (debug only)"
+    },
+    {
+      "key": "spectate.no_teammates",
+      "value": "No living teammates to watch"
+    },
+    {
+      "key": "spectate.hint",
+      "value": "Press {0} to change teammate"
+    },
+    {
+      "key": "results.title",
+      "value": "Match Results"
+    },
+    {
+      "key": "results.round_title",
+      "value": "Round Summary"
+    },
+    {
+      "key": "results.victory",
+      "value": "Victory"
+    },
+    {
+      "key": "results.defeat",
+      "value": "Defeat"
+    },
+    {
+      "key": "results.draw",
+      "value": "Draw"
+    },
+    {
+      "key": "results.final_score",
+      "value": "Final score {0} : {1}"
+    },
+    {
+      "key": "results.mvp",
+      "value": "Match MVP"
+    },
+    {
+      "key": "results.round_mvp",
+      "value": "Round MVP"
+    },
+    {
+      "key": "results.timeline",
+      "value": "Round Timeline"
+    },
+    {
+      "key": "results.economy",
+      "value": "Economy"
+    },
+    {
+      "key": "results.kill_distribution",
+      "value": "Kill Distribution"
+    },
+    {
+      "key": "results.income",
+      "value": "Income"
+    },
+    {
+      "key": "results.income_win",
+      "value": "Round win"
+    },
+    {
+      "key": "results.income_loss",
+      "value": "Round loss"
+    },
+    {
+      "key": "results.income_kill",
+      "value": "Kill reward"
+    },
+    {
+      "key": "results.income_plant",
+      "value": "Plant reward"
+    },
+    {
+      "key": "results.income_loss_bonus",
+      "value": "Loss bonus"
+    },
+    {
+      "key": "results.export_json",
+      "value": "Export JSON"
+    },
+    {
+      "key": "results.export_csv",
+      "value": "Export CSV"
+    },
+    {
+      "key": "results.exported",
+      "value": "Exported to {0}"
+    },
+    {
+      "key": "results.export_failed",
+      "value": "Export failed: {0}"
+    },
+    {
+      "key": "results.rematch",
+      "value": "Rematch"
+    },
+    {
+      "key": "results.change_setup",
+      "value": "Change Setup"
+    },
+    {
+      "key": "results.headshot_rate",
+      "value": "Headshot rate"
+    },
+    {
+      "key": "results.accuracy",
+      "value": "Accuracy"
+    },
+    {
+      "key": "results.first_kills",
+      "value": "First kills"
+    },
+    {
+      "key": "results.clutches",
+      "value": "Clutches"
+    },
+    {
+      "key": "stats.title",
+      "value": "Statistics"
+    },
+    {
+      "key": "stats.matches",
+      "value": "Matches"
+    },
+    {
+      "key": "stats.wins",
+      "value": "Wins"
+    },
+    {
+      "key": "stats.win_rate",
+      "value": "Win rate"
+    },
+    {
+      "key": "stats.training",
+      "value": "Training History"
+    },
+    {
+      "key": "stats.best",
+      "value": "Best"
+    },
+    {
+      "key": "stats.recent",
+      "value": "Recent"
+    },
+    {
+      "key": "stats.no_data",
+      "value": "No data yet. Play a match first."
+    },
+    {
+      "key": "settings.title",
+      "value": "Settings"
+    },
+    {
+      "key": "settings.general",
+      "value": "General"
+    },
+    {
+      "key": "settings.controls",
+      "value": "Controls"
+    },
+    {
+      "key": "settings.crosshair",
+      "value": "Crosshair"
+    },
+    {
+      "key": "settings.video",
+      "value": "Video"
+    },
+    {
+      "key": "settings.audio",
+      "value": "Audio"
+    },
+    {
+      "key": "settings.accessibility",
+      "value": "Accessibility"
+    },
+    {
+      "key": "settings.gameplay",
+      "value": "Gameplay"
+    },
+    {
+      "key": "settings.hud",
+      "value": "HUD"
+    },
+    {
+      "key": "settings.language",
+      "value": "Language"
+    },
+    {
+      "key": "settings.language.zh_cn",
+      "value": "简体中文"
+    },
+    {
+      "key": "settings.language.en",
+      "value": "English"
+    },
+    {
+      "key": "settings.saved",
+      "value": "Settings saved"
+    },
+    {
+      "key": "settings.corrupt_recovered",
+      "value": "The settings file was corrupt. It was backed up and defaults were restored. Original kept as {0}."
+    },
+    {
+      "key": "settings.newer_version",
+      "value": "The settings file is from a newer version. It was backed up and defaults are in use."
+    },
+    {
+      "key": "settings.hud_scale",
+      "value": "HUD Scale"
+    },
+    {
+      "key": "settings.hud_layout",
+      "value": "HUD Layout Preset"
+    },
+    {
+      "key": "settings.hud_layout.standard",
+      "value": "Standard"
+    },
+    {
+      "key": "settings.hud_layout.compact",
+      "value": "Compact"
+    },
+    {
+      "key": "settings.hud_layout.minimal",
+      "value": "Minimal"
+    },
+    {
+      "key": "settings.hud_layout.competitive",
+      "value": "Competitive"
+    },
+    {
+      "key": "settings.show_top_bar",
+      "value": "Top Score Bar"
+    },
+    {
+      "key": "settings.show_team_panel",
+      "value": "Team Panel"
+    },
+    {
+      "key": "settings.show_killfeed",
+      "value": "Kill Feed"
+    },
+    {
+      "key": "settings.show_health",
+      "value": "Health and Armor"
+    },
+    {
+      "key": "settings.show_ammo",
+      "value": "Ammo and Weapon Bar"
+    },
+    {
+      "key": "settings.show_credits",
+      "value": "Credits"
+    },
+    {
+      "key": "settings.show_minimap",
+      "value": "Minimap"
+    },
+    {
+      "key": "settings.show_objective",
+      "value": "Objective Prompt"
+    },
+    {
+      "key": "settings.show_banners",
+      "value": "Banners"
+    },
+    {
+      "key": "settings.show_damage_direction",
+      "value": "Damage Direction"
+    },
+    {
+      "key": "settings.show_hitmarker",
+      "value": "Hitmarker"
+    },
+    {
+      "key": "settings.show_crosshair",
+      "value": "Crosshair"
+    },
+    {
+      "key": "settings.show_timer",
+      "value": "Timer"
+    },
+    {
+      "key": "settings.show_alive_blocks",
+      "value": "Alive Blocks"
+    },
+    {
+      "key": "settings.minimap_mode",
+      "value": "Minimap Orientation"
+    },
+    {
+      "key": "settings.minimap_north",
+      "value": "Fixed North"
+    },
+    {
+      "key": "settings.minimap_rotate",
+      "value": "Rotate With View"
+    },
+    {
+      "key": "settings.minimap_zoom",
+      "value": "Minimap Zoom"
+    },
+    {
+      "key": "settings.minimap_size",
+      "value": "Minimap Size"
+    },
+    {
+      "key": "settings.minimap_position",
+      "value": "Minimap Position"
+    },
+    {
+      "key": "settings.position_top_left",
+      "value": "Top Left"
+    },
+    {
+      "key": "settings.position_top_right",
+      "value": "Top Right"
+    },
+    {
+      "key": "settings.position_bottom_left",
+      "value": "Bottom Left"
+    },
+    {
+      "key": "settings.position_bottom_right",
+      "value": "Bottom Right"
+    },
+    {
+      "key": "settings.damage_numbers_training",
+      "value": "Damage Numbers in Training"
+    },
+    {
+      "key": "settings.damage_numbers_match",
+      "value": "Damage Numbers in Matches"
+    },
+    {
+      "key": "settings.death_recap",
+      "value": "Death Recap"
+    },
+    {
+      "key": "settings.killfeed_count",
+      "value": "Kill Feed Entries"
+    },
+    {
+      "key": "settings.numeric_countdown",
+      "value": "Numeric Countdown"
+    },
+    {
+      "key": "settings.debug_overlay",
+      "value": "Debug Overlay"
+    },
+    {
+      "key": "settings.show_fps",
+      "value": "Show FPS"
+    },
+    {
+      "key": "settings.show_frame_time",
+      "value": "Show Frame Time"
+    },
+    {
+      "key": "settings.sensitivity",
+      "value": "Mouse Sensitivity"
+    },
+    {
+      "key": "settings.dpi",
+      "value": "Mouse DPI"
+    },
+    {
+      "key": "settings.cm_per_360",
+      "value": "{0} cm/360°"
+    },
+    {
+      "key": "settings.ads_sensitivity",
+      "value": "ADS Sensitivity Multiplier"
+    },
+    {
+      "key": "settings.scope_sensitivity",
+      "value": "Scope Sensitivity Multiplier"
+    },
+    {
+      "key": "settings.invert_y",
+      "value": "Invert Y"
+    },
+    {
+      "key": "settings.raw_input",
+      "value": "Raw Input (no acceleration)"
+    },
+    {
+      "key": "settings.aim_mode",
+      "value": "Aim Input"
+    },
+    {
+      "key": "settings.aim_click",
+      "value": "Click to Toggle"
+    },
+    {
+      "key": "settings.aim_hold",
+      "value": "Hold"
+    },
+    {
+      "key": "settings.key_bindings",
+      "value": "Key Bindings"
+    },
+    {
+      "key": "settings.mouse_bindings",
+      "value": "Mouse Buttons"
+    },
+    {
+      "key": "settings.press_new_key",
+      "value": "Press a new key, Esc to cancel"
+    },
+    {
+      "key": "settings.key_reserved",
+      "value": "That key is reserved and cannot be bound."
+    },
+    {
+      "key": "settings.key_swapped",
+      "value": "That key was used by {0}; the two actions swapped keys."
+    },
+    {
+      "key": "settings.reset_keys",
+      "value": "Reset Key Bindings"
+    },
+    {
+      "key": "settings.crosshair_color",
+      "value": "Crosshair Color"
+    },
+    {
+      "key": "settings.crosshair_outline",
+      "value": "Crosshair Outline"
+    },
+    {
+      "key": "settings.crosshair_dot",
+      "value": "Center Dot"
+    },
+    {
+      "key": "settings.crosshair_length",
+      "value": "Line Length"
+    },
+    {
+      "key": "settings.crosshair_thickness",
+      "value": "Thickness"
+    },
+    {
+      "key": "settings.crosshair_gap",
+      "value": "Gap"
+    },
+    {
+      "key": "settings.crosshair_opacity",
+      "value": "Opacity"
+    },
+    {
+      "key": "settings.crosshair_movement_error",
+      "value": "Movement Error"
+    },
+    {
+      "key": "settings.crosshair_firing_error",
+      "value": "Firing Error"
+    },
+    {
+      "key": "settings.crosshair_preset",
+      "value": "Crosshair Preset"
+    },
+    {
+      "key": "settings.crosshair_copy_code",
+      "value": "Copy Crosshair Code"
+    },
+    {
+      "key": "settings.crosshair_import_code",
+      "value": "Import Crosshair Code"
+    },
+    {
+      "key": "settings.crosshair_ads",
+      "value": "Show Crosshair While Aiming"
+    },
+    {
+      "key": "settings.resolution",
+      "value": "Resolution"
+    },
+    {
+      "key": "settings.display_mode",
+      "value": "Display Mode"
+    },
+    {
+      "key": "settings.fullscreen",
+      "value": "Fullscreen"
+    },
+    {
+      "key": "settings.windowed",
+      "value": "Windowed"
+    },
+    {
+      "key": "settings.borderless",
+      "value": "Borderless Window"
+    },
+    {
+      "key": "settings.refresh_rate",
+      "value": "Refresh Rate"
+    },
+    {
+      "key": "settings.fps_cap",
+      "value": "FPS Cap"
+    },
+    {
+      "key": "settings.fps_cap_unlimited",
+      "value": "Unlimited"
+    },
+    {
+      "key": "settings.vsync",
+      "value": "VSync"
+    },
+    {
+      "key": "settings.fov",
+      "value": "Horizontal FOV"
+    },
+    {
+      "key": "settings.quality",
+      "value": "Quality"
+    },
+    {
+      "key": "settings.quality_low",
+      "value": "Low"
+    },
+    {
+      "key": "settings.quality_medium",
+      "value": "Medium"
+    },
+    {
+      "key": "settings.quality_high",
+      "value": "High"
+    },
+    {
+      "key": "settings.quality_custom",
+      "value": "Custom"
+    },
+    {
+      "key": "settings.shadows",
+      "value": "Shadows"
+    },
+    {
+      "key": "settings.shadow_distance",
+      "value": "Shadow Distance"
+    },
+    {
+      "key": "settings.bloom",
+      "value": "Bloom"
+    },
+    {
+      "key": "settings.antialiasing",
+      "value": "Anti-Aliasing"
+    },
+    {
+      "key": "settings.particles",
+      "value": "Particles"
+    },
+    {
+      "key": "settings.effects_quality",
+      "value": "Effects Quality"
+    },
+    {
+      "key": "settings.render_scale",
+      "value": "Render Scale"
+    },
+    {
+      "key": "settings.resolution_confirm",
+      "value": "Keep this resolution? Reverting in {0} s."
+    },
+    {
+      "key": "settings.resolution_reverted",
+      "value": "Reverted to the previous resolution."
+    },
+    {
+      "key": "settings.enemy_highlight",
+      "value": "Enemy Outline"
+    },
+    {
+      "key": "settings.kill_effects",
+      "value": "Kill Effects"
+    },
+    {
+      "key": "settings.kill_badge",
+      "value": "Kill Badge"
+    },
+    {
+      "key": "settings.viewmodel_emission",
+      "value": "Weapon Glow"
+    },
+    {
+      "key": "settings.viewmodel_effects",
+      "value": "Weapon Theme Effects"
+    },
+    {
+      "key": "settings.master_volume",
+      "value": "Master Volume"
+    },
+    {
+      "key": "settings.sfx_volume",
+      "value": "Sound Effects"
+    },
+    {
+      "key": "settings.ambience_volume",
+      "value": "Ambience"
+    },
+    {
+      "key": "settings.music_volume",
+      "value": "Music"
+    },
+    {
+      "key": "settings.ui_volume",
+      "value": "Interface"
+    },
+    {
+      "key": "settings.kill_sound_volume",
+      "value": "Kill Sounds"
+    },
+    {
+      "key": "settings.footstep_boost",
+      "value": "Footstep Boost"
+    },
+    {
+      "key": "settings.occlusion",
+      "value": "Audio Occlusion"
+    },
+    {
+      "key": "settings.spatial_mode",
+      "value": "Spatialization"
+    },
+    {
+      "key": "settings.spatial_stereo",
+      "value": "Stereo"
+    },
+    {
+      "key": "settings.spatial_headphones",
+      "value": "Headphones"
+    },
+    {
+      "key": "settings.spatial_speakers",
+      "value": "Speakers"
+    },
+    {
+      "key": "settings.mute_in_background",
+      "value": "Mute in Background"
+    },
+    {
+      "key": "settings.output_device",
+      "value": "Output Device"
+    },
+    {
+      "key": "settings.output_device_system",
+      "value": "System Default"
+    },
+    {
+      "key": "settings.outline_color",
+      "value": "Outline Color"
+    },
+    {
+      "key": "color.red",
+      "value": "Red"
+    },
+    {
+      "key": "color.yellow",
+      "value": "Yellow"
+    },
+    {
+      "key": "color.purple",
+      "value": "Purple"
+    },
+    {
+      "key": "color.cyan",
+      "value": "Cyan"
+    },
+    {
+      "key": "color.green",
+      "value": "Green"
+    },
+    {
+      "key": "color.white",
+      "value": "White"
+    },
+    {
+      "key": "settings.reduce_shake",
+      "value": "Reduce Screen Shake"
+    },
+    {
+      "key": "settings.reduce_flash",
+      "value": "Reduce Flashes"
+    },
+    {
+      "key": "settings.disable_blur_post",
+      "value": "Disable Blur and Post-Processing"
+    },
+    {
+      "key": "settings.font_size",
+      "value": "Font Size"
+    },
+    {
+      "key": "settings.font_small",
+      "value": "Small"
+    },
+    {
+      "key": "settings.font_normal",
+      "value": "Normal"
+    },
+    {
+      "key": "settings.font_large",
+      "value": "Large"
+    },
+    {
+      "key": "settings.font_extra_large",
+      "value": "Extra Large"
+    },
+    {
+      "key": "settings.visual_audio_cues",
+      "value": "Visual Cues for Key Sounds"
+    },
+    {
+      "key": "settings.visual_audio_cues_note",
+      "value": "Marks only key sounds you could already hear; it never reveals enemy positions."
+    },
+    {
+      "key": "settings.high_contrast_hud",
+      "value": "High-Contrast HUD"
+    },
+    {
+      "key": "settings.colorblind_note",
+      "value": "Icon shapes distinguish teams in addition to color."
+    },
+    {
+      "key": "settings.auto_open_buy",
+      "value": "Open Buy Menu Automatically"
+    },
+    {
+      "key": "settings.tips",
+      "value": "Loading Tips"
+    },
+    {
+      "key": "settings.tutorial",
+      "value": "First-Run Guide"
+    },
+    {
+      "key": "settings.replay_tutorial",
+      "value": "Replay Guide"
+    },
+    {
+      "key": "settings.confirm_leave",
+      "value": "Confirm Before Leaving"
+    },
+    {
+      "key": "settings.plant_input",
+      "value": "Plant Pulse Core"
+    },
+    {
+      "key": "settings.plant_hold_fire",
+      "value": "Hold Fire or 4"
+    },
+    {
+      "key": "settings.plant_hold_slot",
+      "value": "Hold 4"
+    },
+    {
+      "key": "settings.defuse_input",
+      "value": "Defuse Pulse Core"
+    },
+    {
+      "key": "settings.defuse_hold_f",
+      "value": "Hold F"
+    },
+    {
+      "key": "settings.defuse_hold_slot",
+      "value": "Hold 4"
+    },
+    {
+      "key": "settings.toggle_spike",
+      "value": "Tap 4 to Swap Back"
+    },
+    {
+      "key": "settings.drop_starting_pistol",
+      "value": "G Can Drop Starting Pistol"
+    },
+    {
+      "key": "loading.title",
+      "value": "Loading {0}"
+    },
+    {
+      "key": "loading.tip_label",
+      "value": "Tip"
+    },
+    {
+      "key": "loading.progress",
+      "value": "{0}%"
+    },
+    {
+      "key": "loading.ready",
+      "value": "Ready"
+    },
+    {
+      "key": "tip.walk",
+      "value": "Walking makes no footstep sound. Use it to approach a site quietly."
+    },
+    {
+      "key": "tip.stop_to_shoot",
+      "value": "Stop before you shoot; moving fire spreads far more."
+    },
+    {
+      "key": "tip.crosshair_placement",
+      "value": "Keep your crosshair where an enemy head is likely to appear."
+    },
+    {
+      "key": "tip.economy",
+      "value": "When you cannot full-buy, saving together for a round is usually better."
+    },
+    {
+      "key": "tip.armor",
+      "value": "Armor absorbs part of each hit and often decides a close round."
+    },
+    {
+      "key": "tip.minimap",
+      "value": "The minimap only shows enemies a living teammate can really see."
+    },
+    {
+      "key": "tip.device",
+      "value": "Only attackers can see a dropped pulse core on the map."
+    },
+    {
+      "key": "tip.defuse_checkpoint",
+      "value": "Defusing has a halfway checkpoint, so letting go does not restart it."
+    },
+    {
+      "key": "tip.knife",
+      "value": "The knife is fastest, but switch back before a corner."
+    },
+    {
+      "key": "tip.recoil",
+      "value": "Pull down while spraying and watch the pattern swing."
+    },
+    {
+      "key": "tip.sound",
+      "value": "Footsteps, reloads and plants have direction; headphones help."
+    },
+    {
+      "key": "tip.save",
+      "value": "With no time left, saving a rifle can beat a hopeless push."
+    },
+    {
+      "key": "tip.sidearm",
+      "value": "Sidearms cannot aim down sights; tap-fire up close."
+    },
+    {
+      "key": "tip.halftime",
+      "value": "Credits reset at halftime, so do not carry money across it."
+    },
+    {
+      "key": "firstrun.title",
+      "value": "Welcome to Dockyard 5v5"
+    },
+    {
+      "key": "firstrun.intro",
+      "value": "A local 5v5 bot match: attackers plant the pulse core, defenders stop or defuse it."
+    },
+    {
+      "key": "firstrun.move",
+      "value": "Move with {0} and aim with the mouse."
+    },
+    {
+      "key": "firstrun.sensitivity",
+      "value": "Set your sensitivity first; most players use about 25-50 cm per turn."
+    },
+    {
+      "key": "firstrun.buy",
+      "value": "Press {0} during the buy phase for weapons and armor."
+    },
+    {
+      "key": "firstrun.plant",
+      "value": "Hold {0} inside A or B to plant the pulse core."
+    },
+    {
+      "key": "firstrun.defuse",
+      "value": "On defense, hold {0} to defuse."
+    },
+    {
+      "key": "firstrun.training",
+      "value": "Training first is a good way to learn the feel."
+    },
+    {
+      "key": "firstrun.start_training",
+      "value": "Start Training"
+    },
+    {
+      "key": "firstrun.start_match",
+      "value": "Play a Match"
+    },
+    {
+      "key": "firstrun.skip",
+      "value": "Skip"
+    },
+    {
+      "key": "firstrun.next",
+      "value": "Next"
+    },
+    {
+      "key": "firstrun.done",
+      "value": "Done"
+    },
+    {
+      "key": "about.title",
+      "value": "About"
+    },
+    {
+      "key": "about.game",
+      "value": "DOCKYARD 5v5"
+    },
+    {
+      "key": "about.description",
+      "value": "A local 5v5 tactical shooter for practice. Maps, models, interface and audio are original or procedurally generated."
+    },
+    {
+      "key": "about.credits",
+      "value": "Credits"
+    },
+    {
+      "key": "about.licenses",
+      "value": "Assets and Licenses"
+    },
+    {
+      "key": "about.engine",
+      "value": "Built with Unity"
+    },
+    {
+      "key": "about.font",
+      "value": "The interface uses operating-system fonts; no font files are distributed with the game."
+    },
+    {
+      "key": "about.logs",
+      "value": "Log Folder"
+    },
+    {
+      "key": "about.save_folder",
+      "value": "Save Folder"
+    },
+    {
+      "key": "about.open_folder",
+      "value": "Open Folder"
+    },
+    {
+      "key": "about.build",
+      "value": "Build {0}"
+    },
+    {
+      "key": "benchmark.title",
+      "value": "Benchmark"
+    },
+    {
+      "key": "benchmark.run",
+      "value": "Run Benchmark"
+    },
+    {
+      "key": "benchmark.running",
+      "value": "Benchmark running… please do not touch the controls"
+    },
+    {
+      "key": "benchmark.average_fps",
+      "value": "Average FPS"
+    },
+    {
+      "key": "benchmark.one_percent_low",
+      "value": "1% Low"
+    },
+    {
+      "key": "benchmark.point_one_percent_low",
+      "value": "0.1% Low"
+    },
+    {
+      "key": "benchmark.frame_time",
+      "value": "Frame Time"
+    },
+    {
+      "key": "benchmark.histogram",
+      "value": "Frame-Time Histogram"
+    },
+    {
+      "key": "benchmark.memory",
+      "value": "Memory"
+    },
+    {
+      "key": "benchmark.resolution",
+      "value": "Resolution"
+    },
+    {
+      "key": "benchmark.quality",
+      "value": "Quality"
+    },
+    {
+      "key": "benchmark.result_saved",
+      "value": "Benchmark report saved to {0}"
+    },
+    {
+      "key": "benchmark.note",
+      "value": "Results describe this machine and this run only."
+    },
+    {
+      "key": "error.generic",
+      "value": "Something went wrong: {0}"
+    },
+    {
+      "key": "error.save_failed",
+      "value": "Save failed: {0}"
+    },
+    {
+      "key": "error.load_failed",
+      "value": "Load failed: {0}"
+    },
+    {
+      "key": "error.missing_text",
+      "value": "(missing text)"
+    },
+    {
+      "key": "error.no_audio_device",
+      "value": "No audio output device is available."
+    },
+    {
+      "key": "weapon.vandal",
+      "value": "Anchor Rifle"
+    },
+    {
+      "key": "weapon.phantom",
+      "value": "Mistlane Rifle"
+    },
+    {
+      "key": "weapon.operator",
+      "value": "Beacon Bolt Rifle"
+    },
+    {
+      "key": "weapon.ghost",
+      "value": "Tide Pistol"
+    },
+    {
+      "key": "weapon.sheriff",
+      "value": "Harbor Revolver"
+    },
+    {
+      "key": "weapon.knife",
+      "value": "Mooring Claw"
+    },
+    {
+      "key": "weapon.starting_pistol",
+      "value": "Duty Pistol"
+    },
+    {
+      "key": "weapon.device",
+      "value": "Pulse Core"
+    },
+    {
+      "key": "item.light_armor",
+      "value": "Light Armor"
+    },
+    {
+      "key": "item.heavy_armor",
+      "value": "Heavy Armor"
+    },
+    {
+      "key": "weapon.vandal.desc",
+      "value": "A heavy rifle whose damage does not fall off with distance."
+    },
+    {
+      "key": "weapon.phantom.desc",
+      "value": "A faster, quieter rifle that loses some damage at range."
+    },
+    {
+      "key": "weapon.operator.desc",
+      "value": "A bolt-action sniper: one decisive shot, then a slow cycle."
+    },
+    {
+      "key": "weapon.ghost.desc",
+      "value": "A quiet, accurate sidearm."
+    },
+    {
+      "key": "weapon.sheriff.desc",
+      "value": "A heavy revolver that rewards headshots."
+    },
+    {
+      "key": "weapon.knife.desc",
+      "value": "Fastest movement, and the hardest hit from behind."
+    },
+    {
+      "key": "weapon.starting_pistol.desc",
+      "value": "The free pistol issued every round."
+    },
+    {
+      "key": "map.dockyard",
+      "value": "Dockyard"
+    },
+    {
+      "key": "map.range",
+      "value": "Range"
+    },
+    {
+      "key": "map.movement_range",
+      "value": "Movement Range"
+    },
+    {
+      "key": "mode.match",
+      "value": "5v5 Match"
+    },
+    {
+      "key": "mode.range",
+      "value": "Range"
+    },
+    {
+      "key": "mode.clicking",
+      "value": "Clicking"
+    },
+    {
+      "key": "mode.tracking",
+      "value": "Tracking"
+    },
+    {
+      "key": "mode.peek",
+      "value": "Peek / Pre-aim"
+    },
+    {
+      "key": "mode.duel",
+      "value": "1v1 Bot"
+    },
+    {
+      "key": "mode.free_practice",
+      "value": "Free Practice"
+    },
+    {
+      "key": "mode.bot_range",
+      "value": "Bot Range"
+    },
+    {
+      "key": "mode.weapon_viewer",
+      "value": "Weapon Viewer"
+    },
+    {
+      "key": "mode.benchmark",
+      "value": "Benchmark"
+    },
+    {
+      "key": "region.atk_spawn",
+      "value": "Attacker Spawn"
+    },
+    {
+      "key": "region.atk_yard",
+      "value": "Attacker Yard"
+    },
+    {
+      "key": "region.a_long",
+      "value": "A Long"
+    },
+    {
+      "key": "region.a_short",
+      "value": "A Short"
+    },
+    {
+      "key": "region.site_a",
+      "value": "Site A"
+    },
+    {
+      "key": "region.mid",
+      "value": "Mid"
+    },
+    {
+      "key": "region.mid_link",
+      "value": "Mid Link"
+    },
+    {
+      "key": "region.b_short",
+      "value": "B Short"
+    },
+    {
+      "key": "region.b_tunnel",
+      "value": "B Tunnel"
+    },
+    {
+      "key": "region.site_b",
+      "value": "Site B"
+    },
+    {
+      "key": "region.def_yard",
+      "value": "Defender Yard"
+    },
+    {
+      "key": "region.def_spawn",
+      "value": "Defender Spawn"
+    },
+    {
+      "key": "region.unknown",
+      "value": "Unknown Area"
+    },
+    {
+      "key": "action.forward",
+      "value": "Move Forward"
+    },
+    {
+      "key": "action.back",
+      "value": "Move Back"
+    },
+    {
+      "key": "action.left",
+      "value": "Move Left"
+    },
+    {
+      "key": "action.right",
+      "value": "Move Right"
+    },
+    {
+      "key": "action.jump",
+      "value": "Jump"
+    },
+    {
+      "key": "action.crouch",
+      "value": "Crouch"
+    },
+    {
+      "key": "action.walk",
+      "value": "Walk"
+    },
+    {
+      "key": "action.reload",
+      "value": "Reload"
+    },
+    {
+      "key": "action.slot_primary",
+      "value": "Primary Weapon"
+    },
+    {
+      "key": "action.slot_sidearm",
+      "value": "Sidearm"
+    },
+    {
+      "key": "action.slot_knife",
+      "value": "Knife"
+    },
+    {
+      "key": "action.cycle_primary",
+      "value": "Next Primary"
+    },
+    {
+      "key": "action.cycle_sidearm",
+      "value": "Next Sidearm"
+    },
+    {
+      "key": "action.place_target",
+      "value": "Free Practice: Place Target"
+    },
+    {
+      "key": "action.remove_last_target",
+      "value": "Free Practice: Remove Last Target"
+    },
+    {
+      "key": "action.clear_targets",
+      "value": "Free Practice: Clear Targets"
+    },
+    {
+      "key": "action.distance_down",
+      "value": "Free Practice: Distance -"
+    },
+    {
+      "key": "action.distance_up",
+      "value": "Free Practice: Distance +"
+    },
+    {
+      "key": "action.size_down",
+      "value": "Free Practice: Size -"
+    },
+    {
+      "key": "action.size_up",
+      "value": "Free Practice: Size +"
+    },
+    {
+      "key": "action.speed_down",
+      "value": "Free Practice: Speed -"
+    },
+    {
+      "key": "action.speed_up",
+      "value": "Free Practice: Speed +"
+    },
+    {
+      "key": "action.inspect",
+      "value": "Inspect Weapon"
+    },
+    {
+      "key": "action.slot_spike",
+      "value": "Pulse Core (Slot 4)"
+    },
+    {
+      "key": "action.drop_spike",
+      "value": "Drop Pulse Core"
+    },
+    {
+      "key": "action.fire",
+      "value": "Fire"
+    },
+    {
+      "key": "action.aim",
+      "value": "Aim"
+    },
+    {
+      "key": "action.buy",
+      "value": "Buy"
+    },
+    {
+      "key": "action.scoreboard",
+      "value": "Scoreboard"
+    },
+    {
+      "key": "action.map",
+      "value": "Full Map"
+    },
+    {
+      "key": "action.use",
+      "value": "Use / Defuse"
+    },
+    {
+      "key": "action.pause",
+      "value": "Pause"
+    },
+    {
+      "key": "training.title",
+      "value": "Training"
+    },
+    {
+      "key": "training.start",
+      "value": "Start"
+    },
+    {
+      "key": "training.score",
+      "value": "Score"
+    },
+    {
+      "key": "training.accuracy",
+      "value": "Accuracy"
+    },
+    {
+      "key": "training.time",
+      "value": "Time"
+    },
+    {
+      "key": "training.targets",
+      "value": "Targets {0}/{1}"
+    },
+    {
+      "key": "training.difficulty",
+      "value": "Difficulty"
+    },
+    {
+      "key": "training.weapon",
+      "value": "Weapon"
+    },
+    {
+      "key": "training.results",
+      "value": "Training Results"
+    },
+    {
+      "key": "training.again",
+      "value": "Again"
+    },
+    {
+      "key": "training.bot_count",
+      "value": "Bot Count"
+    },
+    {
+      "key": "training.distance",
+      "value": "Distance"
+    },
+    {
+      "key": "training.behaviour",
+      "value": "Behaviour"
+    },
+    {
+      "key": "training.armor",
+      "value": "Armor"
+    },
+    {
+      "key": "training.preset",
+      "value": "Preset"
+    },
+    {
+      "key": "firstrun.quality_recommended",
+      "value": "Recommended for this machine: {0} (you can change it)"
+    },
+    {
+      "key": "loading.match_failed",
+      "value": "The match could not start"
+    },
+    {
+      "key": "loading.step_audio",
+      "value": "Initialising audio"
+    },
+    {
+      "key": "loading.step_cleanup",
+      "value": "Cleaning up"
+    },
+    {
+      "key": "loading.step_map",
+      "value": "Building map and navigation"
+    },
+    {
+      "key": "loading.step_match",
+      "value": "Creating match and bots"
+    },
+    {
+      "key": "loading.step_range",
+      "value": "Setting up the range"
+    },
+    {
+      "key": "loading.step_settings",
+      "value": "Loading settings and saves"
+    },
+    {
+      "key": "loading.step_shaders",
+      "value": "Warming up shaders"
+    },
+    {
+      "key": "loading.step_verify",
+      "value": "Verifying entry"
+    },
+    {
+      "key": "pause.abandon_match",
+      "value": "Abandon match"
+    },
+    {
+      "key": "pause.end_session",
+      "value": "End session · results"
+    },
+    {
+      "key": "pause.esc_hint",
+      "value": "Esc to resume"
+    },
+    {
+      "key": "settings.crosshair_bad_code",
+      "value": "that crosshair code is not valid"
+    },
+    {
+      "key": "settings.crosshair_editor",
+      "value": "Open crosshair editor"
+    },
+    {
+      "key": "settings.crosshair_note",
+      "value": "Colour, dot, inner and outer lines and outline live in the editor; code import/export is below."
+    },
+    {
+      "key": "settings.damage_test",
+      "value": "Damage test page"
+    },
+    {
+      "key": "settings.display_mode_note",
+      "value": "Fullscreen is a borderless window; there is no exclusive mode. Confirm a resolution change within 15 seconds or it reverts."
+    },
+    {
+      "key": "settings.fov_note",
+      "value": "Horizontal field of view, 103 degrees by default; ultrawide keeps the horizontal angle, so vertical shrinks."
+    },
+    {
+      "key": "settings.hold_only_note",
+      "value": "Crouch and walk are hold-only for now: the input layer has no toggle channel yet, so there is no fake switch here."
+    },
+    {
+      "key": "settings.output_device_note",
+      "value": "Unity 2022.3 cannot enumerate output devices; the system default is used. Switch it in system sound settings."
+    },
+    {
+      "key": "setup.disable_kill_reward",
+      "value": "Disable kill reward"
+    },
+    {
+      "key": "setup.practice",
+      "value": "Practice options"
+    },
+    {
+      "key": "setup.preset_load",
+      "value": "Load preset"
+    },
+    {
+      "key": "setup.preset_save",
+      "value": "Save preset"
+    },
+    {
+      "key": "setup.side_random",
+      "value": "Random"
+    },
+    {
+      "key": "training.device_drill",
+      "value": "Pulse core drill"
+    },
+    {
+      "key": "training.walk_map",
+      "value": "Walk the map"
+    },
+    {
+      "key": "weapon_range.calibration",
+      "value": "Calibration wall (F5/F6/F7 for 5/10/20 m)"
+    },
+    {
+      "key": "weapon_range.note",
+      "value": "Test guns and record spray on the calibration wall, place your own targets in free practice, or inspect models in the viewer."
+    },
+    {
+      "key": "training.hud_bot",
+      "value": "Bot range · {0}    Kills {1}    Deaths {2}    Damage taken {3}"
+    },
+    {
+      "key": "training.hud_range",
+      "value": "Range · {0}    Downs {1}    Headshots {2}"
+    },
+    {
+      "key": "training.hud_clicking",
+      "value": "{0}    Hits {1}    Accuracy {2:0}%    Score {3}"
+    },
+    {
+      "key": "training.hud_tracking",
+      "value": "{0}    On target {1:0.0}s    {2:0}%    Score {3}"
+    },
+    {
+      "key": "training.hud_peek",
+      "value": "Peek {0}/{1}    Kills {2}    Missed {3}{4}"
+    },
+    {
+      "key": "training.hud_peek_avg",
+      "value": "    Avg {0:0.00}s"
+    },
+    {
+      "key": "training.hud_duel",
+      "value": "Round {0}    You {1} : {2} Bot    {3}"
+    },
+    {
+      "key": "training.hud_free",
+      "value": "Distance {0:0} m    Size {1:0.0}x    Speed {2:0.0} m/s    Targets {3}/{4}    Downs {5}"
+    },
+    {
+      "key": "training.hint_clicking",
+      "value": "Each target is replaced at once · stop before you shoot"
+    },
+    {
+      "key": "training.hint_tracking",
+      "value": "Keep the crosshair on the target (green means on); firing is optional"
+    },
+    {
+      "key": "training.hint_peek",
+      "value": "Pre-aim head level at a corner · the bot peeks, stops and fires; health resets each try"
+    },
+    {
+      "key": "training.hint_duel",
+      "value": "First to 3 rounds · the bot strafes and counter-strafes"
+    },
+    {
+      "key": "training.hint_free",
+      "value": "{0} place · {1}/{2} distance · {3}/{4} size · {5}/{6} speed · {7} remove last · {8} clear"
+    },
+    {
+      "key": "training.hint_bot",
+      "value": "Bots share your guns and spread, no wall vision · Esc for the summary"
+    },
+    {
+      "key": "training.hint_range",
+      "value": "Targets do not fight back · 5-50 m lanes to the east · peek or 1v1 to duel"
+    },
+    {
+      "key": "common.no_data",
+      "value": "No data"
+    },
+    {
+      "key": "death.damage_to_killer",
+      "value": "Your damage to the killer"
+    },
+    {
+      "key": "death.hit_zone",
+      "value": "Hit zone"
+    },
+    {
+      "key": "death.killer_remaining",
+      "value": "Killer health left"
+    },
+    {
+      "key": "death.reaction_window",
+      "value": "Reaction window"
+    },
+    {
+      "key": "results.kill_board",
+      "value": "Kill board"
+    },
+    {
+      "key": "results.kills_by_distance",
+      "value": "By distance (m)"
+    },
+    {
+      "key": "results.kills_by_zone",
+      "value": "By zone"
+    },
+    {
+      "key": "results.no_recording",
+      "value": "No per-hit recording: this match predates stage 5, so distance, zone and in-round times were never saved and are not guessed."
+    },
+    {
+      "key": "results.reason_attackers_out",
+      "value": "Attackers eliminated"
+    },
+    {
+      "key": "results.reason_defenders_out",
+      "value": "Defenders eliminated"
+    },
+    {
+      "key": "results.reason_defused",
+      "value": "Defused"
+    },
+    {
+      "key": "results.reason_detonation",
+      "value": "Detonation"
+    },
+    {
+      "key": "results.reason_forced",
+      "value": "Debug forced"
+    },
+    {
+      "key": "results.reason_time",
+      "value": "Time expired"
+    },
+    {
+      "key": "results.round_start_credits",
+      "value": "Team credits at each round start"
+    },
+    {
+      "key": "results.top_damage",
+      "value": "Top damage"
+    },
+    {
+      "key": "results.view_statistics",
+      "value": "Statistics"
+    },
+    {
+      "key": "stats.adr_trend",
+      "value": "ADR by match"
+    },
+    {
+      "key": "stats.match_history",
+      "value": "Match history"
+    },
+    {
+      "key": "stats.recorded_matches",
+      "value": "Matches with per-hit recording"
+    },
+    {
+      "key": "stats.rounds",
+      "value": "Rounds"
+    },
+    {
+      "key": "stats.unrecorded_note",
+      "value": "A trailing · marks a match from before stage 5: derivable statistics only, no per-hit recording."
+    },
+    {
+      "key": "settings.team_panel_right",
+      "value": "Team panel on the right"
+    },
+    {
+      "key": "banner.device_picked_up",
+      "value": "A team-mate picked up the Pulse Core"
+    },
+    {
+      "key": "hud.debug_latency",
+      "value": "Estimated local latency ~{0} ms"
+    },
+    {
+      "key": "hud.buy_countdown",
+      "value": "Buy phase {0} s"
+    },
+    {
+      "key": "scoreboard.history_legend",
+      "value": "Round history: colour = winner · cross = elimination, diamond = detonation, shield = defuse, clock = timeout, ring = forced"
+    },
+    {
+      "key": "action.spectate_switch",
+      "value": "Switch spectated team-mate"
+    },
+    {
+      "key": "action.drop_weapon",
+      "value": "Drop Current Weapon"
+    },
+    {
+      "key": "action.previous_weapon",
+      "value": "Previous weapon"
+    },
+    {
+      "key": "hud.drop_weapon_hint",
+      "value": "{0} drop current weapon"
+    },
+    {
+      "key": "hud.weapon_dropped",
+      "value": "Dropped {0} - a teammate can pick it up"
+    },
+    {
+      "key": "hud.weapon_drop_refused",
+      "value": "This weapon cannot be dropped"
+    },
+    {
+      "key": "objective.carry_buy",
+      "value": "You carry the pulse core - {0} shop, take it to a site when the round starts"
+    },
+    {
+      "key": "buy.for_teammate_hint",
+      "value": "Left-click buys for you - right-click requests a teammate buy - click a teammate card to buy for them or refund"
+    },
+    {
+      "key": "buy.select_teammate",
+      "value": "Teammates (click to buy/refund)"
+    },
+    {
+      "key": "buy.teammate_needs_rifle",
+      "value": "needs a primary"
+    },
+    {
+      "key": "buy.teammate_has_rifle",
+      "value": "has a primary"
+    },
+    {
+      "key": "buy.gift_done",
+      "value": "Bought {1} for {0}"
+    },
+    {
+      "key": "buy.gift_refunded",
+      "value": "Refunded {1} bought for {0}"
+    },
+    {
+      "key": "buy.gift_refused",
+      "value": "Cannot buy for teammate: already equipped or not enough credits"
+    },
+    {
+      "key": "buy.gift_received",
+      "value": "{0} bought {1} for you"
+    },
+    {
+      "key": "weapon.stinger",
+      "value": "Thorn SMG"
+    },
+    {
+      "key": "weapon.stinger.desc",
+      "value": "Blistering close-range SMG; aimed fire is a four-round burst."
+    },
+    {
+      "key": "weapon.spectre",
+      "value": "Nightwatch SMG"
+    },
+    {
+      "key": "weapon.spectre.desc",
+      "value": "Suppressed SMG, the half-buy workhorse."
+    },
+    {
+      "key": "weapon.ares",
+      "value": "Anvil Machine Gun"
+    },
+    {
+      "key": "weapon.ares.desc",
+      "value": "Machine gun that spools up and tightens as it fires."
+    },
+    {
+      "key": "weapon.odin",
+      "value": "Stormeye Machine Gun"
+    },
+    {
+      "key": "weapon.odin.desc",
+      "value": "Hundred-round lane denial; aiming starts at full spool."
+    },
+    {
+      "key": "weapon.marshal",
+      "value": "Mast Rifle"
+    },
+    {
+      "key": "weapon.marshal.desc",
+      "value": "Budget sniper: one body shot drops an unarmoured target, loaded shell by shell."
+    },
+    {
+      "key": "weapon.outlaw",
+      "value": "Twinborn Rifle"
+    },
+    {
+      "key": "weapon.outlaw.desc",
+      "value": "Twin-barrel sniper, loaded one barrel at a time."
+    },
+    {
+      "key": "buy.smg",
+      "value": "SMGs"
+    },
+    {
+      "key": "buy.heavy",
+      "value": "Heavy Weapons"
+    },
+    {
+      "key": "buy.request_hint",
+      "value": "Right-click to request from a team-mate"
+    },
+    {
+      "key": "buy.request_reserved",
+      "value": "Team-mate accepted"
+    },
+    {
+      "key": "buy.request_expired",
+      "value": "Request expired"
+    },
+    {
+      "key": "buy.request_fulfilled",
+      "value": "{0} bought you the {1}"
+    },
+    {
+      "key": "buy.request_marker",
+      "value": "Requests {0} · {1} credits"
+    },
+    {
+      "key": "buy.gift_planned",
+      "value": "{0} will buy {2} for {1}"
+    },
+    {
+      "key": "buy.gift_drop_hint",
+      "value": "Gifted weapons glow nearby - walk over to pick one up"
+    }    ,
+    {
+      "key": "buy.request_click_help",
+      "value": "Requests {0} · click to buy"
+    }    ,
+    {
+      "key": "buy.gift_teammate",
+      "value": "{0} bought {2} for {1}"
+    }    ,
+    {
+      "key": "buy.gift_click_refund",
+      "value": "Bought {0} for them · click to refund"
+    }    ,
+    {
+      "key": "settings.auto_pickup",
+      "value": "Auto Pickup"
+    }    ,
+    {
+      "key": "settings.auto_pickup_note",
+      "value": "On: empty slots auto-pick weapons and walking over the Pulse Core picks it up. Off: press F for both"
+    }
+  ]
+}
