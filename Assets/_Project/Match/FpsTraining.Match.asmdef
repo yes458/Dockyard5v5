@@ -1,0 +1,1 @@
+{"allowUnsafeCode":false,"autoReferenced":true,"defineConstraints":[],"excludePlatforms":[],"includePlatforms":[],"name":"FpsTraining.Match","noEngineReferences":false,"overrideReferences":false,"precompiledReferences":[],"references":["FpsTraining.Maps","FpsTraining.Loadout","FpsTraining.Economy"],"rootNamespace":"FpsTraining.Match","versionDefines":[]}
