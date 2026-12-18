@@ -1,0 +1,29 @@
+{
+  "allowUnsafeCode": false,
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "excludePlatforms": [],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "name": "FpsTraining.EditModeTests",
+  "noEngineReferences": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll"
+  ],
+  "references": [
+    "UnityEngine.TestRunner",
+    "UnityEditor.TestRunner",
+    "FpsTraining.Runtime",
+    "FpsTraining.Maps",
+    "FpsTraining.Loadout",
+    "FpsTraining.Economy",
+    "FpsTraining.Match",
+    "Unity.InputSystem"
+  ],
+  "rootNamespace": "FpsTraining.Tests",
+  "versionDefines": []
+}

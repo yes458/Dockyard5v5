@@ -1,0 +1,28 @@
+<linker>
+  <!--
+    Targeted IL2CPP preservation, from the cloud stripping audit
+    (Tools/stage5-il2cpp-audit-2026-12-17.md). NOT preserve-everything.
+
+    The only reflection in shipped runtime code is DockyardProbes
+    (capture probe) reaching MapDebugUi's private _bigMapOpen /
+    _performanceOpen fields and SetPanel(bool) method by name. All three
+    are also used by ordinary code today, so Low stripping would most
+    likely keep them anyway; they are pinned so a future refactor or a
+    higher stripping level cannot silently break the probe.
+
+    Everything else was checked and needs nothing here:
+    - No Type.GetType / Activator / SendMessage / string AddComponent
+      in runtime code. Editor and test reflection never ships.
+    - JsonUtility types are all referenced generically in code.
+    - Resources.Load paths are assets, not code; see the audit list.
+    Re-run AssetAudit (it prints the stripping surface) before adding
+    anything to this file.
+  -->
+  <assembly fullname="FpsTraining.Maps">
+    <type fullname="FpsTraining.Maps.MapDebugUi">
+      <field name="_bigMapOpen" />
+      <field name="_performanceOpen" />
+      <method name="SetPanel" />
+    </type>
+  </assembly>
+</linker>
