@@ -269,6 +269,88 @@ namespace FpsTraining.Tests
         }
 
         [Test]
+        public void UpdatesDirectoryAvoidsLocalLow()
+        {
+            // b25: installer must live at Medium integrity
+            // (%LOCALAPPDATA%), never under the LocalLow save root
+            // where it would run Low and Inno Setup could not
+            // create its is-*.tmp directory (Error 5).
+            string dir = UpdateLogic5.ChooseUpdatesDirectory("",
+                @"C:\Users\player\AppData\Local",
+                @"C:\Users\player\AppData\LocalLow\FpsTraining\Game",
+                @"C:\Users\player\AppData\Local\Temp");
+            Assert.AreEqual(
+                System.IO.Path.Combine(
+                    @"C:\Users\player\AppData\Local",
+                    "Dockyard5v5", "Updates"), dir);
+            Assert.IsFalse(UpdateLogic5.IsLocalLowPath(dir));
+        }
+
+        [Test]
+        public void UpdatesDirectorySandboxAndFallback()
+        {
+            Assert.AreEqual(
+                System.IO.Path.Combine(@"D:\probe\sandbox", "Updates"),
+                UpdateLogic5.ChooseUpdatesDirectory(
+                    @"D:\probe\sandbox",
+                    @"C:\Users\player\AppData\Local",
+                    @"C:\Users\player\AppData\LocalLow\Game",
+                    @"C:\Users\player\AppData\Local\Temp"),
+                "sandbox wins for probes");
+            Assert.AreEqual(
+                System.IO.Path.Combine(@"D:\save", "Updates"),
+                UpdateLogic5.ChooseUpdatesDirectory("", "", @"D:\save",
+                    ""),
+                "no LocalApplicationData/temp: save-root fallback");
+            Assert.AreEqual(
+                System.IO.Path.Combine(
+                    @"C:\Users\player\AppData\Local\Temp",
+                    "Dockyard5v5", "Updates"),
+                UpdateLogic5.ChooseUpdatesDirectory("",
+                    @"C:\Users\player\AppData\LocalLow",
+                    @"C:\Users\player\AppData\LocalLow\Game",
+                    @"C:\Users\player\AppData\Local\Temp"),
+                "LocalLow candidates refused, temp used");
+            Assert.AreEqual("",
+                UpdateLogic5.ChooseUpdatesDirectory("", "",
+                    @"C:\Users\player\AppData\LocalLow\Game", ""),
+                "everything LocalLow: refuse, never fall back in");
+            Assert.AreEqual(
+                System.IO.Path.Combine(@"D:\save", "Updates"),
+                UpdateLogic5.ChooseUpdatesDirectory("",
+                    @"relative\Local", @"D:\save", ""),
+                "relative LocalApplicationData refused");
+        }
+
+        [Test]
+        public void LocalLowPathDetection()
+        {
+            Assert.IsTrue(UpdateLogic5.IsLocalLowPath(
+                @"C:\Users\p\AppData\LocalLow\FpsTraining\Game\Updates"));
+            Assert.IsTrue(UpdateLogic5.IsLocalLowPath(
+                "C:/Users/p/AppData/locallow/Game"));
+            Assert.IsFalse(UpdateLogic5.IsLocalLowPath(
+                @"C:\Users\p\AppData\Local\Dockyard5v5\Updates"));
+            Assert.IsFalse(UpdateLogic5.IsLocalLowPath(
+                @"D:\LocalLowell\Updates"), "segment-exact");
+            Assert.IsFalse(UpdateLogic5.IsLocalLowPath(""));
+            Assert.IsFalse(UpdateLogic5.IsLocalLowPath(null));
+        }
+
+        [Test]
+        public void PathsEqualNormalization()
+        {
+            Assert.IsTrue(UpdateLogic5.PathsEqual(
+                @"C:\A\Updates\", "c:/a/updates"));
+            Assert.IsTrue(UpdateLogic5.PathsEqual(
+                @"C:\A\Updates", @"C:\A\Updates"));
+            Assert.IsFalse(UpdateLogic5.PathsEqual(
+                @"C:\A\Updates", @"C:\A\Updates2"));
+            Assert.IsFalse(UpdateLogic5.PathsEqual("", ""));
+            Assert.IsFalse(UpdateLogic5.PathsEqual(null, @"C:\A"));
+        }
+
+        [Test]
         public void EveryOutcomeHasAStatusKey()
         {
             foreach (UpdateOutcome5 outcome in

@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.IO;
 
 namespace FpsTraining.Stage5
 {
@@ -364,6 +365,93 @@ namespace FpsTraining.Stage5
             if (string.IsNullOrEmpty(actualSha256Hex)) return false;
             return string.Equals(actualSha256Hex.Trim().ToLowerInvariant(),
                 expected, StringComparison.Ordinal);
+        }
+
+        // ---- installer download directory ------------------------------
+        // b25 fix for the b23->b24 in-game update failure: the
+        // installer used to download under Application
+        // .persistentDataPath, which on Windows is
+        // %USERPROFILE%\AppData\LocalLow\<company>\<product>.
+        // LocalLow carries a Low mandatory integrity label, and a
+        // process started from a Low-labelled exe runs at Low
+        // integrity: Inno Setup then cannot create its is-*.tmp
+        // directory under the Medium-integrity %TEMP% (Error 5,
+        // access denied) and could not write the Medium install
+        // directory either. Redirecting TMP into LocalLow would not
+        // fix the install-dir write, so the installer itself must
+        // live at Medium integrity: %LOCALAPPDATA%\Dockyard5v5
+        // \Updates. Sandbox/probe runs stay inside the sandbox.
+
+        /// <summary>True when any path segment is LocalLow (the
+        /// Low-integrity tree). Segment-exact, case-insensitive,
+        /// either separator.</summary>
+        public static bool IsLocalLowPath(string path)
+        {
+            if (string.IsNullOrEmpty(path)) return false;
+            string[] segments = path.Split('\\', '/');
+            for (int i = 0; i < segments.Length; i++)
+                if (string.Equals(segments[i], "LocalLow",
+                        StringComparison.OrdinalIgnoreCase))
+                    return true;
+            return false;
+        }
+
+        /// <summary>Where the downloaded installer may live so it
+        /// can actually run: sandbox first (probes), then
+        /// &lt;LocalApplicationData&gt;/Dockyard5v5/Updates
+        /// (Medium integrity on Windows), then
+        /// &lt;temp&gt;/Dockyard5v5/Updates, then a non-LocalLow
+        /// save root. Every candidate is refused when it sits
+        /// under LocalLow; when nothing safe remains this returns
+        /// "" and the caller must fail the update instead of
+        /// downloading an installer that cannot launch (review
+        /// b25: the save-root fallback must never re-enter
+        /// LocalLow).</summary>
+        public static string ChooseUpdatesDirectory(string sandboxRoot,
+            string localApplicationData, string saveRoot,
+            string tempPath)
+        {
+            if (!string.IsNullOrEmpty(sandboxRoot))
+                return Path.Combine(sandboxRoot, "Updates");
+            if (IsUsableBase(localApplicationData))
+                return Path.Combine(localApplicationData,
+                    "Dockyard5v5", "Updates");
+            if (IsUsableBase(tempPath))
+                return Path.Combine(tempPath,
+                    "Dockyard5v5", "Updates");
+            if (IsUsableBase(saveRoot))
+                return Path.Combine(saveRoot, "Updates");
+            return "";
+        }
+
+        private static bool IsUsableBase(string path)
+        {
+            return !string.IsNullOrEmpty(path) &&
+                   Path.IsPathRooted(path) &&
+                   !IsLocalLowPath(path);
+        }
+
+        /// <summary>Path equality for the legacy-cleanup guard:
+        /// separator- and case-insensitive, trailing separators
+        /// ignored, so "C:\\A\\Updates\\" equals
+        /// "c:/a/updates". Null/empty never equals anything.</summary>
+        public static bool PathsEqual(string a, string b)
+        {
+            string na = NormalizePath(a);
+            string nb = NormalizePath(b);
+            return na.Length > 0 &&
+                   string.Equals(na, nb,
+                       StringComparison.OrdinalIgnoreCase);
+        }
+
+        private static string NormalizePath(string path)
+        {
+            if (string.IsNullOrEmpty(path)) return "";
+            string s = path.Trim().Replace('/', '\\');
+            while (s.Length > 3 && s.EndsWith("\\",
+                       StringComparison.Ordinal))
+                s = s.Substring(0, s.Length - 1);
+            return s;
         }
 
         /// <summary>Localization key for an outcome's status line.

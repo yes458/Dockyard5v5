@@ -26,7 +26,10 @@ namespace FpsTraining.Stage5
     /// decisions live in UpdateLogic5; this class only moves bytes:
     /// GET the GitHub latest-release JSON, and - only when the user
     /// clicks update - download the installer to
-    /// &lt;SaveRoot&gt;/Updates/*.part, verify size (+SHA256 when the
+    /// %LOCALAPPDATA%/Dockyard5v5/Updates/*.part (Medium integrity;
+    /// the save root is LocalLow/Low and an installer started from
+    /// there cannot write %TEMP% - see UpdateLogic5
+    /// .ChooseUpdatesDirectory), verify size (+SHA256 when the
     /// API gave a digest), rename, launch it and quit so the
     /// installer can replace the game files. Nothing downloads or
     /// installs on its own; the automatic check on entering the main
@@ -233,19 +236,6 @@ namespace FpsTraining.Stage5
                 Fail(UpdateOutcome5.BadResponse, "update.launch_failed");
                 return;
             }
-            try
-            {
-                DriveInfo drive = new DriveInfo(
-                    Path.GetPathRoot(Stage5App.SaveRoot));
-                if (drive.AvailableFreeSpace <
-                    _asset.Size + _asset.Size / 5)
-                {
-                    Fail(UpdateOutcome5.NetworkError,
-                        "update.save_failed", true);
-                    return;
-                }
-            }
-            catch (Exception) { /* space check is best-effort */ }
             string dir;
             try { dir = UpdatesDirectory(); }
             catch (Exception e)
@@ -255,6 +245,19 @@ namespace FpsTraining.Stage5
                     "update.save_failed", true);
                 return;
             }
+            try
+            {
+                DriveInfo drive = new DriveInfo(
+                    Path.GetPathRoot(dir));
+                if (drive.AvailableFreeSpace <
+                    _asset.Size + _asset.Size / 5)
+                {
+                    Fail(UpdateOutcome5.NetworkError,
+                        "update.save_failed", true);
+                    return;
+                }
+            }
+            catch (Exception) { /* space check is best-effort */ }
             // Local file name is built from the parsed version, not
             // trusted from the server (selection already required
             // asset.Name to equal exactly this).
@@ -292,9 +295,27 @@ namespace FpsTraining.Stage5
 
         private static string UpdatesDirectory()
         {
-            string dir = Path.Combine(Stage5App.SaveRoot, "Updates");
+            string dir = UpdateLogic5.ChooseUpdatesDirectory(
+                Stage5App.SandboxRoot,
+                Environment.GetFolderPath(
+                    Environment.SpecialFolder.LocalApplicationData),
+                Stage5App.SaveRoot, Path.GetTempPath());
+            if (string.IsNullOrEmpty(dir))
+                throw new IOException(
+                    "no non-LocalLow updates directory available");
             Directory.CreateDirectory(dir);
             return dir;
+        }
+
+        /// <summary>Pre-b25 download location under the save root
+        /// (LocalLow). Installers left there can never launch
+        /// successfully (Low integrity), so cleanup removes them
+        /// and the next update re-downloads to the new location.</summary>
+        private static string LegacyUpdatesDirectory()
+        {
+            if (!string.IsNullOrEmpty(Stage5App.SandboxRoot))
+                return "";
+            return Path.Combine(Stage5App.SaveRoot, "Updates");
         }
 
         private IEnumerator DownloadRoutine(string finalPath)
@@ -490,7 +511,9 @@ namespace FpsTraining.Stage5
                 return;
             }
             GameLog.Info("update", "installer launched: " +
-                _downloadedPath + "; quitting");
+                _downloadedPath + " (localLow=" +
+                UpdateLogic5.IsLocalLowPath(_downloadedPath) +
+                "); quitting");
             Application.Quit();
         }
 
@@ -499,10 +522,16 @@ namespace FpsTraining.Stage5
         /// forever. Best-effort, never throws into the menu.</summary>
         private void CleanupUpdates()
         {
+            CleanupLegacyUpdates();
             try
             {
-                string dir = Path.Combine(Stage5App.SaveRoot, "Updates");
-                if (!Directory.Exists(dir)) return;
+                string dir = UpdateLogic5.ChooseUpdatesDirectory(
+                    Stage5App.SandboxRoot,
+                    Environment.GetFolderPath(
+                        Environment.SpecialFolder.LocalApplicationData),
+                    Stage5App.SaveRoot, Path.GetTempPath());
+                if (string.IsNullOrEmpty(dir) ||
+                    !Directory.Exists(dir)) return;
                 GameVersion5 current;
                 bool haveCurrent = UpdateLogic5.TryParseVersion(
                     Application.version, out current);
@@ -528,6 +557,52 @@ namespace FpsTraining.Stage5
                         v.CompareTo(current) <= 0)
                         TryDelete(files[i]);
                 }
+            }
+            catch (Exception e) { GameLog.Exception("update", e); }
+        }
+
+        /// <summary>Delete every installer/.part the pre-b25 build
+        /// left in the LocalLow Updates folder, whatever its
+        /// version: launched from there it runs at Low integrity
+        /// and Inno Setup dies creating its temp directory, so
+        /// keeping it only invites a repeat of the b24 failure.
+        /// Only exact Dockyard5v5-*-Setup.exe names (and their
+        /// .part) are touched. Best-effort, never throws.</summary>
+        private void CleanupLegacyUpdates()
+        {
+            try
+            {
+                string dir = LegacyUpdatesDirectory();
+                if (string.IsNullOrEmpty(dir) ||
+                    !Directory.Exists(dir))
+                    return;
+                // Never self-delete: if the chosen directory ever
+                // resolves to the legacy one, the normal cleanup
+                // rules own it (review b25).
+                string chosen = UpdateLogic5.ChooseUpdatesDirectory(
+                    Stage5App.SandboxRoot,
+                    Environment.GetFolderPath(
+                        Environment.SpecialFolder.LocalApplicationData),
+                    Stage5App.SaveRoot, Path.GetTempPath());
+                if (UpdateLogic5.PathsEqual(dir, chosen))
+                    return;
+                string[] files = Directory.GetFiles(dir);
+                int removed = 0;
+                for (int i = 0; i < files.Length; i++)
+                {
+                    string name = Path.GetFileName(files[i]);
+                    string baseName = name.EndsWith(".part",
+                        StringComparison.OrdinalIgnoreCase)
+                        ? name.Substring(0, name.Length - 5) : name;
+                    if (!UpdateLogic5.IsSafeAssetName(baseName))
+                        continue;
+                    TryDelete(files[i]);
+                    if (!File.Exists(files[i])) removed++;
+                }
+                if (removed > 0)
+                    GameLog.Info("update", "removed " + removed +
+                        " legacy LocalLow installer file(s) from " +
+                        dir);
             }
             catch (Exception e) { GameLog.Exception("update", e); }
         }
