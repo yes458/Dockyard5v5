@@ -184,7 +184,12 @@ namespace FpsTraining.EditorTools
             if (string.IsNullOrEmpty(version))
                 version = DefaultVersion;
             int buildNumber = NextBuildNumber(root);
-            PlayerSettings.bundleVersion = version;
+            // b23: Application.version carries the build number
+            // (0.5.0_b23) so the in-game update check can compare
+            // against the GitHub Release tag v0.5.0-b23 and the
+            // installer name Dockyard5v5-0.5.0_b23-Setup.exe.
+            PlayerSettings.bundleVersion =
+                version + "_b" + buildNumber;
 
             string output = AssetAudit.GetCommandLineValue("-stage5Output");
             if (string.IsNullOrEmpty(output))

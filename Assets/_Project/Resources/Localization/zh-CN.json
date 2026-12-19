@@ -2856,6 +2856,86 @@
     {
       "key": "settings.auto_pickup_note",
       "value": "开：空槽自动捡枪、走过去自动捡脉冲核心；关：枪和核心都按 F 手动拾取"
+    }    ,
+    {
+      "key": "update.check",
+      "value": "检查更新"
+    }    ,
+    {
+      "key": "update.retry",
+      "value": "重新检查"
+    }    ,
+    {
+      "key": "update.checking",
+      "value": "正在检查更新…"
+    }    ,
+    {
+      "key": "update.checking_btn",
+      "value": "检查中…"
+    }    ,
+    {
+      "key": "update.uptodate",
+      "value": "已是最新版本（{0}）"
+    }    ,
+    {
+      "key": "update.available",
+      "value": "发现新版本 {0}（约 {1} MB），点上面按钮下载更新"
+    }    ,
+    {
+      "key": "update.update_to",
+      "value": "更新到 {0}"
+    }    ,
+    {
+      "key": "update.downloading",
+      "value": "正在下载更新… {0}%"
+    }    ,
+    {
+      "key": "update.cancel_download",
+      "value": "取消下载"
+    }    ,
+    {
+      "key": "update.verifying",
+      "value": "下载完成，正在校验文件…"
+    }    ,
+    {
+      "key": "update.launching",
+      "value": "正在打开安装程序，游戏即将退出…"
+    }    ,
+    {
+      "key": "update.please_wait",
+      "value": "请稍候…"
+    }    ,
+    {
+      "key": "update.no_release",
+      "value": "暂时还没有发布的新版本"
+    }    ,
+    {
+      "key": "update.rate_limited",
+      "value": "检查太频繁了，过一会儿再试"
+    }    ,
+    {
+      "key": "update.network_error",
+      "value": "连不上更新服务器，检查网络后重试"
+    }    ,
+    {
+      "key": "update.no_installer",
+      "value": "发现新版本，但安装包还没准备好，过会儿再试"
+    }    ,
+    {
+      "key": "update.bad_response",
+      "value": "更新信息读不懂，过会儿再试"
+    }    ,
+    {
+      "key": "update.verify_failed",
+      "value": "下载的文件校验没通过，已删除，请重新下载"
+    }    ,
+    {
+      "key": "update.save_failed",
+      "value": "更新包保存失败，看看磁盘空间后重试"
+    }    ,
+    {
+      "key": "update.launch_failed",
+      "value": "安装程序没打开成功，再点一次更新试试"
     }
   ]
 }

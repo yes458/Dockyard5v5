@@ -2856,6 +2856,86 @@
     {
       "key": "settings.auto_pickup_note",
       "value": "On: empty slots auto-pick weapons and walking over the Pulse Core picks it up. Off: press F for both"
+    }    ,
+    {
+      "key": "update.check",
+      "value": "Check for updates"
+    }    ,
+    {
+      "key": "update.retry",
+      "value": "Check again"
+    }    ,
+    {
+      "key": "update.checking",
+      "value": "Checking for updates…"
+    }    ,
+    {
+      "key": "update.checking_btn",
+      "value": "Checking…"
+    }    ,
+    {
+      "key": "update.uptodate",
+      "value": "You're up to date ({0})"
+    }    ,
+    {
+      "key": "update.available",
+      "value": "Version {0} is available (about {1} MB). Click the button above to update."
+    }    ,
+    {
+      "key": "update.update_to",
+      "value": "Update to {0}"
+    }    ,
+    {
+      "key": "update.downloading",
+      "value": "Downloading update… {0}%"
+    }    ,
+    {
+      "key": "update.cancel_download",
+      "value": "Cancel download"
+    }    ,
+    {
+      "key": "update.verifying",
+      "value": "Download complete, verifying the file…"
+    }    ,
+    {
+      "key": "update.launching",
+      "value": "Opening the installer; the game will close…"
+    }    ,
+    {
+      "key": "update.please_wait",
+      "value": "Please wait…"
+    }    ,
+    {
+      "key": "update.no_release",
+      "value": "No new version has been published yet."
+    }    ,
+    {
+      "key": "update.rate_limited",
+      "value": "Too many checks right now; try again later."
+    }    ,
+    {
+      "key": "update.network_error",
+      "value": "Couldn't reach the update server. Check your connection and retry."
+    }    ,
+    {
+      "key": "update.no_installer",
+      "value": "A new version exists, but its installer isn't ready yet. Try again later."
+    }    ,
+    {
+      "key": "update.bad_response",
+      "value": "The update info couldn't be read. Try again later."
+    }    ,
+    {
+      "key": "update.verify_failed",
+      "value": "The downloaded file failed verification and was deleted. Please download again."
+    }    ,
+    {
+      "key": "update.save_failed",
+      "value": "Couldn't save the update. Check disk space and retry."
+    }    ,
+    {
+      "key": "update.launch_failed",
+      "value": "The installer didn't open. Click update to try again."
     }
   ]
 }

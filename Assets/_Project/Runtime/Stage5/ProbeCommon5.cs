@@ -43,7 +43,7 @@ namespace FpsTraining.Stage5
         {
             "-stage5Benchmark", "-stage5FightPerf", "-stage5Smoke",
             "-stage5Fairness", "-humanEntry5", "-humanEntryProbe",
-            "-stage6Capture",
+            "-stage6Capture", "-updateMenuCapture",
             "-matchCapture", "-matchPerf", "-matchFast", "-matchClick",
             "-spikeCapture", "-spikeBot", "-spikePerf", "-tacticalBatch",
             "-tacticalPerf", "-tacticalCapture", "-tacticalFair",

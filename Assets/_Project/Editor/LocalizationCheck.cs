@@ -36,7 +36,8 @@ namespace FpsTraining.EditorTools
         /// Tools/stage5_static_check.py, which reads this list.</summary>
         private static readonly string[] NotKeys =
         {
-            "menu.match", "menu.stats", "about.saves", "settings.back",
+            "menu.match", "menu.stats", "menu.update", "about.saves",
+            "settings.back",
             "training.drill", "training.movement",
             "settings.crosshair.colour"
         };

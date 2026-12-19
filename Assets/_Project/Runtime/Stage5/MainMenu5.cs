@@ -25,6 +25,9 @@ namespace FpsTraining.Stage5
         private string _panelId = "";
         private Text _notice;
         private MatchSettings _setup;
+        private readonly UpdateService5 _update;
+        private Button _updateButton;
+        private Text _updateStatus;
 
         public MainMenu5(AppFlow5 flow, Transform parent)
         {
@@ -53,6 +56,26 @@ namespace FpsTraining.Stage5
                     new Vector2(0f, 286f - i * 84f), new Vector2(440f, 68f),
                     delegate { OnRail(index); }, 26);
             }
+            // Update check (b23): resident button + status line in
+            // the rail's free space under Quit, above the version
+            // text. Auto-checks once when the menu first shows
+            // (status line only, never a popup, never auto-download);
+            // the button becomes "update to X" when a newer GitHub
+            // Release exists. See UpdateService5 / UpdateLogic5.
+            _update = new UpdateService5(flow, delegate
+            {
+                Stage5App.FlushIfDue(_flow.Refs.Legacy, true);
+            });
+            _updateButton = Ui5.KeyButton(railT, "menu.update",
+                "update.check", new Vector2(0f, -330f),
+                new Vector2(440f, 56f), OnUpdateButton, 23);
+            _updateStatus = Ui5.RawText("UpdateStatus", railT, "", 17,
+                TextAnchor.UpperLeft, new Vector2(10f, -398f),
+                new Vector2(470f, 52f));
+            _updateStatus.color = Ui5.Muted;
+            _update.Changed += RenderUpdate;
+            Localization.LanguageChanged += RenderUpdate;
+            RenderUpdate();
             Text version = Ui5.RawText("Version", railT,
                 Localization.Format("app.version", Application.version) +
                 "  ·  " + DisplayNames.MapName("Dockyard"), 17,
@@ -70,6 +93,106 @@ namespace FpsTraining.Stage5
         public void Refresh()
         {
             _notice.text = Stage5App.Notice ?? "";
+            RenderUpdate();
+            _update.AutoCheckOnce();
+        }
+
+        private void OnUpdateButton()
+        {
+            switch (_update.State)
+            {
+                case UpdateState5.Available:
+                    _update.StartUpdate();
+                    break;
+                case UpdateState5.Downloading:
+                    _update.CancelDownload();
+                    break;
+                case UpdateState5.Checking:
+                case UpdateState5.Verifying:
+                case UpdateState5.Launching:
+                    break;
+                case UpdateState5.Failed:
+                    if (_update.DownloadFailed) _update.StartUpdate();
+                    else _update.Check();
+                    break;
+                default:
+                    _update.Check();
+                    break;
+            }
+        }
+
+        private void RenderUpdate()
+        {
+            if (_updateButton == null || _updateStatus == null) return;
+            Text label = Ui5.LabelOf(_updateButton);
+            Image face = _updateButton.GetComponent<Image>();
+            string latest = _update.HasLatestVersion
+                ? _update.LatestVersion.ToString()
+                : Application.version;
+            _updateButton.interactable = true;
+            face.color = Ui5.ButtonC;
+            _updateStatus.color = Ui5.Muted;
+            switch (_update.State)
+            {
+                case UpdateState5.Checking:
+                    label.text = Localization.Get("update.checking_btn");
+                    _updateStatus.text =
+                        Localization.Get("update.checking");
+                    _updateButton.interactable = false;
+                    break;
+                case UpdateState5.UpToDate:
+                    label.text = Localization.Get("update.check");
+                    _updateStatus.text = Localization.Format(
+                        "update.uptodate", latest);
+                    break;
+                case UpdateState5.Available:
+                    label.text = Localization.Format(
+                        "update.update_to", latest);
+                    _updateStatus.text = Localization.Format(
+                        "update.available", latest,
+                        Math.Max(1, _update.InstallerBytes /
+                            (1024 * 1024)));
+                    face.color = Ui5.Accent;
+                    _updateStatus.color = Ui5.Warn;
+                    break;
+                case UpdateState5.Downloading:
+                    label.text =
+                        Localization.Get("update.cancel_download");
+                    _updateStatus.text = Localization.Format(
+                        "update.downloading", _update.DownloadPercent);
+                    break;
+                case UpdateState5.Verifying:
+                    label.text = Localization.Get("update.please_wait");
+                    _updateStatus.text =
+                        Localization.Get("update.verifying");
+                    _updateButton.interactable = false;
+                    break;
+                case UpdateState5.Launching:
+                    label.text = Localization.Get("update.please_wait");
+                    _updateStatus.text =
+                        Localization.Get("update.launching");
+                    _updateButton.interactable = false;
+                    break;
+                case UpdateState5.Failed:
+                    // An automatic check that failed (offline, rate
+                    // limit) stays quiet: normal button, muted note.
+                    // Only a manual check failure shouts retry.
+                    label.text = Localization.Get(
+                        _update.LastCheckWasManual
+                            ? "update.retry" : "update.check");
+                    _updateStatus.text = Localization.Get(
+                        string.IsNullOrEmpty(_update.FailKeyOverride)
+                            ? UpdateLogic5.StatusKey(
+                                _update.FailedOutcome)
+                            : _update.FailKeyOverride);
+                    _updateStatus.color = _update.LastCheckWasManual
+                        ? Ui5.Warn : Ui5.Muted;
+                    break;
+                default:
+                    label.text = Localization.Get("update.check");
+                    _updateStatus.text = "";
+                    break;
+            }
         }
 
         public bool HandleEscape()
