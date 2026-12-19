@@ -2470,7 +2470,7 @@ namespace FpsTraining
             MakeToggle(root, "显示 FPS / 帧时间 (F3)", new Vector2(-260f, y), new Vector2(380f, 38f),
                 delegate { return _settings.ShowFrameTime; },
                 delegate(bool v) { _settings.SetShowFrameTime(v); });
-            MakeToggle(root, "敌人红色描边（靶和机器人）", new Vector2(200f, y), new Vector2(460f, 38f),
+            MakeToggle(root, "敌人描边（队友无描边）", new Vector2(200f, y), new Vector2(460f, 38f),
                 delegate { return _settings.EnemyHighlight; },
                 delegate(bool v) { _settings.SetEnemyHighlight(v); });
 

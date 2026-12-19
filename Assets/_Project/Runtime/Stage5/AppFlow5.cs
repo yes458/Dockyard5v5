@@ -439,8 +439,9 @@ namespace FpsTraining.Stage5
 
         /// <summary>Enemy outline colour: tint the shared material (and
         /// the runtime fallback) with the accessibility choice. On/off
-        /// stays GameSettings/EnemyHighlight; teammates share the shells
-        /// in the current build, which the report states.</summary>
+        /// stays GameSettings/EnemyHighlight. b24: only enemies show
+        /// the shell (OutlineLogic), teammates never do, so this tint
+        /// can only ever mark opponents and range targets.</summary>
         public void TintOutline()
         {
             if (Stage5App.Settings == null) return;

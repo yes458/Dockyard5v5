@@ -241,6 +241,28 @@ namespace FpsTraining
                 _actors.Add(a);
             }
             for(int i=botIndex;i<_botPool.Count;i++)_botPool[i].Root.SetActive(false);
+            RefreshOutlines();
+        }
+        /// <summary>b24: stamp every bot's outline relation from the
+        /// LOCAL player's team (Alpha in bot-only probes). Enemies get
+        /// the red rim (setting permitting); teammates never show a
+        /// shell. Called at build and every round setup, so pooled-bot
+        /// reuse, side swaps and spectating (still the local team)
+        /// always read correctly. Shells are ordinary occluded
+        /// geometry - no through-wall information.</summary>
+        public void RefreshOutlines()
+        {
+            MatchTeam local=MatchTeam.Alpha;
+            if(_match!=null)for(int i=0;i<_match.Players.Count;i++)
+                if(_match.Players[i].IsHuman){local=_match.Players[i].Team;break;}
+            for(int i=0;i<_actors.Count;i++)
+            {
+                MatchActorRuntime a=_actors[i];
+                if(a==null||a.IsHuman||a.Root==null)continue;
+                EnemyHighlight[] hs=a.Root.GetComponentsInChildren<EnemyHighlight>(true);
+                for(int j=0;j<hs.Length;j++)hs[j].SetRelation(
+                    OutlineLogic.RelationFor((int)a.State.Team,(int)local));
+            }
         }
         public MatchActorRuntime ActorById(int id){for(int i=0;i<_actors.Count;i++)if(_actors[i].Id==id)return _actors[i];return null;}
         private Vector3 PositionOf(MatchActorRuntime a){return a.IsHuman?_motor.SimulationPosition:a.Root.transform.position;}
@@ -279,6 +301,7 @@ namespace FpsTraining
                     a.EquippedInstance=-1;SyncBotEquipment(a,true);}
                 Mirror(a,false,HitZone.Body,BulletSource.Direct);
             }
+            RefreshOutlines();
             SyncHumanFromInstances(true); SyncDrops(); if(_spike!=null)_spike.OnRoundSetup(); _ai.OnRoundSetup();
             string buyKey=KeyBindings.Display(KeyBindings.For(BindableAction.CyclePrimary));
             Banner(_match.IsOvertime?"加时 "+_match.OvertimeRound:"回合 "+_match.RoundNumber,

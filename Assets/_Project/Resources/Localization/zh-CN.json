@@ -1595,7 +1595,7 @@
     },
     {
       "key": "settings.enemy_highlight",
-      "value": "敌人轮廓"
+      "value": "敌人描边（队友无描边）"
     },
     {
       "key": "settings.kill_effects",
@@ -1675,7 +1675,7 @@
     },
     {
       "key": "settings.outline_color",
-      "value": "轮廓颜色"
+      "value": "敌人描边颜色"
     },
     {
       "key": "color.red",

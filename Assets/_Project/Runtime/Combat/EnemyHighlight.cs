@@ -23,7 +23,38 @@ namespace FpsTraining
     ///
     /// Off by default; GameSettings owns the stored value and calls
     /// <see cref="SetEnabled"/>.
+    ///
+    /// b24: relation-aware. Only ENEMIES (and range targets, which are
+    /// enemies by construction) ever show the shell; teammates carry
+    /// the same pooled shell but it stays hidden, so a red rim always
+    /// means "shootable opponent" and a teammate is recognised by
+    /// having no rim at all (zihao, 2026-12-19). MatchMode stamps the
+    /// relation from the local player's team at build and every round
+    /// setup, so side swaps and spectating keep the same truth.
     /// </summary>
+    /// <summary>Whose side a shell carrier is on, relative to the
+    /// local player. Range targets and training bots are Enemy.</summary>
+    public enum OutlineRelation { Enemy = 0, Ally = 1 }
+
+    /// <summary>Pure outline rules, EditMode-tested: the shell shows
+    /// only for a living enemy while the setting is on. Allies never
+    /// show it, whatever the setting says.</summary>
+    public static class OutlineLogic
+    {
+        public static OutlineRelation RelationFor(int team, int localTeam)
+        {
+            return team == localTeam
+                ? OutlineRelation.Ally : OutlineRelation.Enemy;
+        }
+
+        public static bool ShouldShow(OutlineRelation relation,
+            bool settingEnabled, bool alive)
+        {
+            return relation == OutlineRelation.Enemy &&
+                settingEnabled && alive;
+        }
+    }
+
     public sealed class EnemyHighlight : MonoBehaviour
     {
         /// <summary>How far the shell stands proud of the mesh, per side.
@@ -41,6 +72,11 @@ namespace FpsTraining
         private Renderer[] _shells;
         private TargetHealth _health;
         private bool _shown;
+        private OutlineRelation _relation = OutlineRelation.Enemy;
+
+        public OutlineRelation Relation { get { return _relation; } }
+        /// <summary>Shell currently visible. For probes/logs.</summary>
+        public bool ShellShown { get { return _shown; } }
 
         public static bool HighlightEnabled { get { return _highlightEnabled; } }
         /// <summary>How many targets carry shells. For validation and logs.</summary>
@@ -128,10 +164,25 @@ namespace FpsTraining
             Registry.Remove(this);
         }
 
+        /// <summary>Stamp whose side this carrier is on (local
+        /// player's team is the reference). Pooled match bots are
+        /// re-stamped at build and every round setup, so a bot reused
+        /// on the other team or a side swap can never keep last
+        /// round's rim.</summary>
+        public void SetRelation(OutlineRelation relation)
+        {
+            _relation = relation;
+            Refresh();
+        }
+
         private void Update()
         {
             // Death and auto-respawn both happen without telling us.
-            if (_highlightEnabled)
+            // Enemy: death/respawn polling. Ally: failsafe only -
+            // a shell left shown by any missed stamp hides next frame.
+            if ((_highlightEnabled &&
+                    _relation == OutlineRelation.Enemy) ||
+                (_shown && _relation == OutlineRelation.Ally))
                 Refresh();
         }
 
@@ -139,7 +190,8 @@ namespace FpsTraining
         {
             if (_shells == null)
                 return;
-            bool wanted = _highlightEnabled && (_health == null || _health.IsAlive);
+            bool wanted = OutlineLogic.ShouldShow(_relation,
+                _highlightEnabled, _health == null || _health.IsAlive);
             if (wanted == _shown)
                 return;
             _shown = wanted;

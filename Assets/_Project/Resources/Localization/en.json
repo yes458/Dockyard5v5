@@ -1595,7 +1595,7 @@
     },
     {
       "key": "settings.enemy_highlight",
-      "value": "Enemy Outline"
+      "value": "Enemy Outline (teammates: none)"
     },
     {
       "key": "settings.kill_effects",
@@ -1675,7 +1675,7 @@
     },
     {
       "key": "settings.outline_color",
-      "value": "Outline Color"
+      "value": "Enemy Outline Color"
     },
     {
       "key": "color.red",
